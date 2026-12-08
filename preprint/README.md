@@ -2,11 +2,13 @@
 
 ## 2026-12-08 — v4.1 display QC
 
-The [v4.1 supplement](gsia_preprint_v4.1_status_supplement_2026-12-08.csv) adds display QC for the 37 live records, run against the current evalscripts through Sentinel Hub WMS. Four context search-window end dates moved to the strongest date within 60 days: KCDSI to 2021-10-31, OWSI to 2016-03-16, LRD-VSI to 2021-06-30, and LISI to 2021-06-02.
+The [v4.1 supplement](gsia_preprint_v4.1_status_supplement_2026-12-08.csv) adds display QC for the 37 live records, run against the current evalscripts through Sentinel Hub WMS. Two context search-window end dates moved to a nearby date where the original window was cloud-masked: LRD-VSI to 2021-06-30 and LISI to 2021-06-02. Visual review confirmed that the LRD-VSI overlay follows Newtown Creek and the East River. The LISI overlay is a continuous canopy gradient, not a liana-specific target.
 
-The follow-up retained all four unresolved bookmarks: MP-PDI at X-Press Pearl (2021-06-02), TT-API in West Siberia (2021-09-30), PDCSI in Pará (2021-05-18), and WVTDI in the Camargue (2021-05-02). The nearby strong MP-PDI date predates the X-Press Pearl spill. A post-event Durban candidate scored strong but its brightest response followed built-up land, shoreline edges, and clouds. The best TT-API, PDCSI, and WVTDI alternatives scored moderate.
+Two other candidate re-dates were rejected after visual review. KCDSI at 2021-10-31 scored strong, but its pixels followed open-water cloud edges and sensor striping rather than near-shore kelp. OWSI at 2016-03-16 scored strong at 99.88% visible, but it lit almost the entire open-water frame across a scene seam, with no slick footprint. Both keep their v4 dates. The OWSI evalscript needs a low-signal floor and a clean-water baseline before its display score means anything.
 
-Automated verdicts remain 30 strong, 3 moderate (EPDI, CD-UAI, TPERI), 3 weak (MP-PDI, PDCSI, WVTDI), and 1 blank (TT-API). OWSI scores strong on display visibility (99.88% visible, 55.56% high). Visual review found a broadly illuminated open-water frame with a sharp seam and no distinct slick footprint. The verdict measures visible overlay signal and does not establish accuracy, target attribution, or acquisition time. The follow-up changed no supplement rows.
+Four bookmarks remain unresolved: MP-PDI at X-Press Pearl (2021-06-02), TT-API in West Siberia (2021-09-30), PDCSI in Pará (2021-05-18) and WVTDI in the Camargue (2021-05-02). The nearby strong MP-PDI date predates the spill. A post-event Durban candidate scored strong, but its brightest response followed built-up land, shoreline edges and clouds. The best TT-API, PDCSI and WVTDI alternatives scored moderate.
+
+Verdicts: 28 strong; 4 moderate (EPDI, CD-UAI, TPERI, KCDSI); 4 weak (MP-PDI, PDCSI, WVTDI, OWSI); 1 blank (TT-API). A verdict measures visible overlay signal only. It is not accuracy, validation, target attribution or acquisition-time confirmation.
 
 ## 2026-12-08 — v4 viewer correction
 
