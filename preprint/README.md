@@ -1,5 +1,13 @@
 # GSIA preprint files
 
+## 2026-12-08 — v4.2 OWSI surface contrast
+
+The [v4.2 supplement](gsia_preprint_v4.2_status_supplement_2026-12-08.csv) changes only the OWSI row from v4.1. The new evalscript uses fixed water and SWIR reflectance gates, rejects high near-infrared values as a precaution against strong glint, and displays elevated SWIR1:SWIR2 contrast. Visibility was 0.006%, 0%, and 0% on three clean open-water frames. No positive correspondence passed visual review in six sourced spill-scene attempts. A cloudy exploratory frame retained 1.455% visible signal.
+
+The bookmark remains in the Gulf of Mexico with a 2016-05-15 search-window end. Targeted WMS QC returned blank at 0% visible and high in a sparsely covered frame. The overlay cannot establish oil presence, thickness, or age.
+
+The viewer implementation is Atlas commit `10f782f61aba81111f08248f0d6420016acced4f`. The [script hash sidecar](gsia_preprint_v4.2_status_supplement_2026-12-08.scripts.json) changes only the OWSI hash. The CSV preserves the inherited v4.1 audit-date and source-commit fields as baseline provenance. ESS Open Archive continues to publish the v3 preprint.
+
 ## 2026-12-08 — v4.1 display QC
 
 The [v4.1 supplement](gsia_preprint_v4.1_status_supplement_2026-12-08.csv) adds display QC for the 37 live records, run against the current evalscripts through Sentinel Hub WMS. Two context search-window end dates moved to a nearby date where the original window was cloud-masked: LRD-VSI to 2021-06-30 and LISI to 2021-06-02. Visual review confirmed that the LRD-VSI overlay follows Newtown Creek and the East River. The LISI overlay is a continuous canopy gradient, not a liana-specific target.

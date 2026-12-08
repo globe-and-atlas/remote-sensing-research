@@ -5,7 +5,7 @@
 - **Formula schema:** 2.0
 **Audited Atlas source:** [`0dbbace753cc4e7a2e1a3c57283413bbd1f2123c`](https://github.com/globe-and-atlas/limn-atlas/commit/0dbbace753cc4e7a2e1a3c57283413bbd1f2123c)
 
-This is the human-readable companion to the machine-readable [`gsia_preprint_v4_status_supplement_2026-12-08.csv`](../preprint/gsia_preprint_v4_status_supplement_2026-12-08.csv). The CSV is authoritative. This file is generated from it so the formulas, maturity states, method roles, and limits remain synchronized.
+This is the human-readable companion to the machine-readable [`gsia_preprint_v4.2_status_supplement_2026-12-08.csv`](../preprint/gsia_preprint_v4.2_status_supplement_2026-12-08.csv). The CSV is authoritative. This file is generated from it so the formulas, maturity states, method roles, and limits remain synchronized.
 
 GSIA is a registry of governed environmental remote-sensing method specifications. The 91-record count is inventory, not a claim of 91 unique band combinations, scientifically unprecedented equations, or validated detectors. A formula can be useful as a screening feature or research hypothesis without establishing target specificity, causal attribution, concentration, risk, or regulatory status.
 
@@ -1288,7 +1288,7 @@ Weathering-stage classification from imaging spectroscopy (e.g. EMIT) with sampl
 **Implemented or retained legacy formula**
 
 ```text
-max(0, (B02−B12)/(B02+B12)) × max(0, B11/B12 − 0.8) × 2
+R = B11/(B12+0.001), MNDWI = (B03−B11)/(B03+B11+0.001). Display min(1, (R−1.18)/0.22) only where dataMask is nonzero, CLM = 0, SCL = 6, MNDWI > 0.05, B08 < 0.035, B11 ≥ 0.008, B12 ≥ 0.008, and R > 1.18. Other pixels are transparent. Band thresholds use Sentinel-2 L2A reflectance and are fixed from control observations. No scene statistics are computed.
 ```
 
 - **Temporal operator:** Single-scene
@@ -1296,9 +1296,9 @@ max(0, (B02−B12)/(B02+B12)) × max(0, B11/B12 − 0.8) × 2
 - **Units:** Uncalibrated dimensionless screening score
 - **Calibration:** Uncalibrated
 
-**Physical rationale.** The live layer is a blue/SWIR2 contrast scaled by a SWIR1:SWIR2 ratio. "NDOI" is a legacy broad-band contrast name, not a hydrocarbon retrieval, and the ratio term is not a calibrated weathering clock. The live layer uses no EMIT data.
+**Physical rationale.** The live layer highlights elevated SWIR1:SWIR2 contrast over water using fixed reflectance gates. Both SWIR bands must clear a signal floor and high near-infrared reflectance is rejected as a precaution against strong glint. Sediment, residual glint, and processing seams can still change the ratio. The contrast cannot establish oil presence, thickness, or age.
 
-**Intended use and inference limit.** Surface-contrast context over water for selecting oil-incident scenes for review; it does not establish oil presence, thickness, or age.
+**Intended use and inference limit.** Inspect water-surface contrast alongside true colour and independent incident evidence.
 
 **Evidence and validation.** Reviewed event context; not performance evidence. Not independently evaluated (below V1).
 
@@ -3744,7 +3744,7 @@ Regenerate this document from the governed supplement:
 
 ```bash
 python3 scripts/generate_gsia_v2_formula_catalog.py \
-  preprint/gsia_preprint_v4_status_supplement_2026-12-08.csv \
+  preprint/gsia_preprint_v4.2_status_supplement_2026-12-08.csv \
   formulas/gsia-v2-formula-catalog.md
 ```
 
