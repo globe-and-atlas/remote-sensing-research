@@ -2,7 +2,11 @@
 
 ## 2026-12-08 — v4.1 display QC
 
-The [v4.1 supplement](gsia_preprint_v4.1_status_supplement_2026-12-08.csv) is v4 with a fresh display QC for the 37 live records, run against the current evalscripts through a Sentinel Hub WMS. Four context bookmarks with no specific event date moved to the strongest date within 60 days: KCDSI 2021-10-31, OWSI 2016-03-16, LRD-VSI 2021-06-30 and LISI 2021-06-02. Verdicts: 30 strong, 3 moderate (EPDI, CD-UAI, TPERI), 3 weak (MP-PDI, PDCSI, WVTDI), 1 blank (TT-API). MP-PDI keeps its X-Press Pearl date, because its only strong nearby date is before the spill. Display QC measures overlay visibility only. It is not accuracy, validation or target attribution. No other column changed.
+The [v4.1 supplement](gsia_preprint_v4.1_status_supplement_2026-12-08.csv) adds display QC for the 37 live records, run against the current evalscripts through Sentinel Hub WMS. Four context search-window end dates moved to the strongest date within 60 days: KCDSI to 2021-10-31, OWSI to 2016-03-16, LRD-VSI to 2021-06-30, and LISI to 2021-06-02.
+
+The follow-up retained all four unresolved bookmarks: MP-PDI at X-Press Pearl (2021-06-02), TT-API in West Siberia (2021-09-30), PDCSI in Pará (2021-05-18), and WVTDI in the Camargue (2021-05-02). The nearby strong MP-PDI date predates the X-Press Pearl spill. A post-event Durban candidate scored strong but its brightest response followed built-up land, shoreline edges, and clouds. The best TT-API, PDCSI, and WVTDI alternatives scored moderate.
+
+Automated verdicts remain 30 strong, 3 moderate (EPDI, CD-UAI, TPERI), 3 weak (MP-PDI, PDCSI, WVTDI), and 1 blank (TT-API). OWSI scores strong on display visibility (99.88% visible, 55.56% high). Visual review found a broadly illuminated open-water frame with a sharp seam and no distinct slick footprint. The verdict measures visible overlay signal and does not establish accuracy, target attribution, or acquisition time. The follow-up changed no supplement rows.
 
 ## 2026-12-08 — v4 viewer correction
 
