@@ -1,5 +1,16 @@
 # Session Log
 
+## 2026-12-08 — GSIA v4 viewer record correction
+
+- Status: Local correction synced to Limn Atlas commit `0dbbace753cc4e7a2e1a3c57283413bbd1f2123c`. The published v3 supplement and ESS Open Archive record remain the citation baseline.
+- The v4 CSV carries seven exact v3 name aliases. Regeneration from the synced viewer matched every non-provenance field across 91 rows, and strict reconciliation reported zero drift.
+- The paired script sidecar covers the full registry. The 37 historically rendered rows with changed script hashes no longer carry their v3 display QC scores. Gallery coverage and provenance were separately verified.
+- Independent final review is pending before Daniel publishes.
+
+S.D.G.: Researchers can trace changed catalogue wording and former names to one governed CSV and its viewer snapshot.
+Feynman gap: Context and arithmetic were checked. Independent target validation remains open.
+
+
 ## Current Session
 
 **Goal:** Conduct scholarly peer-review, apply manuscript revisions, resolve acronym naming collisions, and execute a systematic public-good separation by excising the oilfield domain.

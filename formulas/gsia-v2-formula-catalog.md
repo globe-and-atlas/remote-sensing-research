@@ -1,11 +1,11 @@
 # Global Spectral Index Atlas Method-Specification Catalog (schema v2.0)
 
-- **Release audit:** 2026-07-25
+- **Release audit:** 2026-12-08
 - **Registry:** 24 capability families comprising 91 governed method specifications across 12 domains
 - **Formula schema:** 2.0
-**Audited Atlas source:** commit `fd00b890c16105d2e011f85d9e182ec5b709ab57`, since made private; the public Atlas viewer is now maintained at [globe-and-atlas/limn-atlas](https://github.com/globe-and-atlas/limn-atlas)
+**Audited Atlas source:** [`0dbbace753cc4e7a2e1a3c57283413bbd1f2123c`](https://github.com/globe-and-atlas/limn-atlas/commit/0dbbace753cc4e7a2e1a3c57283413bbd1f2123c)
 
-This is the human-readable companion to the machine-readable [`gsia_preprint_v3_status_supplement_2026-07-25.csv`](../preprint/gsia_preprint_v3_status_supplement_2026-07-25.csv). The CSV is authoritative. This file is generated from it so the formulas, maturity states, method roles, and limits remain synchronized.
+This is the human-readable companion to the machine-readable [`gsia_preprint_v4_status_supplement_2026-12-08.csv`](../preprint/gsia_preprint_v4_status_supplement_2026-12-08.csv). The CSV is authoritative. This file is generated from it so the formulas, maturity states, method roles, and limits remain synchronized.
 
 GSIA is a registry of governed environmental remote-sensing method specifications. The 91-record count is inventory, not a claim of 91 unique band combinations, scientifically unprecedented equations, or validated detectors. A formula can be useful as a screening feature or research hypothesis without establishing target specificity, causal attribution, concentration, risk, or regulatory status.
 
@@ -37,7 +37,7 @@ GSIA is a registry of governed environmental remote-sensing method specification
 | 4 | [PSHRI](#pshri) - Post-Fire Soil Hydrophobicity Risk Index | Fire Effects & Recovery | research-model | M1 | Formula specified; not implemented in Atlas |
 | 5 | [BSMTI](#bsmti) - Burn Severity Mineralogy Transition Index | Fire Effects & Recovery | research-model | M1 | Formula specified; not implemented in Atlas |
 | 6 | [SACI](#saci) - UV Absorbing Aerosol Context | Smoke & Extreme Fire Behavior | reference | M3 | Live screening proxy |
-| 7 | [PCSII](#pcsii) - Pyroconvection Detection Index | Smoke & Extreme Fire Behavior | research-model | M1 | Formula specified; not implemented in Atlas |
+| 7 | [PCSII](#pcsii) - Thermal–Aerosol Pyroconvection Context | Smoke & Extreme Fire Behavior | research-model | M1 | Formula specified; not implemented in Atlas |
 | 8 | [PETI](#peti) - Phytoplankton Bloom Context Proxy | Aquatic Blooms & Pigments | primary | M3 | Live screening proxy |
 | 9 | [CSRC](#csrc) - Surface Scum Context Composite | Aquatic Blooms & Pigments | variant | M3 | Live screening proxy |
 | 10 | [SWRI](#swri) - Sewage-Water Release Index | Water Condition & Plumes | research-model | M2 | Executable but non-live |
@@ -61,9 +61,9 @@ GSIA is a registry of governed environmental remote-sensing method specification
 | 28 | [MP-PDI](#mp-pdi) - Floating-Debris Candidate Feature | Floating & Surface Material | variant | M3 | Live screening proxy |
 | 29 | [NPDefI](#npdefi) - Red-Edge and SWIR Crop Contrast Proxy | Crop & Soil Stress | primary | M3 | Live screening proxy |
 | 30 | [SCSPI](#scspi) - Soil Compaction Spectral Proxy Index | Crop & Soil Stress | research-model | M2 | Executable but non-live |
-| 31 | [APRI](#apri) - Aflatoxin Pre-Harvest Risk Index | Crop & Soil Stress | research-model | M1 | Formula specified; not implemented in Atlas |
+| 31 | [APRI](#apri) - Crop Heat and Wetness Stress Specification | Crop & Soil Stress | research-model | M1 | Formula specified; not implemented in Atlas |
 | 32 | [PDSDI](#pdsdi) - Crop Red-Edge and Dryness Context | Crop & Soil Stress | variant | M3 | Live screening proxy |
-| 33 | [CCTTI](#cctti) - Cover Crop Termination Timing Index | Agricultural Management | primary | M3 | Live screening proxy |
+| 33 | [CCTTI](#cctti) - Single-Scene Cover Greenness and Bare-Soil Contrast | Agricultural Management | primary | M3 | Live screening proxy |
 | 34 | [IWUEI](#iwuei) - Irrigation Water Use Efficiency Index | Agricultural Management | research-model | M1 | Formula specified; not implemented in Atlas |
 | 35 | [WDA-CSI](#wda-csi) - Wetland-Agriculture Edge Context | Riparian & Floodplain Condition | variant | M3 | Live screening proxy |
 | 36 | [TRSI](#trsi) - Tailings River Shock Index | Water Condition & Plumes | research-model | M2 | Executable but non-live |
@@ -84,16 +84,16 @@ GSIA is a registry of governed environmental remote-sensing method specification
 | 51 | [LRD-VSI](#lrd-vsi) - Vegetation-Moisture Anomaly Context | Landfill Surface Context | component | M3 | Live screening proxy |
 | 52 | [TT-API](#tt-api) - Wet Exposed-Peat Context | Permafrost & Peat Change | component | M3 | Live screening proxy |
 | 53 | [TPERI](#tperi) - Thermokarst Pond-Edge Context | Permafrost & Peat Change | component | M3 | Live screening proxy |
-| 54 | [PCEI](#pcei) - Peat Carbon Exposure Index | Permafrost & Peat Change | primary | M3 | Live screening proxy |
+| 54 | [PCEI](#pcei) - Low-Greenness Dry-Surface Contrast | Permafrost & Peat Change | primary | M3 | Live screening proxy |
 | 55 | [SABSI](#sabsi) - Bright-Snow Red-Green Context | Snow Pigment Context | primary | M3 | Live screening proxy |
 | 56 | [FGDCI](#fgdci) - Frozen Ground Dielectric Change Index | Permafrost & Peat Change | research-model | M2 | Executable but non-live |
 | 57 | [MEPSI](#mepsi) - Open Shallow-Water Pond Context | Wetland Gas Surface Context | component | M3 | Live screening proxy |
 | 58 | [ALSI](#alsi) - Active Layer Depth Thermal-Spectral Composite | Permafrost & Peat Change | research-model | M1 | Formula specified; not implemented in Atlas |
-| 59 | [PDCSI](#pdcsi) - Pre-Deforestation Canopy Stress Index | Forest Canopy Condition | primary | M3 | Live screening proxy |
+| 59 | [PDCSI](#pdcsi) - Canopy Red-Edge Ratio Contrast | Forest Canopy Condition | primary | M3 | Live screening proxy |
 | 60 | [LISI](#lisi) - Canopy NIR/SWIR Structural Contrast | Forest Canopy Condition | variant | M3 | Live screening proxy |
 | 61 | [UBCDI](#ubcdi) - Understory vs. Canopy Burn Discrimination Index | Fire Effects & Recovery | research-model | M2 | Executable but non-live |
 | 62 | [FEDGI](#fedgi) - Forest Edge Degradation Gradient Index | Forest Disturbance & Carbon | research-model | M2 | Executable but non-live |
-| 63 | [SLSDI](#slsdi) - Selective Logging Scar Detection Index | Forest Disturbance & Carbon | research-model | M2 | Executable but non-live |
+| 63 | [SLSDI](#slsdi) - Forest Canopy-Gap Context Specification | Forest Disturbance & Carbon | research-model | M2 | Executable but non-live |
 | 64 | [ETCSI](#etcsi) - Emergent Tree Crown Stress Index | Forest Canopy Condition | research-model | M1 | Formula specified; not implemented in Atlas |
 | 65 | [BSCMCI](#bscmci) - Biological Soil Crust Multi-Condition Index | Dryland Surface Processes | research-model | M1 | Formula specified; not implemented in Atlas |
 | 66 | [SBCI](#sbci) - Sabkha Brine Chemistry Index | Dryland Surface Processes | research-model | M1 | Formula specified; not implemented in Atlas |
@@ -109,7 +109,7 @@ GSIA is a registry of governed environmental remote-sensing method specification
 | 76 | [WVTDI](#wvtdi) - Wetland Vegetation-Water Balance Context | Wetland Vegetation Structure | variant | M3 | Live screening proxy |
 | 77 | [CMSTI](#cmsti) - Clay-Mineral Absorption-Position Model | Hyperspectral Materials | research-model | M1 | Spectral fitting required |
 | 78 | [MPSSFI](#mpssfi) - Methane Matched-Filter Research Specification | Atmospheric Methane & Carbon | research-model | M1 | Atmospheric retrieval required |
-| 79 | [AFCDI](#afcdi) - Asbestos Fiber Chrysotile Detection Index | Hyperspectral Materials | research-model | M1 | Formula specified; not implemented in Atlas |
+| 79 | [AFCDI](#afcdi) - Chrysotile Absorption-Contrast Specification | Hyperspectral Materials | research-model | M1 | Formula specified; not implemented in Atlas |
 | 80 | [SCFGOSI](#scfgosi) - Soil Carbon Functional Group Oxidation State Index | Hyperspectral Materials | research-model | M1 | Formula specified; not implemented in Atlas |
 | 81 | [REENBI](#reenbi) - REE Neodymium Band-Depth Feature | Hyperspectral Materials | research-model | M1 | Continuum-removal specification |
 | 82 | [EPCASE](#epcase) - EnMAP Porphyry Cu Alteration Sequence Index | Hyperspectral Materials | research-model | M1 | Formula specified; not implemented in Atlas |
@@ -148,7 +148,7 @@ Calibrated debris-flow model f(ΔNBR, slope, flow accumulation, soil, rainfall i
 **Implemented or retained legacy formula**
 
 ```text
-max(0, 0.15 − NBR) × max(0, BSI + 0.1) × max(0, 0.35 − NDVI)
+min(1, 12 × max(0, 0.15 − NBR) × max(0, BSI + 0.1) × max(0, 0.35 − NDVI)); NBR = (B08−B12)/(B08+B12+0.001), NDVI = (B08−B04)/(B08+B04+0.001), BSI = [(B11+B04)−(B08+B02)]/[(B11+B04)+(B08+B02)+0.001]. Evaluated only where dataMask is nonzero, CLM is 0, and SCL is 4, 5, or 6.
 ```
 
 - **Temporal operator:** Single-scene live proxy; proposed model requires pre/post fire and rainfall windows
@@ -194,9 +194,9 @@ Not implemented in the current Atlas release.
 - **Units:** Uncalibrated dimensionless screening score
 - **Calibration:** Uncalibrated
 
-**Physical rationale.** Normal soil wets after rain → NDWI rises. Hydrophobic burned soil repels water → NDWI unchanged despite rainfall.
+**Physical rationale.** Hypothesis: Hydrophobic burned soil resists infiltration, so its optical wetness response after rainfall may be weaker than that of comparably wettable soil. The proposed feature compares NDWI before and after rainfall in an ERA5-confirmed precipitation window. A reflectance change does not measure infiltration or predict runoff or debris flows.
 
-**Intended use and inference limit.** Identifies slopes where rain will not absorb, flagging runoff and debris-flow risk.
+**Intended use and inference limit.** Test whether the wetness response adds information about soil water repellency alongside field observations.
 
 **Evidence and validation.** Context location only. Not independently evaluated (below V1).
 
@@ -232,9 +232,9 @@ Not implemented in the current Atlas release.
 - **Units:** Uncalibrated dimensionless screening score
 - **Calibration:** Uncalibrated
 
-**Physical rationale.** Goethite→magnetite→hematite transition encodes fire temperature history. Requires EMIT 5 nm spectral resolution.
+**Physical rationale.** Hypothesis: Fire heating can change iron-oxide phases and visible absorption, including transformation of goethite to hematite under suitable conditions. The proposed feature compares continuum-relative absorption depths near 535 and 486 nanometres. The ratio does not establish mineral transformation sequence, fire temperature, or revegetation outcomes.
 
-**Intended use and inference limit.** Maps fire temperature gradients in burn scars — links to revegetation prognosis.
+**Intended use and inference limit.** Compare the ratio with mineral assays and independent burn-temperature observations.
 
 **Evidence and validation.** Context location only. Not independently evaluated (below V1).
 
@@ -270,9 +270,9 @@ Not implemented in the current Atlas release.
 - **Units:** Uncalibrated dimensionless screening score
 - **Calibration:** Uncalibrated
 
-**Physical rationale.** Canopy burns cause NIR collapse (no green canopy). Understory fires leave canopy mostly intact but alter SWIR2. Single-date: low NBR + elevated SWIR2 indicates understory fire.
+**Physical rationale.** Hypothesis: Canopy damage can reduce NIR reflectance and change SWIR2, while intact foliage can obscure understory burning from an optical sensor. The proposed single-date feature combines NBR, which already includes SWIR2, with a further SWIR2 elevation term. It cannot establish the burned layer, carbon loss, or recovery trajectory.
 
-**Intended use and inference limit.** Distinguishes fire type for tropical forest carbon accounting and recovery prognosis.
+**Intended use and inference limit.** Compare candidate burn patterns with field observations of canopy and understory effects.
 
 **Evidence and validation.** Context location only. Not independently evaluated (below V1).
 
@@ -407,20 +407,22 @@ clip(AER_AI_340_380 / 3.5, 0, 1)
 ---
 
 <a id="pcsii"></a>
-### PCSII - Pyroconvection Detection Index
+### PCSII - Thermal–Aerosol Pyroconvection Context
+
+**Former v3 name:** Pyroconvection Detection Index
 
 - **Domain:** Wildfire & Post-Fire (`wildfire`)
 - **Capability role:** research-model in Smoke & Extreme Fire Behavior
 - **Contribution:** C1 - Provisional; entry-level prior-art review pending
 - **Maturity:** M1 - Specified concept or retired formula
 - **Formula status:** Formula specified; not implemented in Atlas
-- **Required inputs:** GOES+TROPOMI
+- **Required inputs:** GOES ABI daytime infrared brightness temperatures | Independent collocated aerosol optical-depth retrieval
 - **Formula version:** 2.0
 
 **Proposed formula or workflow**
 
 ```text
-(BT_3.7µm − BT_11µm > 0) AND (AOD_TROPOMI > 1.0)
+I[BT_3.7–3.9µm − BT_11µm > 0] × I[collocated independent AOD > 1.0]
 ```
 
 **Implemented or retained legacy formula**
@@ -434,9 +436,9 @@ Not implemented in the current Atlas release.
 - **Units:** Uncalibrated dimensionless screening score
 - **Calibration:** Uncalibrated
 
-**Physical rationale.** Pyrocumulus tops show reversed brightness temperature at 3.7µm + extreme AOD loading.
+**Physical rationale.** Hypothesis: Small ice particles in smoke-fed daytime convection can alter shortwave-to-longwave infrared brightness-temperature differences near active fires. The proposed rule combines a positive GOES infrared contrast with a threshold from a separately retrieved aerosol optical-depth product. The coincidence does not uniquely identify pyroconvection or establish warning lead time.
 
-**Intended use and inference limit.** Real-time extreme fire behavior alert — pyroconvection creates erratic spotting kilometers ahead.
+**Intended use and inference limit.** Review candidate pyroconvection scenes with independent cloud-height or radar observations.
 
 **Evidence and validation.** Context location only. Not independently evaluated (below V1).
 
@@ -508,7 +510,7 @@ Temporal surface-scum model with repeated clear observations and toxin assays
 **Implemented or retained legacy formula**
 
 ```text
-WaterGate × max(0, NDCI + NIRScumBoost) × (1 − TurbidityReject)
+min(1, 3 × I[B03>B11] × max(0, NDCI + 3 × max(0, B08−0.15)) × (1−min(1, max(0, 5 × T)))); NDCI = (B05−B04)/(B05+B04+0.001), T = (B04−B03)/(B04+B03+0.001). Evaluated only where dataMask is nonzero, CLM is 0, and SCL is 4, 5, or 6.
 ```
 
 - **Temporal operator:** Single-scene
@@ -592,9 +594,9 @@ Not implemented in the current Atlas release.
 - **Units:** Uncalibrated dimensionless screening score
 - **Calibration:** Uncalibrated
 
-**Physical rationale.** Cyanobacteria → phycocyanin (620 nm). Diatoms → fucoxanthin (510–540 nm). PACE OCI 5 nm bands resolve both pigment packages simultaneously.
+**Physical rationale.** Hypothesis: Phycocyanin-bearing cyanobacteria and fucoxanthin-bearing phytoplankton can contribute different absorption features to a mixed water spectrum. The proposed feature compares phycocyanin and fucoxanthin optical contrasts. Overlapping pigment signatures do not identify species or establish toxicity.
 
-**Intended use and inference limit.** Transforms HAB monitoring from presence/absence to toxin-risk species assessment.
+**Intended use and inference limit.** Test the contrasts with field taxonomy, pigment observations, and toxin assays.
 
 **Evidence and validation.** Context location only. Not independently evaluated (below V1).
 
@@ -630,9 +632,9 @@ Not implemented in the current Atlas release.
 - **Units:** Uncalibrated dimensionless screening score
 - **Calibration:** Uncalibrated
 
-**Physical rationale.** Phycocyanin has a sharp absorption at 621 nm. DESIS 2.55 nm resolution resolves this feature precisely — interpolated continuum removes background water-leaving radiance.
+**Physical rationale.** Hypothesis: Phycocyanin can contribute an absorption feature near 621 nanometres in water spectra. The proposed DESIS feature computes a continuum-relative absorption depth near that wavelength. Other water constituents and retrieval errors can affect the band depth, which does not directly establish pigment concentration or water safety.
 
-**Intended use and inference limit.** Accurate phycocyanin concentration mapping for drinking water reservoir management.
+**Intended use and inference limit.** Test its relationship to field-measured phycocyanin across water types.
 
 **Evidence and validation.** Context location only. Not independently evaluated (below V1).
 
@@ -668,9 +670,9 @@ Not implemented in the current Atlas release.
 - **Units:** Uncalibrated dimensionless screening score
 - **Calibration:** Uncalibrated
 
-**Physical rationale.** PACE OCI 5 nm bands resolve diatom (fucoxanthin 490–510 nm), haptophyte (19-hex-fucoxanthin 453 nm), and cyanobacteria (divinyl chlorophyll 440 nm shift) pigment packages simultaneously.
+**Physical rationale.** Hypothesis: Pigment mixtures can alter ocean-colour absorption, including associations of fucoxanthin with diatoms, 19′-hexanoyloxyfucoxanthin with some haptophytes, and divinyl chlorophyll with Prochlorococcus. The proposed PACE OCI feature set compares absorption ratios at selected wavelengths. Pigment overlap and mixtures limit taxonomic inference and do not establish community composition, carbon export, or harmful-bloom species.
 
-**Intended use and inference limit.** Global phytoplankton community composition — enables carbon export estimates and HAB species prediction.
+**Intended use and inference limit.** Evaluate candidate features against taxonomy and calibrated pigment measurements.
 
 **Evidence and validation.** Context location only. Not independently evaluated (below V1).
 
@@ -712,9 +714,9 @@ Not implemented in the current Atlas release.
 - **Units:** Uncalibrated dimensionless screening score
 - **Calibration:** Uncalibrated
 
-**Physical rationale.** Sewage effluent combines turbidity spike (suspended solids), organic bloom signal (elevated NDCI), and distinctive green-to-blue ratio from nutrient loading.
+**Physical rationale.** Hypothesis: Wastewater can increase suspended solids and alter water colour, and nutrient loading can support subsequent pigment changes. The proposed workflow combines a turbidity jump, a bloom-related contrast, and persistence. The optical response cannot identify sewage or establish warning lead time.
 
-**Intended use and inference limit.** Early warning for municipal wastewater failures — actionable within hours of Sentinel-2 overpass.
+**Intended use and inference limit.** Use water sampling and discharge logs to test whether the feature adds information about releases.
 
 **Evidence and validation.** Context location only. Not independently evaluated (below V1).
 
@@ -750,9 +752,9 @@ Not implemented in the current Atlas release.
 - **Units:** Uncalibrated dimensionless screening score
 - **Calibration:** Uncalibrated
 
-**Physical rationale.** Turbidity in upstream catchment zones propagates to water treatment intake points; early detection at source reduces treatment cost and protects public supply.
+**Physical rationale.** Hypothesis: Upstream suspended sediment may be transported toward an intake along hydraulically connected reaches. The proposed workflow weights persistent optical turbidity anomalies by an upstream-flow factor. It does not model plume arrival time or determine intake safety or treatment costs.
 
-**Intended use and inference limit.** Early warning for water treatment facilities — detects turbidity events before they reach intakes.
+**Intended use and inference limit.** Compare flagged areas with flow observations and intake sampling.
 
 **Evidence and validation.** Context location only. Not independently evaluated (below V1).
 
@@ -864,9 +866,9 @@ Not implemented in the current Atlas release.
 - **Units:** Uncalibrated dimensionless screening score
 - **Calibration:** Uncalibrated
 
-**Physical rationale.** <0 = cold hypolimnetic release; >0 = warm surface release. Thermal stratification controls dissolved oxygen and fish habitat quality downstream.
+**Physical rationale.** Hypothesis: Reservoir releases can change downstream surface temperature relative to upstream conditions because reservoir layers can differ thermally. The proposed feature divides the downstream-minus-reservoir surface-temperature contrast by the upstream-minus-reservoir contrast. It cannot identify release depth, dissolved oxygen, or fish habitat from surface temperature.
 
-**Intended use and inference limit.** Dam operations optimization for cold-water fisheries and downstream aquatic habitat.
+**Intended use and inference limit.** Compare the relative surface-temperature contrast with release records and water-column profiles.
 
 **Evidence and validation.** Context location only. Not independently evaluated (below V1).
 
@@ -902,9 +904,9 @@ Not implemented in the current Atlas release.
 - **Units:** Uncalibrated dimensionless screening score
 - **Calibration:** Uncalibrated
 
-**Physical rationale.** Meltwater carries distinct glacial flour turbidity (B04/B03 ratio) and low CDOM (high B03/B04 vs. downstream). Combines visible turbidity with spectral signature of rock flour.
+**Physical rationale.** Hypothesis: Glacier outflows can carry light-scattering mineral flour and differ in dissolved organic matter relative to downstream water. The proposed feature multiplies a turbidity proxy and an optical CDOM ratio in glacier-outflow plumes. These signals can overlap and cannot establish dissolved chemistry or meltwater fraction without independent tracers.
 
-**Intended use and inference limit.** Tracks glacial meltwater contribution to freshwater chemistry — crucial for downstream communities.
+**Intended use and inference limit.** Test the contrast with water samples and independent meltwater tracers.
 
 **Evidence and validation.** Context location only. Not independently evaluated (below V1).
 
@@ -940,9 +942,9 @@ Not implemented in the current Atlas release.
 - **Units:** Uncalibrated dimensionless screening score
 - **Calibration:** Uncalibrated
 
-**Physical rationale.** SGD creates localized CDOM-depleted (low UV/blue absorption) zones combined with thermal anomalies at seafloor seep points. Requires PACE UV channels.
+**Physical rationale.** Hypothesis: Groundwater discharge can change local temperature and dissolved-colour absorption where groundwater differs from receiving water. The proposed feature compares a 412-to-550-nanometre violet-to-green reflectance ratio against regional dissolved-colour context inside a thermal anomaly mask. The surface signal cannot uniquely establish a seep, freshwater origin, or nutrient flux.
 
-**Intended use and inference limit.** Maps submarine freshwater discharge — a cryptic but critical coastal nutrient source.
+**Intended use and inference limit.** Compare the spectral and thermal anomalies with seep tracers and field chemistry.
 
 **Evidence and validation.** Context location only. Not independently evaluated (below V1).
 
@@ -978,9 +980,9 @@ max(0, RedGreenContrast + 0.05) × WaterGate × 6
 - **Units:** Uncalibrated dimensionless screening score
 - **Calibration:** Uncalibrated
 
-**Physical rationale.** The live formula is a red/green water-contrast feature. It does not contain an explicit cloud mask or establish dredging as the cause.
+**Physical rationale.** Hypothesis: Suspended particles can change the visible spectral slope and increase the red-to-green contrast of some coastal waters. The live layer displays a red/green contrast behind a water heuristic and the common SCL/CLM clear-pixel mask. The optical signal does not identify sediment type or establish dredging as its source.
 
-**Intended use and inference limit.** Highlights turbid coastal-water context for source and time-series review.
+**Intended use and inference limit.** Review coastal water-colour context with independent sediment observations and temporal evidence.
 
 **Evidence and validation.** Reviewed event context; not performance evidence. Not independently evaluated (below V1).
 
@@ -1016,9 +1018,9 @@ Not implemented in the current Atlas release.
 - **Units:** Uncalibrated dimensionless screening score
 - **Calibration:** Uncalibrated
 
-**Physical rationale.** Tailings releases create ferric iron turbidity plumes (red-orange discoloration in B04/B03 ratio) combined with extreme turbidity — a signature distinct from natural sediment loads.
+**Physical rationale.** Hypothesis: An iron-bearing tailings release can produce a reddish suspended-sediment plume, although naturally mobilised sediment may look similar. The proposed workflow combines a turbidity change, ferric-colour contrast, mine proximity, and persistence. It does not identify a mine release or establish an operational response time.
 
-**Intended use and inference limit.** Real-time tailings spill detection downstream of active mines — enables emergency response within days.
+**Intended use and inference limit.** Use the feature to select river scenes for comparison with samples and release logs.
 
 **Evidence and validation.** Context location only. Not independently evaluated (below V1).
 
@@ -1054,9 +1056,9 @@ Not implemented in the current Atlas release.
 - **Units:** Uncalibrated dimensionless screening score
 - **Calibration:** Uncalibrated
 
-**Physical rationale.** Industrial discharge creates turbidity and iron/chemical color shifts in river channels. Landsat captures with S2 spatial logic; S2 approximation works with same band equivalents.
+**Physical rationale.** Hypothesis: A discharge may change suspended material and visible colour within a river channel. The proposed feature combines turbidity and an iron-related colour contrast inside a channel mask. The feature cannot identify an industrial discharge, its chemical composition, or legal status.
 
-**Intended use and inference limit.** Documents illegal industrial discharge events — enables enforcement action with satellite evidence.
+**Intended use and inference limit.** Review optical anomalies against upstream controls and discharge sampling.
 
 **Evidence and validation.** Context location only. Not independently evaluated (below V1).
 
@@ -1210,7 +1212,7 @@ Polymer-versus-biomass discrimination using imaging spectroscopy (e.g. EMIT) wit
 **Implemented or retained legacy formula**
 
 ```text
-WaterGate × LandReject × [FAI_B12baseline − ((B8A−B11)/(B8A+B11))]
+D = clip(20 × (FAI_B12baseline − (B8A−B11)/(B8A+B11+0.001)) + 0.3, 0, 1) × I[MNDWI>0.05 or B11<0.06] × I[B11≤0.12 or MNDWI≥0]; FAI_B12baseline = B08−[B04+(B12−B04)×(833−665)/(2190−665)], MNDWI = (B03−B11)/(B03+B11+0.001). D≤0 is transparent. Evaluated only where dataMask is nonzero, CLM is 0, and SCL is 4, 5, or 6.
 ```
 
 - **Temporal operator:** Single-scene
@@ -1248,7 +1250,7 @@ Depth-corrected multi-date kelp-canopy condition model
 **Implemented or retained legacy formula**
 
 ```text
-max(0, NDVI) × I[B11<0.04 and B03<0.16]
+V = max(0, (B08−B04)/(B08+B04+0.001)) × I[B11<0.04 and B03<0.16]. V<0.04 is transparent. Otherwise the ramp receives min(1, 3 × V). Evaluated only where dataMask is nonzero, CLM is 0, and SCL is 4, 5, or 6.
 ```
 
 - **Temporal operator:** Single-scene
@@ -1414,9 +1416,9 @@ Not implemented in the current Atlas release.
 - **Units:** Uncalibrated dimensionless screening score
 - **Calibration:** Uncalibrated
 
-**Physical rationale.** Mangrove dieback creates characteristic spatial NDVI loss patterns (canopy collapse) combined with exposed substrate (elevated BSI) — distinguishing it from seasonal leaf drop.
+**Physical rationale.** Hypothesis: Mangrove canopy damage can reduce vegetation reflectance and expose substrate, changing the spatial pattern of greenness and bare-soil contrast. The proposed feature pairs NDVI loss with increased BSI inside a mangrove mask. It cannot separate dieback from seasonal leaf changes, tides, or storm disturbance.
 
-**Intended use and inference limit.** Alerts coastal managers to accelerating mangrove dieback — protecting storm surge buffers.
+**Intended use and inference limit.** Review repeat scenes for possible canopy disturbance, then check seasonal and field observations.
 
 **Evidence and validation.** Context location only. Not independently evaluated (below V1).
 
@@ -1432,13 +1434,13 @@ Not implemented in the current Atlas release.
 - **Contribution:** C2 - Provisional; entry-level prior-art review pending
 - **Maturity:** M2 - Non-live executable formula
 - **Formula status:** Executable but non-live
-- **Required inputs:** Sentinel-2 + DESIS
+- **Required inputs:** Atmospherically corrected visible-band reflectance | Shallow-water bathymetry or a validated depth proxy | Reference benthic cover
 - **Formula version:** 2.0
 
 **Proposed formula or workflow**
 
 ```text
-Water-depth corrected NDVI in shallow coastal bathymetry window
+Adapt a visible-band depth-invariant contrast within a clear-water bathymetry window, then calibrate benthic vegetation cover against reference mapping
 ```
 
 **Implemented or retained legacy formula**
@@ -1452,9 +1454,9 @@ Not implemented in the current Atlas release.
 - **Units:** Uncalibrated dimensionless screening score
 - **Calibration:** Uncalibrated
 
-**Physical rationale.** Seagrass has distinct NIR-red reflectance ratio in clear shallow water. Depth correction using Lyzenga water column model reduces false positives from benthic sediment.
+**Physical rationale.** Hypothesis: Seagrass and other bottom cover can influence visible reflectance in clear shallow water, with the water column changing the observed contrast as depth increases. The revised proposed workflow uses a visible-band depth-invariant contrast in a clear-water bathymetry window. A visible-band benthic contrast is a better research starting point and cannot establish photosynthetic efficiency or carbon sequestration.
 
-**Intended use and inference limit.** Monitors critical blue-carbon seagrass meadows — CO₂ sequestration baseline for coastal carbon accounting.
+**Intended use and inference limit.** Test where the adjusted signal corresponds to mapped seagrass cover.
 
 **Evidence and validation.** Context location only. Not independently evaluated (below V1).
 
@@ -1534,9 +1536,9 @@ Not implemented in the current Atlas release.
 - **Units:** Uncalibrated dimensionless screening score
 - **Calibration:** Uncalibrated
 
-**Physical rationale.** Compacted soils show distinctive SWIR ratio from reduced porosity and altered surface crust mineralogy. Applied during bare-field windows when vegetation is absent.
+**Physical rationale.** Hypothesis: Compaction can alter near-surface porosity, crust texture, and moisture, which may change bare-soil reflectance. The proposed feature combines a SWIR contrast with a green-to-blue reflectance ratio during bare-field conditions. The ratios do not isolate compaction from mineralogy or moisture or establish a subsoiling benefit.
 
-**Intended use and inference limit.** Identifies compaction zones in farm fields — guides subsoiling operations to restore yield.
+**Intended use and inference limit.** Compare the feature with controlled moisture conditions and measured bulk density or penetration resistance.
 
 **Evidence and validation.** Context location only. Not independently evaluated (below V1).
 
@@ -1545,7 +1547,9 @@ Not implemented in the current Atlas release.
 ---
 
 <a id="apri"></a>
-### APRI - Aflatoxin Pre-Harvest Risk Index
+### APRI - Crop Heat and Wetness Stress Specification
+
+**Former v3 name:** Aflatoxin Pre-Harvest Risk Index
 
 - **Domain:** Agriculture & Food (`agriculture`)
 - **Capability role:** research-model in Crop & Soil Stress
@@ -1572,9 +1576,9 @@ Not implemented in the current Atlas release.
 - **Units:** Uncalibrated dimensionless screening score
 - **Calibration:** Uncalibrated
 
-**Physical rationale.** Aspergillus infection risk peaks when heat stress + moisture deficit + heat accumulation coincide during flowering-to-grain-fill. LST anomaly from ECOSTRESS required.
+**Physical rationale.** Hypothesis: Heat and moisture stress during flowering and grain fill may create conditions favourable to Aspergillus infection and aflatoxin accumulation in susceptible crops. The proposed feature multiplies a standardised surface-temperature anomaly, an optical wetness deficit, and accumulated heat days. This non-live method cannot establish contamination, health outcomes, or cases prevented.
 
-**Intended use and inference limit.** Pre-harvest aflatoxin risk maps at field scale — estimated 25% reduction could prevent millions of cancer cases globally.
+**Intended use and inference limit.** Evaluate the feature against crop-stage records and measured aflatoxin concentrations.
 
 **Evidence and validation.** Context location only. Not independently evaluated (below V1).
 
@@ -1627,7 +1631,9 @@ max(0, 0.6−NDRE) × max(0, B11/B08−0.5) × 4
 - **Records:** 2 (1 primary; 1 research-model)
 
 <a id="cctti"></a>
-### CCTTI - Cover Crop Termination Timing Index
+### CCTTI - Single-Scene Cover Greenness and Bare-Soil Contrast
+
+**Former v3 name:** Cover Crop Termination Timing Index
 
 - **Domain:** Agriculture & Food (`agriculture`)
 - **Capability role:** primary in Agricultural Management
@@ -1646,7 +1652,7 @@ NDVI_cover_green × (1−soil_tillage_signal)
 **Implemented or retained legacy formula**
 
 ```text
-NDVI_cover_green × (1−soil_tillage_signal)
+min(1, 4 × max(0, NDVI−0.25) × [1−max(0, BSI)]); NDVI = (B08−B04)/(B08+B04+0.001), BSI = [(B11+B04)−(B08+B02)]/[(B11+B04)+(B08+B02)+0.001]. Evaluated only where dataMask is nonzero, CLM is 0, and SCL is 4, 5, or 6.
 ```
 
 - **Temporal operator:** Single-scene
@@ -1654,9 +1660,9 @@ NDVI_cover_green × (1−soil_tillage_signal)
 - **Units:** Uncalibrated dimensionless screening score
 - **Calibration:** Uncalibrated
 
-**Physical rationale.** Cover crops maintain distinctive NDVI signature before termination; rapid NDVI drop + BSI increase marks termination event. Timing optimizes nitrogen fixation vs. cash crop planting window.
+**Physical rationale.** Hypothesis: Cover crops can lose green biomass after termination, and some termination treatments expose soil that changes bare-soil contrast. The live single-scene score multiplies NDVI above a threshold by a bare-soil penalty before applying a display gain. One scene cannot identify termination timing or estimate nitrogen credit.
 
-**Intended use and inference limit.** Precision timing recommendations for cover crop termination — maximizes nitrogen credit to cash crops.
+**Intended use and inference limit.** Review single-scene cover greenness alongside separately collected crop and field history.
 
 **Evidence and validation.** Reviewed event context; not performance evidence. Not independently evaluated (below V1).
 
@@ -1692,9 +1698,9 @@ Not implemented in the current Atlas release.
 - **Units:** Uncalibrated dimensionless screening score
 - **Calibration:** Uncalibrated
 
-**Physical rationale.** High ET relative to precipitation confirms active irrigation; SAR soil moisture change detects recent wetting events. Ratio encodes how efficiently applied water converts to crop ET.
+**Physical rationale.** Hypothesis: Irrigation can sustain evapotranspiration above local rainfall, and a radar backscatter change can indicate recent wetting under suitable field conditions. The proposed feature divides evapotranspiration by precipitation plus a radar-derived irrigation proxy. Radar wetting and precipitation do not establish applied irrigation volume or field water-use efficiency.
 
-**Intended use and inference limit.** Identifies fields wasting irrigation water — direct targets for smart irrigation system installation.
+**Intended use and inference limit.** Test the ratio with metered deliveries and field water balances.
 
 **Evidence and validation.** Context location only. Not independently evaluated (below V1).
 
@@ -1850,9 +1856,9 @@ Not implemented in the current Atlas release.
 - **Units:** Uncalibrated dimensionless screening score
 - **Calibration:** Uncalibrated
 
-**Physical rationale.** Nd³⁺ f-f transition absorption at 803 nm in REE carbonate/phosphate minerals. Requires EnMAP 5–10 nm spectral resolution to resolve the 803 nm feature.
+**Physical rationale.** Hypothesis: Neodymium in suitable mineral assemblages can produce an absorption feature near 803 nanometres through electronic transitions. The proposed reflectance expression uses an additive shoulder-plus-continuum denominator and is a heuristic rather than standard continuum-removed band depth. The contrast does not establish rare-earth grade or uniquely identify a deposit in mineral mixtures.
 
-**Intended use and inference limit.** Transforms REE exploration from field-campaign to satellite-first screening.
+**Intended use and inference limit.** Test sensitivity with spectral libraries and field samples.
 
 **Evidence and validation.** Context location only. Not independently evaluated (below V1).
 
@@ -1888,9 +1894,9 @@ Not implemented in the current Atlas release.
 - **Units:** Uncalibrated dimensionless screening score
 - **Calibration:** Uncalibrated
 
-**Physical rationale.** Grass over CCR impoundments accumulates As/Se causing anthocyanin stress response (elevated red). Harkness et al. 2025: "grass is a tattletale" — phytotoxic stress reveals buried coal ash.
+**Physical rationale.** Hypothesis: Bioavailable arsenic or selenium from coal residues can stress plants and may alter visible pigments and canopy reflectance, as investigated in pot and UAV experiments by Goldstein-Plesser et al. (published online 2025, doi:10.1007/s10661-025-14719-7). The proposed feature multiplies a red-to-NIR contrast by a green-to-SWIR ratio. The spectral response cannot establish element uptake, a buried deposit, or a leachate pathway.
 
-**Intended use and inference limit.** Maps CCR impoundment footprints and leachate migration without drilling.
+**Intended use and inference limit.** Compare the feature with mapped sites and paired plant, soil, and water samples.
 
 **Evidence and validation.** Context location only. Not independently evaluated (below V1).
 
@@ -1926,9 +1932,9 @@ Not implemented in the current Atlas release.
 - **Units:** Uncalibrated dimensionless screening score
 - **Calibration:** Uncalibrated
 
-**Physical rationale.** Liner failure causes SWIR2 elevation from leachate-altered soil mineralogy. EMIT resolves the specific alteration mineral suite. S2 alone lacks the spectral resolution.
+**Physical rationale.** Hypothesis: Leachate can alter minerals along exposed flow paths and thereby change shortwave-infrared reflectance. The proposed method pairs a SWIR2 anomaly with imaging-spectroscopy features of altered minerals downslope. The surface signal cannot establish a liner failure or identify cyanide or acid without field evidence.
 
-**Intended use and inference limit.** Monitors cyanide/acid leachate containment integrity at 1,000+ active heap leach operations.
+**Intended use and inference limit.** Compare candidate anomalies with independent liner inspection and water chemistry.
 
 **Evidence and validation.** Context location only. Not independently evaluated (below V1).
 
@@ -2046,9 +2052,9 @@ Not implemented in the current Atlas release.
 - **Units:** Uncalibrated dimensionless screening score
 - **Calibration:** Uncalibrated
 
-**Physical rationale.** Clean PV panels have very low reflectance (~5%). Dust-coated panels show elevated reflectance. B11/B12 ratio encodes dust mineral type (silica vs. carbonate).
+**Physical rationale.** Hypothesis: Dust can brighten otherwise dark photovoltaic surfaces, and some dust minerals may alter shortwave-infrared reflectance. The proposed score weights visible brightening relative to a clean-panel baseline by a SWIR ratio. Mixed pixels and varying panel geometry limit the feature, which cannot determine deposit composition or power losses.
 
-**Intended use and inference limit.** Optimizes cleaning crew deployment — global PV soiling loss exceeds $5B/year.
+**Intended use and inference limit.** Test the score against panel inspections and measured generation before evaluating cleaning decisions.
 
 **Evidence and validation.** Context location only. Not independently evaluated (below V1).
 
@@ -2084,9 +2090,9 @@ Not implemented in the current Atlas release.
 - **Units:** Uncalibrated dimensionless screening score
 - **Calibration:** Uncalibrated
 
-**Physical rationale.** High UCIEI = hot dark surface (old asphalt). Low UCIEI = effective cool infrastructure. Green roofs have low UCIEI despite low albedo because they convert absorbed energy to ET.
+**Physical rationale.** Hypothesis: Higher albedo can reduce absorbed solar energy and vegetation can divert energy to evapotranspiration, so surfaces with similar albedo can differ thermally. The proposed score multiplies one minus satellite albedo by a land-surface-temperature anomaly. It cannot isolate cooling caused by an intervention or estimate evapotranspiration or pedestrian heat exposure.
 
-**Intended use and inference limit.** Parcel-level scorecard for cool infrastructure programs — enables evidence-based urban policy.
+**Intended use and inference limit.** Compare candidate surfaces under matched weather and land-cover conditions.
 
 **Evidence and validation.** Context location only. Not independently evaluated (below V1).
 
@@ -2140,7 +2146,7 @@ I[B02,B03,B04<0.15 and NDVI<0.05] × (1−8×mean(B02,B03,B04))
 - **Contribution:** C1 - Provisional; entry-level prior-art review pending
 - **Maturity:** M1 - Specified concept or retired formula
 - **Formula status:** Formula specified; not implemented in Atlas
-- **Required inputs:** TROPOMI + GIS
+- **Required inputs:** Independent aerosol optical-depth retrieval | Construction-site footprints | Wind fields
 - **Formula version:** 2.0
 
 **Proposed formula or workflow**
@@ -2160,9 +2166,9 @@ Not implemented in the current Atlas release.
 - **Units:** Uncalibrated dimensionless screening score
 - **Calibration:** Uncalibrated
 
-**Physical rationale.** Silica dust from active construction sites creates AOD anomalies traceable with wind-direction analysis. Requires TROPOMI aerosol optical depth, not available as S2 WMS.
+**Physical rationale.** Hypothesis: Under suitable winds, dust emissions can contribute to downwind aerosol enhancements near construction activity. The proposed workflow combines an independently retrieved column aerosol optical-depth anomaly with a construction-site proximity term and a wind vector. The column signal cannot establish silica composition, individual exposure, or regulatory exceedance.
 
-**Intended use and inference limit.** Identifies silica exposure hot zones for occupational health enforcement near construction sites.
+**Intended use and inference limit.** Compare candidate aerosol patterns with site activity logs and ground sampling.
 
 **Evidence and validation.** Context location only. Not independently evaluated (below V1).
 
@@ -2335,7 +2341,9 @@ I[B12>0.08 and −0.2<NDWI<0.4] × max(0,NDWI+0.2) × 3
 ---
 
 <a id="pcei"></a>
-### PCEI - Peat Carbon Exposure Index
+### PCEI - Low-Greenness Dry-Surface Contrast
+
+**Former v3 name:** Peat Carbon Exposure Index
 
 - **Domain:** Permafrost & Arctic (`permafrost`)
 - **Capability role:** primary in Permafrost & Peat Change
@@ -2354,7 +2362,7 @@ I[B12>0.08 and −0.2<NDWI<0.4] × max(0,NDWI+0.2) × 3
 **Implemented or retained legacy formula**
 
 ```text
-(1−NDVI) × high_SWIR2 × (1−NDWI)
+min(1, 6 × max(0, 0.5−NDVI) × max(0, −NDWI) × I[B12>0.08]); NDVI = (B08−B04)/(B08+B04+0.001), NDWI = (B03−B08)/(B03+B08+0.001). Evaluated only where dataMask is nonzero, CLM is 0, and SCL is 4, 5, or 6.
 ```
 
 - **Temporal operator:** Single-scene
@@ -2362,9 +2370,9 @@ I[B12>0.08 and −0.2<NDWI<0.4] × max(0,NDWI+0.2) × 3
 - **Units:** Uncalibrated dimensionless screening score
 - **Calibration:** Uncalibrated
 
-**Physical rationale.** Exposed dark peat (thawed, not waterlogged) has distinctive spectral signature: low NIR (low NDVI), elevated SWIR2 from organic matter, and low surface moisture (low NDWI).
+**Physical rationale.** Hypothesis: Sparse vegetation and differences in moisture and organic composition can change the optical contrast of exposed peat and other surfaces. The live layer multiplies low NDVI by a green-versus-NIR non-water contrast for pixels above a fixed SWIR2 threshold, then applies a display gain. The score does not identify peat exposure or estimate carbon stocks, oxidation, or emissions.
 
-**Intended use and inference limit.** Satellite proxy for peat carbon vulnerability — identifies zones at highest risk of rapid oxidation.
+**Intended use and inference limit.** Review dry, low-vegetation surface contrast near mapped peatlands alongside field observations.
 
 **Evidence and validation.** Reviewed event context; not performance evidence. Not independently evaluated (below V1).
 
@@ -2400,9 +2408,9 @@ Not implemented in the current Atlas release.
 - **Units:** Uncalibrated dimensionless screening score
 - **Calibration:** Uncalibrated
 
-**Physical rationale.** Frozen soil dielectric ~4; thawed ~20–30. 3–6 dB shifts in C-band VV. VV-VH difference normalizes vegetation; anomaly from seasonal mean isolates freeze/thaw transition.
+**Physical rationale.** Hypothesis: Freezing can lower the effective soil dielectric response relative to thawed wet soil, changing C-band backscatter under comparable surface conditions. The proposed feature subtracts a seasonal baseline from the VV-minus-VH backscatter contrast. Snow, moisture, roughness, and vegetation can also change the signal, which does not measure active-layer depth.
 
-**Intended use and inference limit.** Pan-Arctic freeze/thaw monitoring — tracks permafrost active layer dynamics from Sentinel-1 global coverage.
+**Intended use and inference limit.** Evaluate seasonal anomalies against ground freeze/thaw measurements.
 
 **Evidence and validation.** Context location only. Not independently evaluated (below V1).
 
@@ -2438,9 +2446,9 @@ Not implemented in the current Atlas release.
 - **Units:** Uncalibrated dimensionless screening score
 - **Calibration:** Uncalibrated
 
-**Physical rationale.** Deeper active layers → warmer surface temperatures (ECOSTRESS LST) + greater clay mineral exposure from frost churning (SWIR B12/B11 ratio). Requires ECOSTRESS thermal.
+**Physical rationale.** Hypothesis: Surface thermal conditions and frost-related mineral exposure may covary with thaw depth at some sites. The proposed composite adds a surface-temperature anomaly and a SWIR mineral contrast using fixed weights. It cannot establish active-layer thickness without calibration against measured depths.
 
-**Intended use and inference limit.** Satellite proxy for active layer depth — orders of magnitude denser than field probe networks.
+**Intended use and inference limit.** Test the composite with measured active-layer depths and surface conditions.
 
 **Evidence and validation.** Context location only. Not independently evaluated (below V1).
 
@@ -2581,7 +2589,9 @@ max(0,NDWI) × max(0, 0.3−NDVI) × max(0, 0.1−(B05−B04)/(B05+B04)) × 20
 - **Records:** 3 (1 primary; 1 variant; 1 research-model)
 
 <a id="pdcsi"></a>
-### PDCSI - Pre-Deforestation Canopy Stress Index
+### PDCSI - Canopy Red-Edge Ratio Contrast
+
+**Former v3 name:** Pre-Deforestation Canopy Stress Index
 
 - **Domain:** Tropical Forest (`tropicalforest`)
 - **Capability role:** primary in Forest Canopy Condition
@@ -2600,7 +2610,7 @@ max(0,NDWI) × max(0, 0.3−NDVI) × max(0, 0.1−(B05−B04)/(B05+B04)) × 20
 **Implemented or retained legacy formula**
 
 ```text
-[(B06−B05)/(B06+B05)] − [(B8A−B08)/(B8A+B08)]
+R = (B06−B05)/(B06+B05+0.001) − (B8A−B08)/(B8A+B08+0.001). The ramp receives min(1, 4 × max(0, 0.1−R)). Evaluated only where dataMask is nonzero, CLM is 0, and SCL is 4, 5, or 6.
 ```
 
 - **Temporal operator:** Single-scene
@@ -2608,9 +2618,9 @@ max(0,NDWI) × max(0, 0.3−NDVI) × max(0, 0.1−(B05−B04)/(B05+B04)) × 20
 - **Units:** Uncalibrated dimensionless screening score
 - **Calibration:** Uncalibrated
 
-**Physical rationale.** Early-stage canopy thinning shifts the red-edge toward 705 nm (B05 dominance over B06) — detectable 6–18 months before clear-cutting by selective logging or burning.
+**Physical rationale.** Hypothesis: Canopy thinning and pigment change can alter red-edge reflectance ratios, although similar shifts can arise without future forest loss. The live layer differences two red-edge ratios and then inverts, offsets, and scales the result for display. It does not use a time series and has no validated 6–18 month warning window.
 
-**Intended use and inference limit.** Provides a 6–18 month warning before deforestation becomes visible — enables preventive enforcement.
+**Intended use and inference limit.** Review spectral differences as candidate baseline features for a labelled forest-change study.
 
 **Evidence and validation.** Reviewed event context; not performance evidence. Not independently evaluated (below V1).
 
@@ -2638,7 +2648,7 @@ Liana-infestation mapping calibrated to crown-level infestation labels with geog
 **Implemented or retained legacy formula**
 
 ```text
-2.5 × [(B08−B11)/(B08+B11+6B04−7.5B02+1)] × (B08/B11)
+clip(0.5 × 2.5 × (B08−B11)/(B08+B11+6B04−7.5B02+1+0.001) × B08/(B11+0.001), 0, 1). Evaluated only where dataMask is nonzero, CLM is 0, and SCL is 4, 5, or 6.
 ```
 
 - **Temporal operator:** Single-scene
@@ -2684,9 +2694,9 @@ Not implemented in the current Atlas release.
 - **Units:** Uncalibrated dimensionless screening score
 - **Calibration:** Uncalibrated
 
-**Physical rationale.** Individual emergent tree crown delineation requires Planet 3 m resolution; red-edge stress per delineated crown uses S2 spectral information. Requires Planet sensor, not available via SH WMS.
+**Physical rationale.** Hypothesis: Changes in canopy pigment and structure may alter red-edge reflectance over emergent crowns. The proposed workflow assigns Sentinel-2 red-edge features to crowns delineated from higher-resolution imagery. Mixed pixels and coarse spectral support can include neighbouring crowns and cannot establish individual tree health.
 
-**Intended use and inference limit.** Monitors individual emergent tree health — sentinels for whole-forest stress propagation.
+**Intended use and inference limit.** Compare the features with repeated crown-level field observations.
 
 **Evidence and validation.** Context location only. Not independently evaluated (below V1).
 
@@ -2728,9 +2738,9 @@ Not implemented in the current Atlas release.
 - **Units:** Uncalibrated dimensionless screening score
 - **Calibration:** Uncalibrated
 
-**Physical rationale.** Edge-effect degradation creates a systematic NDVI gradient from forest interior toward the clearcut boundary — the gradient magnitude encodes how severe and how far edge effects penetrate.
+**Physical rationale.** Hypothesis: Edge-associated microclimate and vegetation changes can produce a greenness gradient from forest interior toward a clearing. The proposed workflow measures NDVI gradient magnitude relative to a mapped forest edge. The gradient does not establish ecological degradation, its penetration depth, or effective habitat area.
 
-**Intended use and inference limit.** Quantifies edge-effect fragmentation — estimates effective forest area accounting for border degradation.
+**Intended use and inference limit.** Compare edge-associated gradients with independent habitat or structure measurements.
 
 **Evidence and validation.** Context location only. Not independently evaluated (below V1).
 
@@ -2739,7 +2749,9 @@ Not implemented in the current Atlas release.
 ---
 
 <a id="slsdi"></a>
-### SLSDI - Selective Logging Scar Detection Index
+### SLSDI - Forest Canopy-Gap Context Specification
+
+**Former v3 name:** Selective Logging Scar Detection Index
 
 - **Domain:** Tropical Forest (`tropicalforest`)
 - **Capability role:** research-model in Forest Disturbance & Carbon
@@ -2766,9 +2778,9 @@ Not implemented in the current Atlas release.
 - **Units:** Uncalibrated dimensionless screening score
 - **Calibration:** Uncalibrated
 
-**Physical rationale.** Selective logging creates small-scale (<1 ha) gap openings within intact canopy — elevated BSI and reduced NDVI in a high-NDVI surrounding matrix signals logging scars.
+**Physical rationale.** Hypothesis: Removal of trees can form small canopy gaps with less vegetation and more exposed soil than nearby intact forest. The proposed feature combines a gap bare-soil contrast, a gap vegetation contrast, and surrounding canopy context. The feature cannot establish logging as the cause of a gap or determine whether it was illegal.
 
-**Intended use and inference limit.** Monitors illegal selective logging in concessions — actionable for forest governance enforcement.
+**Intended use and inference limit.** Review candidate canopy gaps alongside disturbance history and independent surveys.
 
 **Evidence and validation.** Context location only. Not independently evaluated (below V1).
 
@@ -2848,9 +2860,9 @@ Not implemented in the current Atlas release.
 - **Units:** Uncalibrated dimensionless screening score
 - **Calibration:** Uncalibrated
 
-**Physical rationale.** BSC development stages have distinctive pigment signatures: cyanobacteria (680 nm), green algae (550 nm), lichen (usnic acid). Requires sub-10 nm spectral resolution from PRISMA or DESIS.
+**Physical rationale.** Hypothesis: Differences in cyanobacterial, algal, or lichen pigments may change the surface spectrum of biological soil crusts. The proposed feature multiplies a 680-to-720-nanometre contrast by a 550-to-670-nanometre ratio term. A mixed surface spectrum cannot establish crust stage, soil stability, or dust emission.
 
-**Intended use and inference limit.** Maps biological soil crust condition — BSCs stabilize desert soils and prevent dust emission.
+**Intended use and inference limit.** Test the feature with field labels for soil-crust cover and condition.
 
 **Evidence and validation.** Context location only. Not independently evaluated (below V1).
 
@@ -2886,9 +2898,9 @@ Not implemented in the current Atlas release.
 - **Units:** Uncalibrated dimensionless screening score
 - **Calibration:** Uncalibrated
 
-**Physical rationale.** Gypsum at 2217 nm; anhydrite at 2175 nm. Anhydrite forms at higher brine concentration — ratio encodes brine concentration history. Requires EMIT 5 nm bands.
+**Physical rationale.** Hypothesis: Evaporative concentration and local depositional conditions can change sulfate mineral assemblages, shifting the balance of gypsum and anhydrite features. The proposed feature compares absorption depths near 2217 and 2175 nanometres. The ratio cannot retrieve brine concentration or its history independently of mineralogy and depositional context.
 
-**Intended use and inference limit.** Maps sabkha brine chemistry — tracks paleo-hydrological conditions in hyperarid environments.
+**Intended use and inference limit.** Compare the ratio with mineral assays and site stratigraphy.
 
 **Evidence and validation.** Context location only. Not independently evaluated (below V1).
 
@@ -2924,9 +2936,9 @@ Not implemented in the current Atlas release.
 - **Units:** Uncalibrated dimensionless screening score
 - **Calibration:** Uncalibrated
 
-**Physical rationale.** Calcite CO₃²⁻ absorption at 2335 nm vs. weaker feature at 2160 nm. Ratio encodes carbonate accumulation grade (Stage I–VI caliche). Requires EnMAP 10 nm resolution.
+**Physical rationale.** Hypothesis: Calcite-bearing surfaces may show carbonate absorption near 2335 nanometres relative to a shorter-wavelength feature. The proposed feature compares the continuum-relative band depths near 2335 and 2160 nanometres. The ratio cannot assign a caliche development stage or establish hydraulic properties.
 
-**Intended use and inference limit.** Maps caliche distribution — critical for water infiltration modeling in arid agriculture.
+**Intended use and inference limit.** Test how the ratio changes with laboratory carbonate measurements and field caliche descriptions.
 
 **Evidence and validation.** Context location only. Not independently evaluated (below V1).
 
@@ -2962,9 +2974,9 @@ Not implemented in the current Atlas release.
 - **Units:** Uncalibrated dimensionless screening score
 - **Calibration:** Uncalibrated
 
-**Physical rationale.** Three factors control dust emission: mineral erodibility (EMIT), bare soil fraction (BSI), and dry surface (SMAP inverted). Multi-sensor fusion required for accurate emission flux.
+**Physical rationale.** Hypothesis: Mineral erodibility can increase available dust while bare surfaces and low moisture leave material more susceptible to wind entrainment. The proposed feature multiplies mineral erodibility, bare-soil contrast, and an inverse soil-moisture term. Without wind and independent emission measurements it does not estimate a dust flux.
 
-**Intended use and inference limit.** Improves global dust emission inventories — critical for aerosol climate modeling.
+**Intended use and inference limit.** Compare candidate dust-source conditions with emission observations before inventory modeling.
 
 **Evidence and validation.** Context location only. Not independently evaluated (below V1).
 
@@ -3038,9 +3050,9 @@ Not implemented in the current Atlas release.
 - **Units:** Uncalibrated dimensionless screening score
 - **Calibration:** Uncalibrated
 
-**Physical rationale.** Active incision exposes fresh bright mineral soils (high BSI). Stable channels have established bank vegetation (positive NDVI at margins). Ratio encodes incision vs. stability state.
+**Physical rationale.** Hypothesis: Incision can expose bright mineral soil, while stable banks may support vegetation that changes the margin spectrum. The proposed feature divides channel-bottom BSI by bank-margin NDVI, making the ratio unstable when margin NDVI approaches zero. One date does not establish incision, erosion rate, or sediment delivery.
 
-**Intended use and inference limit.** Maps actively eroding arroyos — guides erosion control investment and predicts downstream sediment loads.
+**Intended use and inference limit.** Use repeat surveys to test whether the ratio corresponds to channel change.
 
 **Evidence and validation.** Context location only. Not independently evaluated (below V1).
 
@@ -3295,7 +3307,9 @@ Not implemented in the current Atlas release.
 ---
 
 <a id="afcdi"></a>
-### AFCDI - Asbestos Fiber Chrysotile Detection Index
+### AFCDI - Chrysotile Absorption-Contrast Specification
+
+**Former v3 name:** Asbestos Fiber Chrysotile Detection Index
 
 - **Domain:** Hyperspectral-Enabled (`hyperspectral`)
 - **Capability role:** research-model in Hyperspectral Materials
@@ -3322,9 +3336,9 @@ Not implemented in the current Atlas release.
 - **Units:** Uncalibrated dimensionless screening score
 - **Calibration:** Uncalibrated
 
-**Physical rationale.** Chrysotile Mg-OH doublet at 2317/2387 nm discriminated from antigorite (2320/2100 nm) and lizardite (2320/2390 nm). EMIT 5 nm sampling resolves the 70 nm separation.
+**Physical rationale.** Hypothesis: Mg–OH absorption from serpentine minerals can alter reflectance across the 2.3-to-2.4-micrometre region, with partly overlapping mineral signatures. The proposed feature compares spectral absorption depths near 2317 and 2387 nanometres. It does not establish chrysotile identity or airborne fibre exposure.
 
-**Intended use and inference limit.** Natural asbestos zone mapping near communities — eliminates the highest-uncertainty step in exposure assessment.
+**Intended use and inference limit.** Evaluate spectral-library separability and compare candidate surfaces with mineralogical sampling.
 
 **Evidence and validation.** Context location only. Not independently evaluated (below V1).
 
@@ -3360,9 +3374,9 @@ Not implemented in the current Atlas release.
 - **Units:** Uncalibrated dimensionless screening score
 - **Calibration:** Uncalibrated
 
-**Physical rationale.** Labile C (lipids, proteins) → C-H overtone at 1730 nm. Recalcitrant C (aromatic humus, char) → broad spectral darkness. Ratio encodes labile vs. recalcitrant proportion.
+**Physical rationale.** Hypothesis: Aliphatic C–H groups can contribute near-infrared absorption while aromatic-rich and charred material can darken a surface spectrum. The proposed feature divides the 1730-nanometre band depth by one minus mean reflectance from 400 to 2500 nanometres. Other constituents contribute to the same spectrum, so this feature cannot retrieve carbon-pool proportions or turnover.
 
-**Intended use and inference limit.** Distinguishes stable carbon from labile — critical for understanding which soils store carbon permanently.
+**Intended use and inference limit.** Compare the feature with laboratory carbon fractions across soil types.
 
 **Evidence and validation.** Context location only. Not independently evaluated (below V1).
 
@@ -3436,9 +3450,9 @@ Not implemented in the current Atlas release.
 - **Units:** Uncalibrated dimensionless screening score
 - **Calibration:** Uncalibrated
 
-**Physical rationale.** Porphyry Cu deposits have phyllic → potassic → propylitic alteration zones with diagnostic mineral assemblages in SWIR. EnMAP L2A provides the spectral resolution for alteration mapping.
+**Physical rationale.** Hypothesis: Porphyry hydrothermal systems can develop alteration assemblages with different SWIR spectra, and the zonation varies between deposits. The proposed method compares imaging-spectroscopy pixels with alteration endmembers using spectral angle. A spectral match cannot establish a fixed zoning sequence, resolve all potassic assemblages, or establish copper grade.
 
-**Intended use and inference limit.** Transforms Cu exploration — reduces discovery cost for critical battery mineral.
+**Intended use and inference limit.** Use candidate alteration spectra to select areas for geological field review.
 
 **Evidence and validation.** Context location only. Not independently evaluated (below V1).
 
@@ -3562,9 +3576,9 @@ Not implemented in the current Atlas release.
 - **Units:** Uncalibrated dimensionless screening score
 - **Calibration:** Uncalibrated
 
-**Physical rationale.** ICESat-2 measures absolute elevation change; InSAR measures relative deformation. Discrepancy identifies rapid incoherent subsidence or different temporal sampling.
+**Physical rationale.** Hypothesis: Lidar elevation change and radar line-of-sight deformation may diverge where their sampled surfaces, geometry, or time windows differ. The proposed ratio normalises the difference between ICESat-2 elevation change and a vertically interpreted InSAR estimate by the lidar rate. A discrepancy cannot identify the cause of subsidence, and a small lidar rate makes the ratio unstable.
 
-**Intended use and inference limit.** Subsidence cause attribution for tens of millions in sinking coastal cities.
+**Intended use and inference limit.** Inspect mismatches after reconciling time windows, spatial support, and viewing geometry.
 
 **Evidence and validation.** Context location only. Not independently evaluated (below V1).
 
@@ -3600,9 +3614,9 @@ Not implemented in the current Atlas release.
 - **Units:** Uncalibrated dimensionless screening score
 - **Calibration:** Uncalibrated
 
-**Physical rationale.** ET/PET < 1 = crop water stress. Negative TWS anomaly simultaneously = groundwater drawdown. Co-occurrence identifies the most urgent water security scenario.
+**Physical rationale.** Hypothesis: Crop evapotranspiration can fall below potential under water limitation while regional water storage may decline during a broader deficit. The proposed feature combines the ECOSTRESS evapotranspiration-to-potential ratio with the sign of the GRACE-FO total-water-storage anomaly. Total water storage includes several compartments, so a negative anomaly does not establish groundwater depletion at a field or an aquifer.
 
-**Intended use and inference limit.** Identifies irrigation systems where crop stress AND aquifer depletion co-occur.
+**Intended use and inference limit.** Review where crop water-stress context coincides with regional storage change.
 
 **Evidence and validation.** Context location only. Not independently evaluated (below V1).
 
@@ -3638,9 +3652,9 @@ Not implemented in the current Atlas release.
 - **Units:** Uncalibrated dimensionless screening score
 - **Calibration:** Uncalibrated
 
-**Physical rationale.** Smectite clay inflates C-band backscatter-to-moisture retrieval. EMIT mineral fraction maps provide the clay correction enabling mineralogy-specific VWC retrieval.
+**Physical rationale.** Hypothesis: Clay mineralogy can affect the dielectric relation between soil water and C-band backscatter, so a clay-fraction feature may help condition a retrieval. The proposed workflow adjusts a radar soil-water estimate using a clay-fraction correction term. The sign and size of any correction require calibration and do not establish a global accuracy gain.
 
-**Intended use and inference limit.** Improved soil moisture accuracy at global scale — particularly in high-clay agricultural regions.
+**Intended use and inference limit.** Compare the correction with local soil-moisture and mineral measurements.
 
 **Evidence and validation.** Context location only. Not independently evaluated (below V1).
 
@@ -3676,9 +3690,9 @@ Not implemented in the current Atlas release.
 - **Units:** Uncalibrated dimensionless screening score
 - **Calibration:** Uncalibrated
 
-**Physical rationale.** S2 NDVI at 10 m constrains tree deposition capacity; ERA5 wind constrains dispersion. Residual NO₂ after tree-deposition model reveals neighborhoods with air quality benefit from urban forest.
+**Physical rationale.** Hypothesis: Urban vegetation can influence deposition and airflow, and wind can redistribute nitrogen dioxide across the observed column. The proposed workflow subtracts a vegetation-and-wind model from downscaled TROPOMI column nitrogen dioxide. The residual does not resolve neighbourhood exposure or isolate a causal benefit from trees.
 
-**Intended use and inference limit.** Maps which neighborhoods receive NO₂ benefit from urban trees — environmental justice analysis.
+**Intended use and inference limit.** Test residuals against ground monitors and independent emissions information.
 
 **Evidence and validation.** Context location only. Not independently evaluated (below V1).
 
@@ -3730,7 +3744,7 @@ Regenerate this document from the governed supplement:
 
 ```bash
 python3 scripts/generate_gsia_v2_formula_catalog.py \
-  preprint/gsia_preprint_v3_status_supplement_2026-07-25.csv \
+  preprint/gsia_preprint_v4_status_supplement_2026-12-08.csv \
   formulas/gsia-v2-formula-catalog.md
 ```
 

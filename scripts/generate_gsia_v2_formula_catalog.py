@@ -79,14 +79,20 @@ def main() -> int:
     commit = next(iter(source_commit))
     audit_date = next(iter(audit_dates))
 
+    if commit == "fd00b890c16105d2e011f85d9e182ec5b709ab57":
+        provenance = f"**Audited Atlas source:** historical commit `{commit}`, with the public v3 audit snapshot available at [gsia-v3-audit](https://github.com/globe-and-atlas/limn-atlas/tree/gsia-v3-audit)"
+    elif commit:
+        provenance = f"**Audited Atlas source:** [`{commit}`](https://github.com/globe-and-atlas/limn-atlas/commit/{commit})"
+    else:
+        provenance = "**Audited Atlas source:** pending viewer sync."
+
     lines = [
         "# Global Spectral Index Atlas Method-Specification Catalog (schema v2.0)",
         "",
-        f"- **Release audit:** {audit_date}",
+        f"- **Release audit:** {audit_date or 'pending viewer sync'}",
         "- **Registry:** 24 capability families comprising 91 governed method specifications across 12 domains",
         "- **Formula schema:** 2.0",
-        f"**Audited Atlas source:** commit `{commit}`, since made private; the public Atlas viewer is now maintained at "
-        "[globe-and-atlas/limn-atlas](https://github.com/globe-and-atlas/limn-atlas)",
+        provenance,
         "",
         "This is the human-readable companion to the machine-readable "
         f"[`{source.name}`](../preprint/{source.name}). "
@@ -145,6 +151,7 @@ def main() -> int:
                     f'<a id="{anchor}"></a>',
                     f"### {row['record_id']} - {clean(row['record_name'])}",
                     "",
+                    *([f"**Former v3 name:** {clean(row['v3_name'])}", ""] if row.get("v3_name") else []),
                     f"- **Domain:** {clean(row['domain_label'])} (`{row['domain_id']}`)",
                     f"- **Capability role:** {row['method_role']} in {clean(row['capability_label'])}",
                     f"- **Contribution:** {row['contribution_class']} - {clean(row['contribution_status'])}",
