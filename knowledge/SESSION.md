@@ -70,3 +70,4 @@ Feynman gap: Context and arithmetic were checked. Independent target validation 
 - 2026-08-05 19:42 — commit: docs: close out GSIA v3 now that it is live on ESS Open Archive | README.md,knowledge/SESSION.md,preprint/README.md,task.md
 - 2026-08-05 19:42 — commit: docs: append auto-generated post-commit session checkpoint | knowledge/SESSION.md
 - 2026-08-05 19:42 — commit: docs: append auto-generated post-commit session checkpoint | knowledge/SESSION.md
+- 2026-12-08 13:05 — commit: docs: list the seven GSIA v4 renames | README.md,preprint/README.md

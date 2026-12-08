@@ -2,7 +2,7 @@
 
 ## 2026-12-08 — v4 viewer correction
 
-The [v4 supplement](gsia_preprint_v4_status_supplement_2026-12-08.csv) revises the viewer record wording and formula descriptions. The 91 record IDs, maturity levels, live status, and implemented evalscripts are unchanged. The preprint on ESS Open Archive remains v3. The correction retains the following v3 names in the `v3_name` alias column.
+The [v4 supplement](gsia_preprint_v4_status_supplement_2026-12-08.csv) revises the viewer record wording and formula descriptions. The 91 record IDs, maturity levels, and live status are unchanged. The v4 record correction leaves the immediately preceding viewer’s evalscripts intact. All 37 live evalscript hashes differ from the frozen v3 supplement, so v4 omits the historical display QC scores for those rows. The preprint on ESS Open Archive remains v3. The correction retains the following v3 names in the `v3_name` alias column.
 
 | Record | v3 name | v4 name |
 |---|---|---|

@@ -22,7 +22,7 @@ The Global Spectral Index Atlas version 3 is a registry of **24 capability famil
 | **[Version 2 to version 3 erratum](preprint/gsia_preprint_v2_erratum_2026-07-25.md)** | Corrections to declared sensors, formulas, rationale, radiometry, and provenance |
 | **Audited Atlas source** | Version 3 commit `fd00b890c16105d2e011f85d9e182ec5b709ab57`, since made private; a byte-identical public Atlas-only copy of 21 relevant registry, evalscript, evidence, audit, and test files is tagged [`gsia-v3-audit`](https://github.com/globe-and-atlas/limn-atlas/tree/gsia-v3-audit) at commit `dd12f3c8e2e987480e2811599da0a11e6a23ec24` |
 
-The [2026-12-08 v4 correction note](preprint/README.md#2026-12-08--v4-viewer-correction) lists the seven renames and their v3 aliases. The 91 record IDs, maturity levels, live status, and implemented evalscripts are unchanged.
+The [2026-12-08 v4 correction note](preprint/README.md#2026-12-08--v4-viewer-correction) lists the seven renames and their v3 aliases. The 91 record IDs, maturity levels, and live status are unchanged. The v4 record correction leaves the immediately preceding viewer’s evalscripts intact. All 37 live evalscript hashes differ from the frozen v3 supplement, so v4 omits the historical display QC scores for those rows.
 
 The v4 CSV is the governed source for the current readable formula catalog. Regenerate the catalog with:
 
