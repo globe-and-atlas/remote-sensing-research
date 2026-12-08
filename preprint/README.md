@@ -1,9 +1,23 @@
 # GSIA preprint files
 
+## 2026-12-08 — v4 viewer correction
+
+The [v4 supplement](gsia_preprint_v4_status_supplement_2026-12-08.csv) revises the viewer record wording and formula descriptions. The 91 record IDs, maturity levels, live status, and implemented evalscripts are unchanged. The preprint on ESS Open Archive remains v3. The correction retains the following v3 names in the `v3_name` alias column.
+
+| Record | v3 name | v4 name |
+|---|---|---|
+| PCSII | Pyroconvection Detection Index | Thermal–Aerosol Pyroconvection Context |
+| SLSDI | Selective Logging Scar Detection Index | Forest Canopy-Gap Context Specification |
+| AFCDI | Asbestos Fiber Chrysotile Detection Index | Chrysotile Absorption-Contrast Specification |
+| APRI | Aflatoxin Pre-Harvest Risk Index | Crop Heat and Wetness Stress Specification |
+| PDCSI | Pre-Deforestation Canopy Stress Index | Canopy Red-Edge Ratio Contrast |
+| CCTTI | Cover Crop Termination Timing Index | Single-Scene Cover Greenness and Bare-Soil Contrast |
+| PCEI | Peat Carbon Exposure Index | Low-Greenness Dry-Surface Contrast |
+
 ## Current version 3 submission package
 
 Frozen, checksummed, and pinned to the immutable tag `gsia-v3-submission`
-(commit `0d79cd1`). Version 3 is the current edition of the Atlas.
+(commit `0d79cd1`). Version 3 is the current published preprint edition.
 
 | File | Purpose | In deposit |
 |---|---|---|
