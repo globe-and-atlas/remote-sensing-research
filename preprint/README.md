@@ -1,5 +1,9 @@
 # GSIA preprint files
 
+## 2026-12-08 — v4.1 display QC
+
+The [v4.1 supplement](gsia_preprint_v4.1_status_supplement_2026-12-08.csv) is v4 with a fresh display QC for the 37 live records, run against the current evalscripts through a Sentinel Hub WMS. Four context bookmarks with no specific event date moved to the strongest date within 60 days: KCDSI 2021-10-31, OWSI 2016-03-16, LRD-VSI 2021-06-30 and LISI 2021-06-02. Verdicts: 30 strong, 3 moderate (EPDI, CD-UAI, TPERI), 3 weak (MP-PDI, PDCSI, WVTDI), 1 blank (TT-API). MP-PDI keeps its X-Press Pearl date, because its only strong nearby date is before the spill. Display QC measures overlay visibility only. It is not accuracy, validation or target attribution. No other column changed.
+
 ## 2026-12-08 — v4 viewer correction
 
 The [v4 supplement](gsia_preprint_v4_status_supplement_2026-12-08.csv) revises the viewer record wording and formula descriptions. The 91 record IDs, maturity levels, and live status are unchanged. The v4 record correction leaves the immediately preceding viewer’s evalscripts intact. All 37 live evalscript hashes differ from the frozen v3 supplement, so v4 omits the historical display QC scores for those rows. The preprint on ESS Open Archive remains v3. The correction retains the following v3 names in the `v3_name` alias column.
