@@ -5,7 +5,7 @@
 - **Formula schema:** 2.0
 **Audited Atlas source:** [`0dbbace753cc4e7a2e1a3c57283413bbd1f2123c`](https://github.com/globe-and-atlas/limn-atlas/commit/0dbbace753cc4e7a2e1a3c57283413bbd1f2123c)
 
-This is the human-readable companion to the machine-readable [`gsia_preprint_v4.2_status_supplement_2026-12-08.csv`](../preprint/gsia_preprint_v4.2_status_supplement_2026-12-08.csv). The CSV is authoritative. This file is generated from it so the formulas, maturity states, method roles, and limits remain synchronized.
+This is the human-readable companion to the machine-readable [`gsia_preprint_v4.3_status_supplement_2026-12-08.csv`](../preprint/gsia_preprint_v4.3_status_supplement_2026-12-08.csv). The CSV is authoritative. This file is generated from it so the formulas, maturity states, method roles, and limits remain synchronized.
 
 GSIA is a registry of governed environmental remote-sensing method specifications. The 91-record count is inventory, not a claim of 91 unique band combinations, scientifically unprecedented equations, or validated detectors. A formula can be useful as a screening feature or research hypothesis without establishing target specificity, causal attribution, concentration, risk, or regulatory status.
 
@@ -2298,7 +2298,7 @@ PeatReflectanceHeuristic × max(0,0.3−NDVI) × max(0,NDWI+0.3) × 8
 
 **Evidence and validation.** Reviewed event context; not performance evidence. Not independently evaluated (below V1).
 
-**Context source.** [High carbon emissions from thermokarst lakes of Western Siberia](https://www.nature.com/articles/s41467-019-09592-1)
+**Context source.** [Keskitalo et al. (2021): field-mapped Peel Plateau thaw slumps](https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2021.642675/full)
 
 ---
 
@@ -3744,7 +3744,7 @@ Regenerate this document from the governed supplement:
 
 ```bash
 python3 scripts/generate_gsia_v2_formula_catalog.py \
-  preprint/gsia_preprint_v4.2_status_supplement_2026-12-08.csv \
+  preprint/gsia_preprint_v4.3_status_supplement_2026-12-08.csv \
   formulas/gsia-v2-formula-catalog.md
 ```
 

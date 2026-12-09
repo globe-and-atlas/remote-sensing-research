@@ -16,7 +16,8 @@ The Global Spectral Index Atlas version 3 is a registry of **24 capability famil
 | **[Version 3 manuscript source](preprint/gsia_preprint_v3_submission_manuscript_2026-07-25.md)** | Current pre-submission manuscript, including implementation corrections and the structural band-algebra audit |
 | **[Version 3 submission manifest](preprint/gsia_preprint_v3_submission_manifest_2026-07-26.md)** | Package checksums, completed verification, claim limits, and final upload actions |
 | **[Version 3 machine-readable supplement](preprint/gsia_preprint_v3_status_supplement_2026-07-25.csv)** | Authoritative 91-record table with formula, role, maturity, inputs, operators, limits, and audit metadata |
-| **[Version 4.2 viewer supplement](preprint/gsia_preprint_v4.2_status_supplement_2026-12-08.csv)** | Current viewer snapshot with the OWSI clear-water contrast correction and refreshed display verdict. The published preprint remains v3. |
+| **[Version 4.3 viewer supplement](preprint/gsia_preprint_v4.3_status_supplement_2026-12-08.csv)** | Current viewer snapshot with the source-reviewed TT-API bookmark at the FM2 thaw slump. The published preprint remains v3. |
+| **[Version 4.2 viewer supplement](preprint/gsia_preprint_v4.2_status_supplement_2026-12-08.csv)** | Prior viewer snapshot with the OWSI clear-water contrast correction and refreshed display verdict. The published preprint remains v3. |
 | **[Version 4 viewer correction](preprint/gsia_preprint_v4_status_supplement_2026-12-08.csv)** | Locally reconciled viewer record text, display formulas, and v3 aliases. The preprint citation still points to v3. |
 | **[GSIA method-specification catalog](formulas/gsia-v2-formula-catalog.md)** | Human-readable reference for all 91 proposed methods and their implementation status, organized by capability family |
 | **[Structural band-algebra audit](analysis/band-algebra/audit_report.md)** | Reproducible Sentinel-2 formula-space counts, established-index crosswalk, GSIA applicability, and claim limits |
@@ -25,11 +26,11 @@ The Global Spectral Index Atlas version 3 is a registry of **24 capability famil
 
 The [2026-12-08 v4 correction note](preprint/README.md#2026-12-08--v4-viewer-correction) lists the seven renames and their v3 aliases. The 91 record IDs, maturity levels, and live status are unchanged. The v4 record correction leaves the immediately preceding viewer’s evalscripts intact. All 37 live evalscript hashes differ from the frozen v3 supplement, so v4 omits the historical display QC scores for those rows.
 
-The [v4.2 CSV](preprint/gsia_preprint_v4.2_status_supplement_2026-12-08.csv) is the governed source for the current readable formula catalog. Regenerate the catalog with:
+The [v4.3 CSV](preprint/gsia_preprint_v4.3_status_supplement_2026-12-08.csv) is the governed source for the current readable formula catalog. Regenerate the catalog with:
 
 ```bash
 python3 scripts/generate_gsia_v2_formula_catalog.py \
-  preprint/gsia_preprint_v4.2_status_supplement_2026-12-08.csv \
+  preprint/gsia_preprint_v4.3_status_supplement_2026-12-08.csv \
   formulas/gsia-v2-formula-catalog.md
 ```
 
@@ -124,7 +125,7 @@ The following files are preserved for provenance but use the superseded May 2026
 - [`preprint/gsia_preprint_v1.md`](preprint/gsia_preprint_v1.md)
 - [`preprint/gsia_preprint_v1.pdf`](preprint/gsia_preprint_v1.pdf)
 
-Use the current v4.2 viewer supplement and governed formula catalog for formulas, maturity, contribution, and validation statements. Use the frozen v3 status supplement when citing the published preprint.
+Use the current v4.3 viewer supplement and governed formula catalog for formulas, maturity, contribution, and validation statements. Use the frozen v3 status supplement when citing the published preprint.
 
 ## Citation and reuse
 

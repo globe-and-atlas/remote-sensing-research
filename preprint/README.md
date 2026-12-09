@@ -1,5 +1,13 @@
 # GSIA preprint files
 
+## 2026-12-08 — v4.3 wider bookmark search
+
+The [v4.3 supplement](gsia_preprint_v4.3_status_supplement_2026-12-08.csv) changes only the TT-API row. The search-window end is August 5, 2021 at the FM2 thaw slump on the Peel Plateau, Northwest Territories. Targeted WMS display QC was strong at 5.387% visible and 2.361% high. The overlay follows exposed slump terrain and part of its debris tongue in matched True Color. The field study corroborates the geographic context. [Peel Plateau field study](https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2021.642675/full)
+
+OWSI, MP-PDI, PDCSI and WVTDI remain unresolved and retain their bookmarks. All six strong PDCSI candidates missed the sourced degradation boundaries, and strong MP-PDI candidates emphasized non-target background. The OWSI trial failed the held-out scene and showed 1.467% visibility on the cloudy Atlantic control, so its v4.2 script was retained. The [script sidecar](gsia_preprint_v4.3_status_supplement_2026-12-08.scripts.json) is unchanged. Display counts are 29 strong, four moderate, three weak and one blank. Display correspondence does not independently validate a record.
+
+Viewer commit: `e5d2b85d24f77b301b8703d4f61b64f92ab2ae15`. The CSV retains the inherited snapshot metadata for the unaffected rows. ESS Open Archive continues to publish the v3 preprint.
+
 ## 2026-12-08 — v4.2 OWSI surface contrast
 
 The [v4.2 supplement](gsia_preprint_v4.2_status_supplement_2026-12-08.csv) changes only the OWSI row from v4.1. The new evalscript uses fixed water and SWIR reflectance gates, rejects high near-infrared values as a precaution against strong glint, and displays elevated SWIR1:SWIR2 contrast. Visibility was 0.006%, 0%, and 0% on three clean open-water frames. No positive correspondence passed visual review in six sourced spill-scene attempts. A cloudy exploratory frame retained 1.455% visible signal.
