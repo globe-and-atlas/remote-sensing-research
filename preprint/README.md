@@ -2,11 +2,18 @@
 
 ## 2026-12-08 — v4.3 wider bookmark search
 
-The [v4.3 supplement](gsia_preprint_v4.3_status_supplement_2026-12-08.csv) changes only the TT-API row. The search-window end is August 5, 2021 at the FM2 thaw slump on the Peel Plateau, Northwest Territories. Targeted WMS display QC was strong at 5.387% visible and 2.361% high. The overlay follows exposed slump terrain and part of its debris tongue in matched True Color. The field study corroborates the geographic context. [Peel Plateau field study](https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2021.642675/full)
+The [v4.3 supplement](gsia_preprint_v4.3_status_supplement_2026-12-08.csv) includes the fixed TT-API bookmark at the FM2 thaw slump on the Peel Plateau. The August 5, 2021 window scored strong at 5.387% visible and 2.361% high. Matched True Color shows the signal along exposed slump terrain and part of its debris tongue. [Peel Plateau field study](https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2021.642675/full)
 
-OWSI, MP-PDI, PDCSI and WVTDI remain unresolved and retain their bookmarks. All six strong PDCSI candidates missed the sourced degradation boundaries, and strong MP-PDI candidates emphasized non-target background. The OWSI trial failed the held-out scene and showed 1.467% visibility on the cloudy Atlantic control, so its v4.2 script was retained. The [script sidecar](gsia_preprint_v4.3_status_supplement_2026-12-08.scripts.json) is unchanged. Display counts are 29 strong, four moderate, three weak and one blank. Display correspondence does not independently validate a record.
+Four records moved from M3 to M2. Their bookmarks remain documented context sites and their evalscripts are retained. The reasons are based on the former bookmark display results and the wider candidate review.
 
-Viewer commit: `e5d2b85d24f77b301b8703d4f61b64f92ab2ae15`. The CSV retains the inherited snapshot metadata for the unaffected rows. ESS Open Archive continues to publish the v3 preprint.
+- **OWSI.** The Gulf bookmark was blank at 0% visible and high. None of 12 sourced v4.3 trials matched a slick. The glint-aware trial failed the held-out scene and reached 1.467% on the cloudy Atlantic control.
+- **MP-PDI.** X-Press Pearl was weak at 8.734% visible and 0.008% high. The strong Durban candidate lit urban land, the shoreline, and broad water texture.
+- **PDCSI.** Pará was weak at 0.567% visible and 0.230% high. Only 0.40% of high-signal pixels fell inside the DETER alert polygon in the strongest alternative.
+- **WVTDI.** The Camargue was weak at 0.163% visible and 0.147% high. The best Everglades candidate remained moderate at 0.439% visible and 0.406% high.
+
+The viewer now has **33 live records**, with **29 strong of 33** and four moderate. There are 58 non-live records. This demotion reverses the v3/v4 claim of 37 live records and needs to be reflected in the next ESS Open Archive correction. The published v3 package remains a dated snapshot. The [script sidecar](gsia_preprint_v4.3_status_supplement_2026-12-08.scripts.json) is unchanged. Display results provide no independent validation.
+
+The current viewer is Atlas commit `a7cf94da7e93c9c37b494b254fae304a82b195b4`. The FM2 bookmark was introduced in `e5d2b85`. The CSV retains the inherited snapshot metadata for the unaffected rows. ESS Open Archive continues to publish the v3 preprint.
 
 ## 2026-12-08 — v4.2 OWSI surface contrast
 

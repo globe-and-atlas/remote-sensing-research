@@ -11,7 +11,7 @@ from pathlib import Path
 
 
 OUT_OF_SCOPE = re.compile(r"produced[ -]water|\bPWCI\b|\bASAI\b|\bOBEC\b|\bTRRC\b", re.I)
-EXPECTED_MATURITY = {"M1": 38, "M2": 16, "M3": 37}
+MATURITY_ORDER = ("M3", "M2", "M1")
 EXPECTED_ROLES = {
     "primary": 15,
     "variant": 10,
@@ -58,8 +58,12 @@ def main() -> int:
         raise ValueError(f"Expected 91 rows, found {len(rows)}")
     if len({row["record_id"] for row in rows}) != 91:
         raise ValueError("Record identifiers are not unique")
-    if Counter(row["maturity"] for row in rows) != EXPECTED_MATURITY:
-        raise ValueError("Maturity distribution does not match the governed release")
+    maturity = Counter(row["maturity"] for row in rows)
+    if maturity.keys() != set(MATURITY_ORDER):
+        raise ValueError("Unexpected maturity tiers in the governed release")
+    if any(row["can_render"] != ("true" if row["maturity"] == "M3" else "false") for row in rows):
+        raise ValueError("Live status does not match the maturity tier")
+    maturity_summary = "; ".join(f"{maturity[tier]} {tier}" for tier in MATURITY_ORDER)
     if Counter(row["method_role"] for row in rows) != EXPECTED_ROLES:
         raise ValueError("Method-role distribution does not match the governed release")
     if any(OUT_OF_SCOPE.search(" ".join(row.values())) for row in rows):
@@ -115,7 +119,7 @@ def main() -> int:
         "",
         "| Dimension | Distribution |",
         "|---|---|",
-        "| Maturity | 37 M3; 16 M2; 38 M1 |",
+        f"| Maturity | {maturity_summary} |",
         "| Method roles | 15 primary; 10 variant; 12 component; 1 reference; 51 research-model; 2 retired |",
         "| Contribution classes | 68 C1; 22 C2; 1 C3, all provisional |",
         "| Independent validation | 0 V1; 0 V2 |",
