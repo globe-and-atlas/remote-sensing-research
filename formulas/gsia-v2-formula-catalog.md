@@ -5,7 +5,7 @@
 - **Formula schema:** 2.0
 **Audited Atlas source:** [`0dbbace753cc4e7a2e1a3c57283413bbd1f2123c`](https://github.com/globe-and-atlas/limn-atlas/commit/0dbbace753cc4e7a2e1a3c57283413bbd1f2123c)
 
-This is the human-readable companion to the machine-readable [`gsia_preprint_v4.6_status_supplement_2026-12-14.csv`](../preprint/gsia_preprint_v4.6_status_supplement_2026-12-14.csv). The CSV is authoritative. This file is generated from it so the formulas, maturity states, method roles, and limits remain synchronized.
+This is the human-readable companion to the machine-readable [`gsia_preprint_v4.7_status_supplement_2026-12-15.csv`](../preprint/gsia_preprint_v4.7_status_supplement_2026-12-15.csv). The CSV is authoritative. This file is generated from it so the formulas, maturity states, method roles, and limits remain synchronized.
 
 GSIA is a registry of governed environmental remote-sensing method specifications. The 91-record count is inventory, not a claim of 91 unique band combinations, scientifically unprecedented equations, or validated detectors. A formula can be useful as a screening feature or research hypothesis without establishing target specificity, causal attribution, concentration, risk, or regulatory status.
 
@@ -22,7 +22,7 @@ GSIA is a registry of governed environmental remote-sensing method specification
 
 | Dimension | Distribution |
 |---|---|
-| Maturity | 22 M3; 31 M2; 38 M1 |
+| Maturity | 18 M3; 35 M2; 38 M1 |
 | Method roles | 15 primary; 10 variant; 12 component; 1 reference; 51 research-model; 2 retired |
 | Contribution classes | 68 C1; 22 C2; 1 C3, all provisional |
 | Independent validation | 0 V1; 0 V2 |
@@ -42,7 +42,7 @@ GSIA is a registry of governed environmental remote-sensing method specification
 | 9 | [CSRC](#csrc) - Surface Scum Context Composite | Aquatic Blooms & Pigments | variant | M3 | Live screening proxy |
 | 10 | [SWRI](#swri) - Sewage-Water Release Index | Water Condition & Plumes | research-model | M2 | Executable but non-live |
 | 11 | [DWCI](#dwci) - Drinking Water Catchment Injury Index | Water Condition & Plumes | research-model | M2 | Executable but non-live |
-| 12 | [RRFI](#rrfi) - Riparian Dry-Bare Context Composite | Riparian & Floodplain Condition | variant | M3 | Live screening proxy |
+| 12 | [RRFI](#rrfi) - Riparian Dry-Bare Context Composite | Riparian & Floodplain Condition | variant | M2 | Executable but non-live |
 | 13 | [EPDI](#epdi) - Bare-Surface and Water-Turbidity Context | Water Condition & Plumes | primary | M2 | Executable but non-live |
 | 14 | [RDOCI](#rdoci) - CDOM Spectral-Slope Research Specification | Water Condition & Plumes | research-model | M1 | Retrieval workflow required |
 | 15 | [CTPSTI](#ctpsti) - Phytoplankton Pigment Contrast Feature | Aquatic Blooms & Pigments | component | M1 | Formula specified; not implemented in Atlas |
@@ -80,8 +80,8 @@ GSIA is a registry of governed environmental remote-sensing method specification
 | 47 | [UCIEI](#uciei) - Urban Cool Infrastructure Effectiveness Index | Urban Surface Condition | research-model | M1 | Formula specified; not implemented in Atlas |
 | 48 | [PCADI](#pcadi) - Dark Paved-Surface Context | Urban Surface Condition | component | M3 | Live screening proxy |
 | 49 | [CSDEI](#csdei) - Construction Site Silica Dust Emission Index | Urban Surface Condition | research-model | M1 | Formula specified; not implemented in Atlas |
-| 50 | [LFGVI](#lfgvi) - Landfill Vegetation-Stress Context | Landfill Surface Context | component | M3 | Live screening proxy |
-| 51 | [LRD-VSI](#lrd-vsi) - Vegetation-Moisture Anomaly Context | Landfill Surface Context | component | M3 | Live screening proxy |
+| 50 | [LFGVI](#lfgvi) - Landfill Vegetation-Stress Context | Landfill Surface Context | component | M2 | Executable but non-live |
+| 51 | [LRD-VSI](#lrd-vsi) - Vegetation-Moisture Anomaly Context | Landfill Surface Context | component | M2 | Executable but non-live |
 | 52 | [TT-API](#tt-api) - Wet Exposed-Peat Context | Permafrost & Peat Change | component | M3 | Live screening proxy |
 | 53 | [TPERI](#tperi) - Thermokarst Pond-Edge Context | Permafrost & Peat Change | component | M2 | Executable but non-live |
 | 54 | [PCEI](#pcei) - Low-Greenness Dry-Surface Contrast | Permafrost & Peat Change | primary | M3 | Live screening proxy |
@@ -102,7 +102,7 @@ GSIA is a registry of governed environmental remote-sensing method specification
 | 69 | [DLPEHI](#dlpehi) - Sparse-Vegetation and Bare-Soil Dryland Context | Dryland Surface Processes | component | M2 | Executable but non-live |
 | 70 | [AIBEAI](#aibeai) - Arroyo Incision and Bank Erosion Activity Index | Dryland Surface Processes | research-model | M2 | Executable but non-live |
 | 71 | [PWTDI](#pwtdi) - Peatland Water-Table Calibration Model | Wetland Hydrology | research-model | M2 | Field calibration required |
-| 72 | [MHSSP](#mhssp) - Open Anoxic-Surface Context Proxy | Wetland Gas Surface Context | component | M3 | Live screening proxy |
+| 72 | [MHSSP](#mhssp) - Open Anoxic-Surface Context Proxy | Wetland Gas Surface Context | component | M2 | Executable but non-live |
 | 73 | [TFIDI](#tfidi) - Single-Date Tidal-Zone Wetness Context | Wetland Hydrology | component | M3 | Live screening proxy |
 | 74 | [WDPTZI](#wdptzi) - Peat Moisture Transition Proxy | Wetland Hydrology | component | M2 | Executable but non-live |
 | 75 | [IPVSI](#ipvsi) - Dense-Canopy Red-Edge Ratio Context | Wetland Vegetation Structure | primary | M2 | Executable but non-live |
@@ -396,7 +396,7 @@ clip(AER_AI_340_380 / 3.5, 0, 1)
 - **Units:** Scaled native UV aerosol-index value
 - **Calibration:** Uncalibrated
 
-**Physical rationale.** The live layer displays the TROPOMI 340/380 nm UV Absorbing Aerosol Index. It does not calculate AOD340/AOD550 or distinguish smoldering from flaming combustion.
+**Physical rationale.** The live layer displays the TROPOMI 340/380 nm UV Absorbing Aerosol Index. Smoke and desert dust both raise it. It does not calculate AOD340/AOD550 or distinguish smoldering from flaming combustion.
 
 **Intended use and inference limit.** Documents absorbing-aerosol plume context; composition and fire-type inference require additional aerosol products and labels.
 
@@ -1078,8 +1078,8 @@ Not implemented in the current Atlas release.
 - **Domain:** Water Quality & Freshwater (`waterquality`)
 - **Capability role:** variant in Riparian & Floodplain Condition
 - **Contribution:** C1 - Provisional; entry-level prior-art review pending
-- **Maturity:** M3 - Live catalog visualization
-- **Formula status:** Live screening proxy
+- **Maturity:** M2 - Non-live executable formula
+- **Formula status:** Executable but non-live
 - **Required inputs:** Sentinel-2
 - **Formula version:** 2.0
 
@@ -1092,19 +1092,19 @@ Not implemented in the current Atlas release.
 **Implemented or retained legacy formula**
 
 ```text
-max(0, 0.3−NDVI) × max(0, −NDWI) × max(0, BSI) × 40
+Not implemented in the current Atlas release.
 ```
 
-- **Temporal operator:** Single-scene
-- **Spatial operator:** Per-pixel
+- **Temporal operator:** Declared workflow; not implemented in Atlas
+- **Spatial operator:** Declared workflow; not implemented in Atlas
 - **Units:** Uncalibrated dimensionless screening score
 - **Calibration:** Uncalibrated
 
-**Physical rationale.** The live layer is a single-scene dry, sparsely vegetated, bare-surface feature. It does not measure riparian loss or channel decline without a baseline and spatial masks.
+**Physical rationale.** The retained script is a single-scene dry, sparsely vegetated, bare-surface feature. It does not measure riparian loss or channel decline without a baseline and spatial masks.
 
-**Intended use and inference limit.** Surfaces candidate dry/bare riparian context for time-series analysis.
+**Intended use and inference limit.** Compare the retained dry, bare-surface feature inside a mapped river corridor with upland controls before proposing a live proof target.
 
-**Evidence and validation.** Reviewed event context; not performance evidence. Not independently evaluated (below V1).
+**Evidence and validation.** Context location only. Not independently evaluated (below V1).
 
 **Context source.** [USGS Upper Rio Grande streamflow and climate response study](https://pubs.usgs.gov/publication/sir20215138)
 
@@ -2188,8 +2188,8 @@ Not implemented in the current Atlas release.
 - **Domain:** Urban & Infrastructure (`urban`)
 - **Capability role:** component in Landfill Surface Context
 - **Contribution:** C1 - Provisional; entry-level prior-art review pending
-- **Maturity:** M3 - Live catalog visualization
-- **Formula status:** Live screening proxy
+- **Maturity:** M2 - Non-live executable formula
+- **Formula status:** Executable but non-live
 - **Required inputs:** Sentinel-2
 - **Formula version:** 2.0
 
@@ -2202,19 +2202,19 @@ LandfillMask × temporal vegetation anomaly × spatial-pattern features × field
 **Implemented or retained legacy formula**
 
 ```text
-max(0,0.5−NDVI) × max(0,0.2−RedEdgeContrast) × max(0,0.3−NDMI) × 20
+Not implemented in the current Atlas release.
 ```
 
-- **Temporal operator:** Single-scene
-- **Spatial operator:** Per-pixel
+- **Temporal operator:** Declared workflow; not implemented in Atlas
+- **Spatial operator:** Declared workflow; not implemented in Atlas
 - **Units:** Uncalibrated dimensionless screening score
 - **Calibration:** Uncalibrated
 
-**Physical rationale.** The live code contains no annular/ring-pattern operator and vegetation stress is not specific to landfill gas.
+**Physical rationale.** The retained script contains no annular/ring-pattern operator and vegetation stress is not specific to landfill gas.
 
-**Intended use and inference limit.** Vegetation-stress context for landfill inspection when combined with geology and field gas measurements.
+**Intended use and inference limit.** Compare the retained vegetation feature over several seasons with similar nearby fields and field gas measurements before proposing a live proof target.
 
-**Evidence and validation.** Reviewed event context; not performance evidence. Not independently evaluated (below V1).
+**Evidence and validation.** Context location only. Not independently evaluated (below V1).
 
 **Context source.** [NYSDEC notice: Seneca Meadows Valley Infill project](https://dec.ny.gov/news/environmental-notice-bulletin/2024-04-10/seqr/towns-of-seneca-falls-and-waterloo-seneca-meadows-inc-valley-infill-project)
 
@@ -2226,8 +2226,8 @@ max(0,0.5−NDVI) × max(0,0.2−RedEdgeContrast) × max(0,0.3−NDMI) × 20
 - **Domain:** Urban & Infrastructure (`urban`)
 - **Capability role:** component in Landfill Surface Context
 - **Contribution:** C1 - Provisional; entry-level prior-art review pending
-- **Maturity:** M3 - Live catalog visualization
-- **Formula status:** Live screening proxy
+- **Maturity:** M2 - Non-live executable formula
+- **Formula status:** Executable but non-live
 - **Required inputs:** Sentinel-2
 - **Formula version:** 2.0
 
@@ -2240,19 +2240,19 @@ LandfillMask × downslope flow path × temporal vegetation and water anomaly
 **Implemented or retained legacy formula**
 
 ```text
-max(0,0.4−NDVI) × max(0,NDWI+0.2) × 5
+Not implemented in the current Atlas release.
 ```
 
-- **Temporal operator:** Single-scene
-- **Spatial operator:** Per-pixel
+- **Temporal operator:** Declared workflow; not implemented in Atlas
+- **Spatial operator:** Declared workflow; not implemented in Atlas
 - **Units:** Uncalibrated dimensionless screening score
 - **Calibration:** Uncalibrated
 
-**Physical rationale.** The live formula contains no landfill boundary, downslope channel, baseline, or source attribution.
+**Physical rationale.** The retained script contains no landfill boundary, downslope channel, baseline, or source attribution.
 
-**Intended use and inference limit.** Wet, low-vegetation context for designing a field-verified leachate study.
+**Intended use and inference limit.** Compare the retained wet, low-vegetation feature with mapped ponds and field-sampled leachate sites before proposing a live proof target.
 
-**Evidence and validation.** Reviewed event context; not performance evidence. Not independently evaluated (below V1).
+**Evidence and validation.** Context location only. Not independently evaluated (below V1).
 
 **Context source.** [NYSDEC notice: Seneca Meadows Valley Infill project](https://dec.ny.gov/news/environmental-notice-bulletin/2024-04-10/seqr/towns-of-seneca-falls-and-waterloo-seneca-meadows-inc-valley-infill-project)
 
@@ -2550,8 +2550,8 @@ I[NDWI>0.1 and NDVI<0.15 and NDCI<0.05] × max(0, NDWI) × 3
 - **Domain:** Wetland & Peatland (`wetland`)
 - **Capability role:** component in Wetland Gas Surface Context
 - **Contribution:** C1 - Provisional; entry-level prior-art review pending
-- **Maturity:** M3 - Live catalog visualization
-- **Formula status:** Live screening proxy
+- **Maturity:** M2 - Non-live executable formula
+- **Formula status:** Executable but non-live
 - **Required inputs:** Sentinel-2 L2A
 - **Formula version:** 2.0
 
@@ -2564,19 +2564,19 @@ Surface-context features combined with an atmospheric methane retrieval (e.g. TR
 **Implemented or retained legacy formula**
 
 ```text
-max(0,NDWI) × max(0, 0.3−NDVI) × max(0, 0.1−(B05−B04)/(B05+B04)) × 20
+Not implemented in the current Atlas release.
 ```
 
-- **Temporal operator:** Single-scene
-- **Spatial operator:** Per-pixel
+- **Temporal operator:** Declared workflow; not implemented in Atlas
+- **Spatial operator:** Declared workflow; not implemented in Atlas
 - **Units:** Uncalibrated dimensionless screening score
 - **Calibration:** Uncalibrated
 
-**Physical rationale.** The live formula identifies wet, low-vegetation, low-red-edge surfaces. The red-edge term is a fixed threshold, not the advertised normalization against a local maximum. It does not measure methane flux or identify emission hotspots, and the live layer uses no TROPOMI data.
+**Physical rationale.** The retained script identifies wet, low-vegetation, low-red-edge surfaces. The red-edge term is a fixed threshold, not the advertised normalization against a local maximum. It does not measure methane flux or identify emission hotspots, and the retained script uses no TROPOMI data.
 
-**Intended use and inference limit.** Candidate surface-context feature for studies with chamber, tower, or atmospheric methane measurements.
+**Intended use and inference limit.** Compare the retained surface feature with turbid-water controls and chamber or tower methane measurements before proposing a live proof target.
 
-**Evidence and validation.** Reviewed event context; not performance evidence. Not independently evaluated (below V1).
+**Evidence and validation.** Context location only. Not independently evaluated (below V1).
 
 **Context source.** [NASA DeltaX Project / USGS Wetlands Center](https://deltax.jpl.nasa.gov/)
 
@@ -3744,7 +3744,7 @@ Regenerate this document from the governed supplement:
 
 ```bash
 python3 scripts/generate_gsia_v2_formula_catalog.py \
-  preprint/gsia_preprint_v4.6_status_supplement_2026-12-14.csv \
+  preprint/gsia_preprint_v4.7_status_supplement_2026-12-15.csv \
   formulas/gsia-v2-formula-catalog.md
 ```
 

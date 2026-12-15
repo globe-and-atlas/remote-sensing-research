@@ -1,5 +1,12 @@
 # Session Log
 
+## 2026-12-15 — GSIA v4.7 withdraws four records
+
+- Status: Daniel approved commit and push on 2026-12-15. Agent: Claude Code. v4.6 was committed and pushed on 2026-12-14 (29fc19d).
+- `preprint/gsia_preprint_v4.7_status_supplement_2026-12-15.csv` changes five rows from v4.6: MHSSP, LRD-VSI, LFGVI and RRFI move to M2, and SACI's wording names dust as well as smoke. Daniel asked for Codex's review of the live records to be applied.
+- The viewer has 18 live records, 17 strong and one moderate. The formula catalog was regenerated from v4.7. Strict reconciliation reports zero drift.
+- Evidence levels live in the limn-atlas registry only; the supplement has no column for them.
+
 ## 2026-12-14 — GSIA v4.6 restores KCDSI
 
 - Status: Local, not committed. Agent: Claude Code. v4.5 was committed and pushed earlier the same day (a078b4b).
@@ -102,3 +109,4 @@ Feynman gap: Context and arithmetic were checked. Independent target validation 
 - 2026-12-08 23:09 — commit: docs: reconcile v4.3 with 33 live GSIA records | README.md,formulas/gsia-v2-formula-catalog.md,preprint/README.md,preprint/gsia_preprint_v4.3_status_supplement_2026-12-08.csv,scripts/generate_gsia_v2_formula_catalog.py
 - 2026-12-14 19:29 — commit: docs: publish GSIA v4.4 supplement with seven reviewed bookmarks | README.md,formulas/gsia-v2-formula-catalog.md,knowledge/SESSION.md,preprint/README.md,preprint/gsia_preprint_v4.4_status_supplement_2026-12-14.csv
 - 2026-12-14 22:11 — commit: docs: publish GSIA v4.5 supplement with twelve demotions | README.md,formulas/gsia-v2-formula-catalog.md,knowledge/SESSION.md,preprint/README.md,preprint/gsia_preprint_v4.5_status_supplement_2026-12-14.csv
+- 2026-12-14 22:58 — commit: docs: publish GSIA v4.6 supplement restoring KCDSI | README.md,formulas/gsia-v2-formula-catalog.md,knowledge/SESSION.md,preprint/README.md,preprint/gsia_preprint_v4.6_status_supplement_2026-12-14.csv

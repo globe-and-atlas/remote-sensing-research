@@ -1,5 +1,20 @@
 # GSIA preprint files
 
+## 2026-12-15 — v4.7 withdraws four records
+
+The [v4.7 supplement](gsia_preprint_v4.7_status_supplement_2026-12-15.csv) changes five rows from v4.6. A second AI-assisted review of the 22 live records found four whose overlay did not support the record's purpose. They are now context-only (M2), and their evalscripts are retained unchanged:
+
+- **MHSSP.** Followed the turbid Mississippi River plume, not oxygen-poor wetland surfaces.
+- **LRD-VSI.** Lit ordinary ponds and the river near the Seneca Meadows landfill.
+- **LFGVI.** Lit the bare surface of the landfill and bare lots in town, not stressed vegetation.
+- **RRFI.** Lit dry open ground across the Santa Fe frame, not the river corridor.
+
+SACI stays live. Its wording now says that smoke and desert dust both raise the aerosol index.
+
+The viewer now has **18 live records**, with **17 strong of 18** and one moderate. There are 73 non-live records (35 M2 and 38 M1). The other 86 rows are identical to v4.6, and so is the [script sidecar](gsia_preprint_v4.7_status_supplement_2026-12-15.scripts.json).
+
+The viewer also gives each live record an evidence level. This supplement has no column for it. BH-DFSI and CD-UAI are cross-site tested, eight records are demonstrated, and eight are experimental. No record reaches V1, and simpler standard methods did as well or better overall on both cross-site records. The tables are in the [Limn Atlas evidence folder](https://github.com/globe-and-atlas/limn-atlas/tree/main/docs/evidence).
+
 ## 2026-12-14 — v4.6 restores KCDSI
 
 The [v4.6 supplement](gsia_preprint_v4.6_status_supplement_2026-12-14.csv) changes one row from v4.5. KCDSI returns to live (M3) with a new bookmark on the Pebble Beach and Carmel Bay coast of the Monterey Peninsula, zoom 13, window end October 20, 2021.
