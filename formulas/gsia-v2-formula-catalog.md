@@ -5,7 +5,7 @@
 - **Formula schema:** 2.0
 **Audited Atlas source:** [`0dbbace753cc4e7a2e1a3c57283413bbd1f2123c`](https://github.com/globe-and-atlas/limn-atlas/commit/0dbbace753cc4e7a2e1a3c57283413bbd1f2123c)
 
-This is the human-readable companion to the machine-readable [`gsia_preprint_v4.4_status_supplement_2026-12-14.csv`](../preprint/gsia_preprint_v4.4_status_supplement_2026-12-14.csv). The CSV is authoritative. This file is generated from it so the formulas, maturity states, method roles, and limits remain synchronized.
+This is the human-readable companion to the machine-readable [`gsia_preprint_v4.5_status_supplement_2026-12-14.csv`](../preprint/gsia_preprint_v4.5_status_supplement_2026-12-14.csv). The CSV is authoritative. This file is generated from it so the formulas, maturity states, method roles, and limits remain synchronized.
 
 GSIA is a registry of governed environmental remote-sensing method specifications. The 91-record count is inventory, not a claim of 91 unique band combinations, scientifically unprecedented equations, or validated detectors. A formula can be useful as a screening feature or research hypothesis without establishing target specificity, causal attribution, concentration, risk, or regulatory status.
 
@@ -22,7 +22,7 @@ GSIA is a registry of governed environmental remote-sensing method specification
 
 | Dimension | Distribution |
 |---|---|
-| Maturity | 33 M3; 20 M2; 38 M1 |
+| Maturity | 21 M3; 32 M2; 38 M1 |
 | Method roles | 15 primary; 10 variant; 12 component; 1 reference; 51 research-model; 2 retired |
 | Contribution classes | 68 C1; 22 C2; 1 C3, all provisional |
 | Independent validation | 0 V1; 0 V2 |
@@ -43,16 +43,16 @@ GSIA is a registry of governed environmental remote-sensing method specification
 | 10 | [SWRI](#swri) - Sewage-Water Release Index | Water Condition & Plumes | research-model | M2 | Executable but non-live |
 | 11 | [DWCI](#dwci) - Drinking Water Catchment Injury Index | Water Condition & Plumes | research-model | M2 | Executable but non-live |
 | 12 | [RRFI](#rrfi) - Riparian Dry-Bare Context Composite | Riparian & Floodplain Condition | variant | M3 | Live screening proxy |
-| 13 | [EPDI](#epdi) - Bare-Surface and Water-Turbidity Context | Water Condition & Plumes | primary | M3 | Live screening proxy |
+| 13 | [EPDI](#epdi) - Bare-Surface and Water-Turbidity Context | Water Condition & Plumes | primary | M2 | Executable but non-live |
 | 14 | [RDOCI](#rdoci) - CDOM Spectral-Slope Research Specification | Water Condition & Plumes | research-model | M1 | Retrieval workflow required |
 | 15 | [CTPSTI](#ctpsti) - Phytoplankton Pigment Contrast Feature | Aquatic Blooms & Pigments | component | M1 | Formula specified; not implemented in Atlas |
 | 16 | [DTPSI](#dtpsi) - Dam Thermal Plume Stratification Index | Water Condition & Plumes | research-model | M1 | Formula specified; not implemented in Atlas |
 | 17 | [GMCPI](#gmcpi) - Glacial Meltwater Chemistry Proxy Index | Water Condition & Plumes | research-model | M2 | Executable but non-live |
-| 18 | [FCLI](#fcli) - Floodplain SWIR-Vegetation Context | Riparian & Floodplain Condition | primary | M3 | Live screening proxy |
+| 18 | [FCLI](#fcli) - Floodplain SWIR-Vegetation Context | Riparian & Floodplain Condition | primary | M2 | Executable but non-live |
 | 19 | [HABSDI](#habsdi) - HAB Species-Level Discrimination Index | Aquatic Blooms & Pigments | research-model | M1 | Formula specified; not implemented in Atlas |
-| 20 | [SMPDI](#smpdi) - Floating-Material Spectral Contrast | Floating & Surface Material | primary | M3 | Live screening proxy |
-| 21 | [CBSDI](#cbsdi) - Coral Brightness Context Proxy | Coastal Habitat Condition | primary | M3 | Live screening proxy |
-| 22 | [KCDSI](#kcdsi) - Floating or Shallow-Water Vegetation Context | Floating & Surface Material | variant | M3 | Live screening proxy |
+| 20 | [SMPDI](#smpdi) - Floating-Material Spectral Contrast | Floating & Surface Material | primary | M2 | Executable but non-live |
+| 21 | [CBSDI](#cbsdi) - Coral Brightness Context Proxy | Coastal Habitat Condition | primary | M2 | Executable but non-live |
+| 22 | [KCDSI](#kcdsi) - Floating or Shallow-Water Vegetation Context | Floating & Surface Material | variant | M2 | Executable but non-live |
 | 23 | [OWSI](#owsi) - Oil-Related Surface Contrast Proxy | Floating & Surface Material | variant | M2 | Executable but non-live |
 | 24 | [MDSPI](#mdspi) - Mangrove Dieback Spatial Pattern Index | Coastal Habitat Condition | research-model | M2 | Executable but non-live |
 | 25 | [SGDCI](#sgdci) - Submarine Groundwater Discharge Chemistry Index | Water Condition & Plumes | research-model | M1 | Formula specified; not implemented in Atlas |
@@ -67,7 +67,7 @@ GSIA is a registry of governed environmental remote-sensing method specification
 | 34 | [IWUEI](#iwuei) - Irrigation Water Use Efficiency Index | Agricultural Management | research-model | M1 | Formula specified; not implemented in Atlas |
 | 35 | [WDA-CSI](#wda-csi) - Wetland-Agriculture Edge Context | Riparian & Floodplain Condition | variant | M3 | Live screening proxy |
 | 36 | [TRSI](#trsi) - Tailings River Shock Index | Water Condition & Plumes | research-model | M2 | Executable but non-live |
-| 37 | [TDR-ASI](#tdr-asi) - Mining Iron-SWIR Context Proxy | Mining Surfaces & Risk | primary | M3 | Live screening proxy |
+| 37 | [TDR-ASI](#tdr-asi) - Mining Iron-SWIR Context Proxy | Mining Surfaces & Risk | primary | M2 | Executable but non-live |
 | 38 | [AMDPHI](#amdphi) - AMD Iron-Mineral Calibration Specification | Mining Surfaces & Risk | retired | M1 | Rebuild required |
 | 39 | [TDSII](#tdsii) - Tailings Change-Risk Calibration Model | Mining Surfaces & Risk | research-model | M1 | Calibrated model required |
 | 40 | [REESAI](#reesai) - Rare Earth Element Surface Anomaly Index | Mining Surfaces & Risk | research-model | M1 | Formula specified; not implemented in Atlas |
@@ -83,14 +83,14 @@ GSIA is a registry of governed environmental remote-sensing method specification
 | 50 | [LFGVI](#lfgvi) - Landfill Vegetation-Stress Context | Landfill Surface Context | component | M3 | Live screening proxy |
 | 51 | [LRD-VSI](#lrd-vsi) - Vegetation-Moisture Anomaly Context | Landfill Surface Context | component | M3 | Live screening proxy |
 | 52 | [TT-API](#tt-api) - Wet Exposed-Peat Context | Permafrost & Peat Change | component | M3 | Live screening proxy |
-| 53 | [TPERI](#tperi) - Thermokarst Pond-Edge Context | Permafrost & Peat Change | component | M3 | Live screening proxy |
+| 53 | [TPERI](#tperi) - Thermokarst Pond-Edge Context | Permafrost & Peat Change | component | M2 | Executable but non-live |
 | 54 | [PCEI](#pcei) - Low-Greenness Dry-Surface Contrast | Permafrost & Peat Change | primary | M3 | Live screening proxy |
-| 55 | [SABSI](#sabsi) - Bright-Snow Red-Green Context | Snow Pigment Context | primary | M3 | Live screening proxy |
+| 55 | [SABSI](#sabsi) - Bright-Snow Red-Green Context | Snow Pigment Context | primary | M2 | Executable but non-live |
 | 56 | [FGDCI](#fgdci) - Frozen Ground Dielectric Change Index | Permafrost & Peat Change | research-model | M2 | Executable but non-live |
 | 57 | [MEPSI](#mepsi) - Open Shallow-Water Pond Context | Wetland Gas Surface Context | component | M3 | Live screening proxy |
 | 58 | [ALSI](#alsi) - Active Layer Depth Thermal-Spectral Composite | Permafrost & Peat Change | research-model | M1 | Formula specified; not implemented in Atlas |
 | 59 | [PDCSI](#pdcsi) - Canopy Red-Edge Ratio Contrast | Forest Canopy Condition | primary | M2 | Executable but non-live |
-| 60 | [LISI](#lisi) - Canopy NIR/SWIR Structural Contrast | Forest Canopy Condition | variant | M3 | Live screening proxy |
+| 60 | [LISI](#lisi) - Canopy NIR/SWIR Structural Contrast | Forest Canopy Condition | variant | M2 | Executable but non-live |
 | 61 | [UBCDI](#ubcdi) - Understory vs. Canopy Burn Discrimination Index | Fire Effects & Recovery | research-model | M2 | Executable but non-live |
 | 62 | [FEDGI](#fedgi) - Forest Edge Degradation Gradient Index | Forest Disturbance & Carbon | research-model | M2 | Executable but non-live |
 | 63 | [SLSDI](#slsdi) - Forest Canopy-Gap Context Specification | Forest Disturbance & Carbon | research-model | M2 | Executable but non-live |
@@ -99,13 +99,13 @@ GSIA is a registry of governed environmental remote-sensing method specification
 | 66 | [SBCI](#sbci) - Sabkha Brine Chemistry Index | Dryland Surface Processes | research-model | M1 | Formula specified; not implemented in Atlas |
 | 67 | [CSCAI](#cscai) - Caliche Surface Carbonate Accumulation Index | Dryland Surface Processes | research-model | M1 | Formula specified; not implemented in Atlas |
 | 68 | [DEFPI](#defpi) - Dust Emission Flux Proxy Index | Dryland Surface Processes | research-model | M1 | Formula specified; not implemented in Atlas |
-| 69 | [DLPEHI](#dlpehi) - Sparse-Vegetation and Bare-Soil Dryland Context | Dryland Surface Processes | component | M3 | Live screening proxy |
+| 69 | [DLPEHI](#dlpehi) - Sparse-Vegetation and Bare-Soil Dryland Context | Dryland Surface Processes | component | M2 | Executable but non-live |
 | 70 | [AIBEAI](#aibeai) - Arroyo Incision and Bank Erosion Activity Index | Dryland Surface Processes | research-model | M2 | Executable but non-live |
 | 71 | [PWTDI](#pwtdi) - Peatland Water-Table Calibration Model | Wetland Hydrology | research-model | M2 | Field calibration required |
 | 72 | [MHSSP](#mhssp) - Open Anoxic-Surface Context Proxy | Wetland Gas Surface Context | component | M3 | Live screening proxy |
 | 73 | [TFIDI](#tfidi) - Single-Date Tidal-Zone Wetness Context | Wetland Hydrology | component | M3 | Live screening proxy |
-| 74 | [WDPTZI](#wdptzi) - Peat Moisture Transition Proxy | Wetland Hydrology | component | M3 | Live screening proxy |
-| 75 | [IPVSI](#ipvsi) - Dense-Canopy Red-Edge Ratio Context | Wetland Vegetation Structure | primary | M3 | Live screening proxy |
+| 74 | [WDPTZI](#wdptzi) - Peat Moisture Transition Proxy | Wetland Hydrology | component | M2 | Executable but non-live |
+| 75 | [IPVSI](#ipvsi) - Dense-Canopy Red-Edge Ratio Context | Wetland Vegetation Structure | primary | M2 | Executable but non-live |
 | 76 | [WVTDI](#wvtdi) - Wetland Vegetation-Water Balance Context | Wetland Vegetation Structure | variant | M2 | Executable but non-live |
 | 77 | [CMSTI](#cmsti) - Clay-Mineral Absorption-Position Model | Hyperspectral Materials | research-model | M1 | Spectral fitting required |
 | 78 | [MPSSFI](#mpssfi) - Methane Matched-Filter Research Specification | Atmospheric Methane & Carbon | research-model | M1 | Atmospheric retrieval required |
@@ -768,8 +768,8 @@ Not implemented in the current Atlas release.
 - **Domain:** Water Quality & Freshwater (`waterquality`)
 - **Capability role:** primary in Water Condition & Plumes
 - **Contribution:** C1 - Provisional; entry-level prior-art review pending
-- **Maturity:** M3 - Live catalog visualization
-- **Formula status:** Live screening proxy
+- **Maturity:** M2 - Non-live executable formula
+- **Formula status:** Executable but non-live
 - **Required inputs:** Sentinel-2
 - **Formula version:** 2.0
 
@@ -782,19 +782,19 @@ Not implemented in the current Atlas release.
 **Implemented or retained legacy formula**
 
 ```text
-0.5 × BareSurfaceHeuristic + 3 × TurbidityContrast × WaterGate
+Not implemented in the current Atlas release.
 ```
 
-- **Temporal operator:** Single-scene
-- **Spatial operator:** Per-pixel
+- **Temporal operator:** Declared workflow; not implemented in Atlas
+- **Spatial operator:** Declared workflow; not implemented in Atlas
 - **Units:** Uncalibrated dimensionless screening score
 - **Calibration:** Uncalibrated
 
-**Physical rationale.** The live formula adds same-pixel bare-surface and water-turbidity features. It does not compute upslope/downstream linkage, change, or persistence.
+**Physical rationale.** The retained script adds same-pixel bare-surface and water-turbidity features. It does not compute upslope/downstream linkage, change, or persistence.
 
-**Intended use and inference limit.** Context layer for designing an erosion-delivery time-series study.
+**Intended use and inference limit.** Compare the retained bare-surface and turbidity feature with mapped sediment plumes and clear-water controls before proposing a live proof target.
 
-**Evidence and validation.** Reviewed event context; not performance evidence. Not independently evaluated (below V1).
+**Evidence and validation.** Context location only. Not independently evaluated (below V1).
 
 **Context source.** [California DWR Pajaro River levee break response (2023)](https://water.ca.gov/News/Blog/2023/Mar-23/DWR-Supports-Flood-Fight-Efforts-at-Pajaro-River-Levee-Break)
 
@@ -986,7 +986,7 @@ max(0, RedGreenContrast + 0.05) × WaterGate × 6
 
 **Evidence and validation.** Reviewed event context; not performance evidence. Not independently evaluated (below V1).
 
-**Context source.** [Scientific Reports study on anthropogenic change in Pearl River Estuary sediment dynamics](https://www.nature.com/articles/s41598-021-96183-0)
+**Context source.** [NASA Earth Observatory: Growing Deltas in Atchafalaya Bay](https://science.nasa.gov/earth/earth-observatory/world-of-change/wax-lake/)
 
 ---
 
@@ -1116,8 +1116,8 @@ max(0, 0.3−NDVI) × max(0, −NDWI) × max(0, BSI) × 40
 - **Domain:** Water Quality & Freshwater (`waterquality`)
 - **Capability role:** primary in Riparian & Floodplain Condition
 - **Contribution:** C1 - Provisional; entry-level prior-art review pending
-- **Maturity:** M3 - Live catalog visualization
-- **Formula status:** Live screening proxy
+- **Maturity:** M2 - Non-live executable formula
+- **Formula status:** Executable but non-live
 - **Required inputs:** Sentinel-2
 - **Formula version:** 2.0
 
@@ -1130,19 +1130,19 @@ SWIR2 anomaly after inundation × next-season vegetation suppression
 **Implemented or retained legacy formula**
 
 ```text
-max(0, B12−0.18) × max(0, 0.4−NDVI) × 8
+Not implemented in the current Atlas release.
 ```
 
-- **Temporal operator:** Single-scene
-- **Spatial operator:** Per-pixel
+- **Temporal operator:** Declared workflow; not implemented in Atlas
+- **Spatial operator:** Declared workflow; not implemented in Atlas
 - **Units:** Uncalibrated dimensionless screening score
 - **Calibration:** Uncalibrated
 
-**Physical rationale.** The live layer is a single-scene SWIR2 and low-vegetation feature. It does not compute an anomaly, flood history, contamination, or next-season response.
+**Physical rationale.** The retained script is a single-scene SWIR2 and low-vegetation feature. It does not compute an anomaly, flood history, contamination, or next-season response.
 
-**Intended use and inference limit.** Identifies candidate floodplain surface context for a longitudinal contamination study.
+**Intended use and inference limit.** Compare the retained SWIR2 and low-vegetation feature with mapped flood sediment and paved-surface controls before proposing a live proof target.
 
-**Evidence and validation.** Reviewed event context; not performance evidence. Not independently evaluated (below V1).
+**Evidence and validation.** Context location only. Not independently evaluated (below V1).
 
 **Context source.** [EPA Harvey Response / USGS Sediment Studies](https://www.epa.gov/archive/epa/newsreleases/status-water-systems-areas-affected-harvey.html)
 
@@ -1198,8 +1198,8 @@ max(0, NDCI) × max(0, −NDWI) × OrganicSurfaceHeuristic × 10
 - **Domain:** Marine & Coastal (`marine`)
 - **Capability role:** primary in Floating & Surface Material
 - **Contribution:** C1 - Provisional; entry-level prior-art review pending
-- **Maturity:** M3 - Live catalog visualization
-- **Formula status:** Live screening proxy
+- **Maturity:** M2 - Non-live executable formula
+- **Formula status:** Executable but non-live
 - **Required inputs:** Sentinel-2 L2A
 - **Formula version:** 2.0
 
@@ -1212,19 +1212,19 @@ Polymer-versus-biomass discrimination using imaging spectroscopy (e.g. EMIT) wit
 **Implemented or retained legacy formula**
 
 ```text
-D = clip(20 × (FAI_B12baseline − (B8A−B11)/(B8A+B11+0.001)) + 0.3, 0, 1) × I[MNDWI>0.05 or B11<0.06] × I[B11≤0.12 or MNDWI≥0]; FAI_B12baseline = B08−[B04+(B12−B04)×(833−665)/(2190−665)], MNDWI = (B03−B11)/(B03+B11+0.001). D≤0 is transparent. Evaluated only where dataMask is nonzero, CLM is 0, and SCL is 4, 5, or 6.
+Not implemented in the current Atlas release.
 ```
 
-- **Temporal operator:** Single-scene
-- **Spatial operator:** Per-pixel
+- **Temporal operator:** Declared workflow; not implemented in Atlas
+- **Spatial operator:** Declared workflow; not implemented in Atlas
 - **Units:** Uncalibrated dimensionless screening score
 - **Calibration:** Uncalibrated
 
-**Physical rationale.** The live feature combines a floating-algae-style baseline residual with NIR/SWIR contrast and water/land gates. The baseline is interpolated B04→B12 rather than the B04→B11 pairing used in common Sentinel-2 FAI implementations, so it is an FAI variant and not the canonical index. Sargassum-versus-plastic discrimination has not been independently evaluated, and the live layer uses no EMIT data.
+**Physical rationale.** The retained script combines a floating-algae-style baseline residual with NIR/SWIR contrast and water/land gates. The baseline is interpolated B04→B12 rather than the B04→B11 pairing used in common Sentinel-2 FAI implementations, so it is an FAI variant and not the canonical index. Sargassum-versus-plastic discrimination has not been independently evaluated, and the retained script uses no EMIT data.
 
-**Intended use and inference limit.** Candidate feature for labeled floating-material classification against established FDI baselines (Biermann et al., 2020).
+**Intended use and inference limit.** Compare the retained floating-material feature with labelled floating mats, open-water, and shallow-water controls and with established FDI baselines (Biermann et al., 2020) before proposing a live proof target.
 
-**Evidence and validation.** Reviewed event context; not performance evidence. Not independently evaluated (below V1).
+**Evidence and validation.** Context location only. Not independently evaluated (below V1).
 
 **Context source.** [USF Sargassum Watch System Caribbean bulletins](https://optics.marine.usf.edu/projects/saws.html)
 
@@ -1236,8 +1236,8 @@ D = clip(20 × (FAI_B12baseline − (B8A−B11)/(B8A+B11+0.001)) + 0.3, 0, 1) ×
 - **Domain:** Marine & Coastal (`marine`)
 - **Capability role:** variant in Floating & Surface Material
 - **Contribution:** C2 - Provisional; entry-level prior-art review pending
-- **Maturity:** M3 - Live catalog visualization
-- **Formula status:** Live screening proxy
+- **Maturity:** M2 - Non-live executable formula
+- **Formula status:** Executable but non-live
 - **Required inputs:** Sentinel-2 + S3
 - **Formula version:** 2.0
 
@@ -1250,19 +1250,19 @@ Depth-corrected multi-date kelp-canopy condition model
 **Implemented or retained legacy formula**
 
 ```text
-V = max(0, (B08−B04)/(B08+B04+0.001)) × I[B11<0.04 and B03<0.16]. V<0.04 is transparent. Otherwise the ramp receives min(1, 3 × V). Evaluated only where dataMask is nonzero, CLM is 0, and SCL is 4, 5, or 6.
+Not implemented in the current Atlas release.
 ```
 
-- **Temporal operator:** Single-scene
-- **Spatial operator:** Per-pixel
+- **Temporal operator:** Declared workflow; not implemented in Atlas
+- **Spatial operator:** Declared workflow; not implemented in Atlas
 - **Units:** Uncalibrated dimensionless screening score
 - **Calibration:** Uncalibrated
 
-**Physical rationale.** The live layer displays positive NDVI under a simple low-SWIR water-context gate. It does not correct bathymetry or measure kelp stress.
+**Physical rationale.** The retained script displays positive NDVI under a simple low-SWIR water-context gate. It does not correct bathymetry or measure kelp stress.
 
-**Intended use and inference limit.** Candidate floating/shallow vegetation context for labeled kelp mapping.
+**Intended use and inference limit.** Compare the retained water-gated NDVI feature with mapped kelp canopy and surf-zone controls before proposing a live proof target.
 
-**Evidence and validation.** Reviewed event context; not performance evidence. Not independently evaluated (below V1).
+**Evidence and validation.** Context location only. Not independently evaluated (below V1).
 
 **Context source.** [Monterey Bay National Marine Sanctuary Kelp Studies](https://montereybay.noaa.gov/)
 
@@ -1356,8 +1356,8 @@ Not implemented in the current Atlas release.
 - **Domain:** Marine & Coastal (`marine`)
 - **Capability role:** primary in Coastal Habitat Condition
 - **Contribution:** C1 - Provisional; entry-level prior-art review pending
-- **Maturity:** M3 - Live catalog visualization
-- **Formula status:** Live screening proxy
+- **Maturity:** M2 - Non-live executable formula
+- **Formula status:** Executable but non-live
 - **Required inputs:** Sentinel-2 + PRISMA
 - **Formula version:** 2.0
 
@@ -1370,19 +1370,19 @@ Multi-date, depth-corrected benthic change model with field coral-condition labe
 **Implemented or retained legacy formula**
 
 ```text
-I[(B03−B04)/(B03+B04) < 0.05 and B02 > 0.06] × (0.5 + 3B02)
+Not implemented in the current Atlas release.
 ```
 
-- **Temporal operator:** Single-scene
-- **Spatial operator:** Per-pixel
+- **Temporal operator:** Declared workflow; not implemented in Atlas
+- **Spatial operator:** Declared workflow; not implemented in Atlas
 - **Units:** Uncalibrated dimensionless screening score
 - **Calibration:** Uncalibrated
 
-**Physical rationale.** The live code implements one brightness/green-red condition only. It does not implement the advertised three stages or determine bleaching, mortality, or algal colonization.
+**Physical rationale.** The retained script implements one brightness/green-red condition only. It does not implement the advertised three stages or determine bleaching, mortality, or algal colonization.
 
-**Intended use and inference limit.** Single-scene shallow-water brightness context for selecting field-reviewed change targets.
+**Intended use and inference limit.** Compare the retained brightness gate with mapped reef and open-water controls before proposing a live proof target.
 
-**Evidence and validation.** Reviewed event context; not performance evidence. Not independently evaluated (below V1).
+**Evidence and validation.** Context location only. Not independently evaluated (below V1).
 
 **Context source.** [Mongabay report on the 2020 Great Barrier Reef bleaching event](https://news.mongabay.com/2020/04/great-barrier-reef-suffers-biggest-bleaching-event-yet/)
 
@@ -1720,8 +1720,8 @@ Not implemented in the current Atlas release.
 - **Domain:** Mining & Industrial (`mining`)
 - **Capability role:** primary in Mining Surfaces & Risk
 - **Contribution:** C1 - Provisional; entry-level prior-art review pending
-- **Maturity:** M3 - Live catalog visualization
-- **Formula status:** Live screening proxy
+- **Maturity:** M2 - Non-live executable formula
+- **Formula status:** Executable but non-live
 - **Required inputs:** Sentinel-2
 - **Formula version:** 2.0
 
@@ -1734,19 +1734,19 @@ Field-informed mineral/turbidity anomaly with mine, channel, and time-series con
 **Implemented or retained legacy formula**
 
 ```text
-max(0, RedBlueContrast−0.05) × max(0, B11/B12−1) × 3
+Not implemented in the current Atlas release.
 ```
 
-- **Temporal operator:** Single-scene
-- **Spatial operator:** Per-pixel
+- **Temporal operator:** Declared workflow; not implemented in Atlas
+- **Spatial operator:** Declared workflow; not implemented in Atlas
 - **Units:** Uncalibrated dimensionless screening score
 - **Calibration:** Uncalibrated
 
-**Physical rationale.** The live formula contains no mine-proximity term and cannot uniquely identify jarosite, sulfate, or a tailings release from Sentinel-2 ratios.
+**Physical rationale.** The retained script contains no mine-proximity term and cannot uniquely identify jarosite, sulfate, or a tailings release from Sentinel-2 ratios.
 
-**Intended use and inference limit.** Mining-area iron/SWIR context for field-informed mineral analysis.
+**Intended use and inference limit.** Compare the retained iron and SWIR contrast with mapped tailings and dry-soil controls before proposing a live proof target.
 
-**Evidence and validation.** Reviewed event context; not performance evidence. Not independently evaluated (below V1).
+**Evidence and validation.** Context location only. Not independently evaluated (below V1).
 
 **Context source.** [NASA Earth Observatory: Mining Peru's Cerro de Pasco](https://science.nasa.gov/earth/earth-observatory/mining-perus-cerro-de-pasco-144481/)
 
@@ -2308,8 +2308,8 @@ PeatReflectanceHeuristic × max(0,0.3−NDVI) × max(0,NDWI+0.3) × 8
 - **Domain:** Permafrost & Arctic (`permafrost`)
 - **Capability role:** component in Permafrost & Peat Change
 - **Contribution:** C1 - Provisional; entry-level prior-art review pending
-- **Maturity:** M3 - Live catalog visualization
-- **Formula status:** Live screening proxy
+- **Maturity:** M2 - Non-live executable formula
+- **Formula status:** Executable but non-live
 - **Required inputs:** Sentinel-2 bi-temporal
 - **Formula version:** 2.0
 
@@ -2322,19 +2322,19 @@ Expansion rate = [Area(t2)−Area(t1)] / [t2−t1], with boundary-registration u
 **Implemented or retained legacy formula**
 
 ```text
-I[B12>0.08 and −0.2<NDWI<0.4] × max(0,NDWI+0.2) × 3
+Not implemented in the current Atlas release.
 ```
 
-- **Temporal operator:** Single-scene
-- **Spatial operator:** Per-pixel
-- **Units:** Live: dimensionless context; proposed rate: area/time or distance/time
+- **Temporal operator:** Declared workflow; not implemented in Atlas
+- **Spatial operator:** Declared workflow; not implemented in Atlas
+- **Units:** Retained script: dimensionless context; proposed rate: area/time or distance/time
 - **Calibration:** Uncalibrated
 
-**Physical rationale.** The live layer is a single-scene wet peat-edge feature. Rate and expansion require registered dates and mapped boundaries.
+**Physical rationale.** The retained script is a single-scene wet peat-edge feature. Rate and expansion require registered dates and mapped boundaries.
 
-**Intended use and inference limit.** Selects candidate pond margins for a reproducible change-rate workflow.
+**Intended use and inference limit.** Compare the retained pond-edge gate with mapped thermokarst pond margins and river-bar controls before proposing a live proof target.
 
-**Evidence and validation.** Reviewed event context; not performance evidence. Not independently evaluated (below V1).
+**Evidence and validation.** Context location only. Not independently evaluated (below V1).
 
 **Context source.** [Natural Resources Canada Mackenzie Valley permafrost monitoring publication](https://ostrnrcan-dostrncan.canada.ca/entities/publication/322833e9-a6fa-41bc-8b67-de66b1b39940)
 
@@ -2376,7 +2376,7 @@ min(1, 6 × max(0, 0.5−NDVI) × max(0, −NDWI) × I[B12>0.08]); NDVI = (B08�
 
 **Evidence and validation.** Reviewed event context; not performance evidence. Not independently evaluated (below V1).
 
-**Context source.** [WCS Canada Hudson Bay Lowland peatland synthesis](https://wcscanada.org/about/our-programs/forests-peatlands-and-climate-change/synthesis-of-peatland-knowledge-in-the-hudson-bay-lowland/)
+**Context source.** [Government of Ireland: Bord na Móna Bog Rehabilitation Scheme](https://www.gov.ie/en/publication/136a7-bord-na-mona-bog-rehabilitation-scheme)
 
 ---
 
@@ -2468,8 +2468,8 @@ Not implemented in the current Atlas release.
 - **Domain:** Permafrost & Arctic (`permafrost`)
 - **Capability role:** primary in Snow Pigment Context
 - **Contribution:** C2 - Provisional; entry-level prior-art review pending
-- **Maturity:** M3 - Live catalog visualization
-- **Formula status:** Live screening proxy
+- **Maturity:** M2 - Non-live executable formula
+- **Formula status:** Executable but non-live
 - **Required inputs:** Sentinel-2 L2A
 - **Formula version:** 2.0
 
@@ -2482,19 +2482,19 @@ SnowMask × pigment model calibrated to algae abundance and impurities, with hig
 **Implemented or retained legacy formula**
 
 ```text
-I[B02>0.4 and B03>0.4] × max[0, (B04−B03)/(B04+B03)+0.05] × 10
+Not implemented in the current Atlas release.
 ```
 
-- **Temporal operator:** Single-scene
-- **Spatial operator:** Per-pixel
+- **Temporal operator:** Declared workflow; not implemented in Atlas
+- **Spatial operator:** Declared workflow; not implemented in Atlas
 - **Units:** Uncalibrated dimensionless screening score
 - **Calibration:** Uncalibrated
 
-**Physical rationale.** The live code uses visible-band brightness rather than NDSI and cannot uniquely attribute red snow to algae. The absolute brightness gates (B02, B03 > 0.4) assume offset-corrected surface reflectance. The live layer uses no Planet data.
+**Physical rationale.** The retained script uses visible-band brightness rather than NDSI and cannot uniquely attribute red snow to algae. The absolute brightness gates (B02, B03 > 0.4) assume offset-corrected surface reflectance. The retained script uses no Planet data.
 
-**Intended use and inference limit.** Red/green spectral context over bright snow for field-reviewed algae studies.
+**Intended use and inference limit.** Compare the retained red-green contrast with sampled snow-algae sites and clean-snow controls before proposing a live proof target.
 
-**Evidence and validation.** Reviewed event context; not performance evidence. Not independently evaluated (below V1).
+**Evidence and validation.** Context location only. Not independently evaluated (below V1).
 
 **Context source.** [Greenland Ice Sheet Algae Project / Nature](https://www.nature.com/articles/s41561-020-0582-5)
 
@@ -2634,8 +2634,8 @@ Not implemented in the current Atlas release.
 - **Domain:** Tropical Forest (`tropicalforest`)
 - **Capability role:** variant in Forest Canopy Condition
 - **Contribution:** C2 - Provisional; entry-level prior-art review pending
-- **Maturity:** M3 - Live catalog visualization
-- **Formula status:** Live screening proxy
+- **Maturity:** M2 - Non-live executable formula
+- **Formula status:** Executable but non-live
 - **Required inputs:** Sentinel-2
 - **Formula version:** 2.0
 
@@ -2648,19 +2648,19 @@ Liana-infestation mapping calibrated to crown-level infestation labels with geog
 **Implemented or retained legacy formula**
 
 ```text
-clip(0.5 × 2.5 × (B08−B11)/(B08+B11+6B04−7.5B02+1+0.001) × B08/(B11+0.001), 0, 1). Evaluated only where dataMask is nonzero, CLM is 0, and SCL is 4, 5, or 6.
+Not implemented in the current Atlas release.
 ```
 
-- **Temporal operator:** Single-scene
-- **Spatial operator:** Per-pixel
+- **Temporal operator:** Declared workflow; not implemented in Atlas
+- **Spatial operator:** Declared workflow; not implemented in Atlas
 - **Units:** Uncalibrated dimensionless screening score
 - **Calibration:** Uncalibrated
 
-**Physical rationale.** The live layer scales a NIR/SWIR difference by an EVI-style denominator and a NIR:SWIR1 ratio. The denominator includes a B11 term that earlier documentation omitted, so it is not the EVI denominator despite the similar shape; the expression is an EVI-inspired structural contrast rather than EVI applied to lianas. Liana-versus-tree separation is hypothesized, not demonstrated.
+**Physical rationale.** The retained script scales a NIR/SWIR difference by an EVI-style denominator and a NIR:SWIR1 ratio. The denominator includes a B11 term that earlier documentation omitted, so it is not the EVI denominator despite the similar shape; the expression is an EVI-inspired structural contrast rather than EVI applied to lianas. Liana-versus-tree separation is hypothesized, not demonstrated.
 
-**Intended use and inference limit.** Low-cost canopy-structure contrast to be evaluated against crown-level liana labels and prior UAV/airborne work (Waite et al., 2019; Chandler et al., 2021).
+**Intended use and inference limit.** Compare the retained canopy contrast with crown-level liana labels and prior UAV/airborne work (Waite et al., 2019; Chandler et al., 2021) before proposing a live proof target.
 
-**Evidence and validation.** Reviewed event context; not performance evidence. Not independently evaluated (below V1).
+**Evidence and validation.** Context location only. Not independently evaluated (below V1).
 
 **Context source.** [PMC review on remote sensing for liana infestation detection](https://pmc.ncbi.nlm.nih.gov/articles/PMC12035525/)
 
@@ -2990,8 +2990,8 @@ Not implemented in the current Atlas release.
 - **Domain:** Dryland & Arid (`dryland`)
 - **Capability role:** component in Dryland Surface Processes
 - **Contribution:** C1 - Provisional; entry-level prior-art review pending
-- **Maturity:** M3 - Live catalog visualization
-- **Formula status:** Live screening proxy
+- **Maturity:** M2 - Non-live executable formula
+- **Formula status:** Executable but non-live
 - **Required inputs:** Sentinel-2 L2A
 - **Formula version:** 2.0
 
@@ -3004,19 +3004,19 @@ Oviposition-habitat model combining soil moisture, sparse-vegetation cover, and 
 **Implemented or retained legacy formula**
 
 ```text
-I[0.05<NDVI<0.35] × I[−0.3<NDWI<0.1] × max(0, BSI + 0.1) × 5
+Not implemented in the current Atlas release.
 ```
 
-- **Temporal operator:** Single-scene
-- **Spatial operator:** Per-pixel
+- **Temporal operator:** Declared workflow; not implemented in Atlas
+- **Spatial operator:** Declared workflow; not implemented in Atlas
 - **Units:** Uncalibrated dimensionless screening score
 - **Calibration:** Uncalibrated
 
-**Physical rationale.** The live layer gates on a sparse-vegetation NDVI window and an intermediate NDWI window, then scales a standard bare-soil index. The advertised NDTI texture term is NOT implemented — NDTI requires B12, which this script does not load — and a BSI bare-soil contrast stands in for it. The NDVI window is 0.05–0.35 as coded, not the 0.1–0.3 previously advertised, and NDWI acts as a gate rather than a multiplicative factor. There is no rainfall input, so no GPM data is used.
+**Physical rationale.** The retained script gates on a sparse-vegetation NDVI window and an intermediate NDWI window, then scales a standard bare-soil index. The advertised NDTI texture term is NOT implemented — NDTI requires B12, which this script does not load — and a BSI bare-soil contrast stands in for it. The NDVI window is 0.05–0.35 as coded, not the 0.1–0.3 previously advertised, and NDWI acts as a gate rather than a multiplicative factor. There is no rainfall input, so no GPM data is used.
 
-**Intended use and inference limit.** Dryland surface-context screening. Locust habitat or outbreak warning requires rainfall history, soil texture, and ground survey confirmation.
+**Intended use and inference limit.** Compare the retained sparse-vegetation and bare-soil gate with surveyed dryland cover classes before proposing a live proof target. Locust habitat or outbreak warning requires rainfall history, soil texture, and ground survey confirmation.
 
-**Evidence and validation.** Reviewed event context; not performance evidence. Not independently evaluated (below V1).
+**Evidence and validation.** Context location only. Not independently evaluated (below V1).
 
 **Context source.** [FAO desert locust crisis response page](https://www.fao.org/emergencies/where-we-work/desert-locust-crisis/)
 
@@ -3148,8 +3148,8 @@ I[−0.1<NDWI<0.4] × I[B11<0.1] × max(0,NDWI+0.15) × 2
 - **Domain:** Wetland & Peatland (`wetland`)
 - **Capability role:** component in Wetland Hydrology
 - **Contribution:** C1 - Provisional; entry-level prior-art review pending
-- **Maturity:** M3 - Live catalog visualization
-- **Formula status:** Live screening proxy
+- **Maturity:** M2 - Non-live executable formula
+- **Formula status:** Executable but non-live
 - **Required inputs:** Sentinel-2
 - **Formula version:** 2.0
 
@@ -3162,19 +3162,19 @@ Spatial gradient magnitude or edge detector applied to a co-registered peat-mois
 **Implemented or retained legacy formula**
 
 ```text
-I[0.05<|(B11−B8A)/(B11+B8A)|<0.3] × |NDWI| × 3
+Not implemented in the current Atlas release.
 ```
 
-- **Temporal operator:** Single-scene
-- **Spatial operator:** Per-pixel
+- **Temporal operator:** Declared workflow; not implemented in Atlas
+- **Spatial operator:** Declared workflow; not implemented in Atlas
 - **Units:** Uncalibrated dimensionless screening score
 - **Calibration:** Uncalibrated
 
-**Physical rationale.** The live evalscript is per-pixel and does not calculate a Sobel operator or neighborhood gradient.
+**Physical rationale.** The retained script is per-pixel and does not calculate a Sobel operator or neighborhood gradient.
 
-**Intended use and inference limit.** Moisture-transition context for a later spatial edge-analysis workflow.
+**Intended use and inference limit.** Compare the retained moisture-transition gate across dates over mapped peatland margins before proposing a live proof target.
 
-**Evidence and validation.** Reviewed event context; not performance evidence. Not independently evaluated (below V1).
+**Evidence and validation.** Context location only. Not independently evaluated (below V1).
 
 **Context source.** [The Cryosphere study of Western Siberian thermokarst lake waters](https://tc.copernicus.org/articles/8/1177/2014/tc-8-1177-2014.pdf)
 
@@ -3192,8 +3192,8 @@ I[0.05<|(B11−B8A)/(B11+B8A)|<0.3] × |NDWI| × 3
 - **Domain:** Wetland & Peatland (`wetland`)
 - **Capability role:** primary in Wetland Vegetation Structure
 - **Contribution:** C2 - Provisional; entry-level prior-art review pending
-- **Maturity:** M3 - Live catalog visualization
-- **Formula status:** Live screening proxy
+- **Maturity:** M2 - Non-live executable formula
+- **Formula status:** Executable but non-live
 - **Required inputs:** Sentinel-2 seasonal
 - **Formula version:** 2.0
 
@@ -3206,19 +3206,19 @@ Seasonal multi-date Phragmites discrimination calibrated to mapped stands of inv
 **Implemented or retained legacy formula**
 
 ```text
-I[NDVI>0.6 and NDRE>0.3] × max(0, NDRE/NDVI − 0.5) × 3
+Not implemented in the current Atlas release.
 ```
 
-- **Temporal operator:** Single-scene; proposed workflow requires a seasonal series
-- **Spatial operator:** Per-pixel
+- **Temporal operator:** Declared workflow; not implemented in Atlas
+- **Spatial operator:** Declared workflow; not implemented in Atlas
 - **Units:** Uncalibrated dimensionless screening score
 - **Calibration:** Uncalibrated
 
-**Physical rationale.** The live layer is single-date, not seasonal. It gates on dense green canopy and displays the red-edge-to-NDVI ratio above a fixed offset. Dense monoculture and species-diverse marsh are not separated by this expression alone; the ratio responds to canopy density and chlorophyll, which many wetland species share.
+**Physical rationale.** The retained script is single-date, not seasonal. It gates on dense green canopy and displays the red-edge-to-NDVI ratio above a fixed offset. Dense monoculture and species-diverse marsh are not separated by this expression alone; the ratio responds to canopy density and chlorophyll, which many wetland species share.
 
-**Intended use and inference limit.** Selects dense-canopy wetland patches for field or multi-date review; it does not identify Phragmites or any other species.
+**Intended use and inference limit.** Compare the retained dense-canopy red-edge ratio with mapped Phragmites stands, cropland, and suburban tree cover before proposing a live proof target.
 
-**Evidence and validation.** Reviewed event context; not performance evidence. Not independently evaluated (below V1).
+**Evidence and validation.** Context location only. Not independently evaluated (below V1).
 
 **Context source.** [Great Lakes Phragmites Collaborative](https://www.greatlakesphragmites.net/)
 
@@ -3744,7 +3744,7 @@ Regenerate this document from the governed supplement:
 
 ```bash
 python3 scripts/generate_gsia_v2_formula_catalog.py \
-  preprint/gsia_preprint_v4.4_status_supplement_2026-12-14.csv \
+  preprint/gsia_preprint_v4.5_status_supplement_2026-12-14.csv \
   formulas/gsia-v2-formula-catalog.md
 ```
 

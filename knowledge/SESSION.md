@@ -1,5 +1,12 @@
 # Session Log
 
+## 2026-12-14 — GSIA v4.5 demotions and three bookmark moves
+
+- Agent: Claude Code. Daniel approved the first seven demotions and the wider search, then the further five demotions and the commit, on 2026-12-14.
+- `preprint/gsia_preprint_v4.5_status_supplement_2026-12-14.csv` changes fifteen rows from v4.4. Twelve are demoted to M2 context-only (TDR-ASI, CBSDI, FCLI, IPVSI, KCDSI, WDPTZI, EPDI, TPERI, SMPDI, SABSI, LISI, DLPEHI). Three have moved bookmarks (HSAI, PCEI, CD-UAI). The other 76 rows are byte-identical, and the script sidecar is a copy of v4.4.
+- The viewer has 21 live records, 19 strong and two moderate (PCADI, LRD-VSI).
+- The formula catalog was regenerated from v4.5. Limn Atlas strict reconciliation reports zero drift.
+
 ## 2026-12-14 — GSIA v4.4 bookmark changes
 
 - Status: Local, not committed. Agent: Claude Code. Daniel approved the seven bookmark changes on 2026-12-14.
@@ -86,3 +93,4 @@ Feynman gap: Context and arithmetic were checked. Independent target validation 
 - 2026-12-08 16:52 — commit: docs: publish local GSIA v4.2 OWSI supplement | README.md,formulas/gsia-v2-formula-catalog.md,preprint/README.md,preprint/gsia_preprint_v4.2_status_supplement_2026-12-08.csv,preprint/gsia_preprint_v4.2_status_supplement_2026-12-08.scripts.json
 - 2026-12-08 19:46 — commit: docs: record GSIA v4.3 bookmark evidence | README.md,formulas/gsia-v2-formula-catalog.md,preprint/README.md,preprint/gsia_preprint_v4.3_status_supplement_2026-12-08.csv,preprint/gsia_preprint_v4.3_status_supplement_2026-12-08.scripts.json
 - 2026-12-08 23:09 — commit: docs: reconcile v4.3 with 33 live GSIA records | README.md,formulas/gsia-v2-formula-catalog.md,preprint/README.md,preprint/gsia_preprint_v4.3_status_supplement_2026-12-08.csv,scripts/generate_gsia_v2_formula_catalog.py
+- 2026-12-14 19:29 — commit: docs: publish GSIA v4.4 supplement with seven reviewed bookmarks | README.md,formulas/gsia-v2-formula-catalog.md,knowledge/SESSION.md,preprint/README.md,preprint/gsia_preprint_v4.4_status_supplement_2026-12-14.csv

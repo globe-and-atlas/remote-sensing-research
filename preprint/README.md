@@ -1,5 +1,37 @@
 # GSIA preprint files
 
+## 2026-12-14 — v4.5 demotions and a wider bookmark search
+
+The [v4.5 supplement](gsia_preprint_v4.5_status_supplement_2026-12-14.csv) changes fifteen rows from v4.4. Fifteen live Sentinel-2 records had not matched their target in the v4.4 review. Twelve are demoted here, and three moved to a bookmark where the overlay follows the named surface.
+
+Twelve records are now context-only (M2, executable but non-live). Their evalscripts are retained unchanged. Seven lit something other than their target at every date and site tested for v4.4:
+
+- **TDR-ASI.** Lit the dry landscape around Cerro de Pasco and left the mine dark. The Rio Tinto mines in Spain gave the same result.
+- **CBSDI.** Lit sensor stripes over open water. It stayed blank over mapped reef at Heron Island and Lizard Island.
+- **FCLI.** Lit roads and paved surfaces around Addicks Reservoir.
+- **IPVSI.** Lit cropland at the Detroit River and suburbs at the Great Salt Lake marshes.
+- **KCDSI.** Followed the surf line along Monterey Bay.
+- **WDPTZI.** Changed sharply between nearby dates over the same peatland.
+- **EPDI.** Lit only the edge of the Pajaro sediment plume.
+
+Eight more records were then searched across 86 site and date candidates, of which 68 rendered. Five still did not match and are also demoted:
+
+- **TPERI.** Lit river sandbars in the Lena Delta and stayed blank over thermokarst ponds at four Arctic sites.
+- **SMPDI.** Lit speckle, cloud edges, and shallows. Off Qingdao it left the visible floating Ulva mats dark.
+- **SABSI.** Lit all bright snow. Its brightness gate excludes the darker ice of the Greenland dark zone.
+- **LISI.** Separated closed forest from clearings at Barro Colorado Island and Tapajós, with no response specific to lianas.
+- **DLPEHI.** Nearly blank over eastern Ethiopia on four dates, and one uniform class over bare plains near Marsabit.
+
+The other three moved:
+
+- **HSAI.** Same Houston frame, window end moved to August 20, 2023. The 2021 window had one cloudy covering pass.
+- **PCEI.** Moved from the Hudson Bay Lowlands to industrial milled-peat bogs in County Offaly, Ireland, window end June 30, 2018.
+- **CD-UAI.** Moved from the Pearl River estuary to Atchafalaya Bay, Louisiana, window end February 20, 2022. It now scores strong.
+
+The viewer now has **21 live records**, with **19 strong of 21** and two moderate. There are 70 non-live records (32 M2 and 38 M1). This reverses the v3 claim of 37 live records further and needs to be reflected in any revised preprint. The [script sidecar](gsia_preprint_v4.5_status_supplement_2026-12-14.scripts.json) is identical to v4.4. The other 76 rows are byte-identical to v4.4 and all rows keep the inherited snapshot metadata.
+
+The visual match was judged by one reviewer, and the failed candidates were each rendered once with a repeat check. ESS Open Archive continues to publish the v3 preprint.
+
 ## 2026-12-14 — v4.4 bookmark changes after visual review
 
 The [v4.4 supplement](gsia_preprint_v4.4_status_supplement_2026-12-14.csv) changes seven rows from v4.3. Every live Sentinel-2 record was rendered from one pinned scene and compared with True Color of the same scene. These seven bookmarks moved because the earlier frame was cloudy, hazy, or lit something other than the named surface.
