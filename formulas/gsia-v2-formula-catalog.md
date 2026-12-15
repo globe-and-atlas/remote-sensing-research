@@ -5,7 +5,7 @@
 - **Formula schema:** 2.0
 **Audited Atlas source:** [`0dbbace753cc4e7a2e1a3c57283413bbd1f2123c`](https://github.com/globe-and-atlas/limn-atlas/commit/0dbbace753cc4e7a2e1a3c57283413bbd1f2123c)
 
-This is the human-readable companion to the machine-readable [`gsia_preprint_v4.3_status_supplement_2026-12-08.csv`](../preprint/gsia_preprint_v4.3_status_supplement_2026-12-08.csv). The CSV is authoritative. This file is generated from it so the formulas, maturity states, method roles, and limits remain synchronized.
+This is the human-readable companion to the machine-readable [`gsia_preprint_v4.4_status_supplement_2026-12-14.csv`](../preprint/gsia_preprint_v4.4_status_supplement_2026-12-14.csv). The CSV is authoritative. This file is generated from it so the formulas, maturity states, method roles, and limits remain synchronized.
 
 GSIA is a registry of governed environmental remote-sensing method specifications. The 91-record count is inventory, not a claim of 91 unique band combinations, scientifically unprecedented equations, or validated detectors. A formula can be useful as a screening feature or research hypothesis without establishing target specificity, causal attribution, concentration, risk, or regulatory status.
 
@@ -2134,7 +2134,7 @@ I[B02,B03,B04<0.15 and NDVI<0.05] × (1−8×mean(B02,B03,B04))
 
 **Evidence and validation.** Reviewed event context; not performance evidence. Not independently evaluated (below V1).
 
-**Context source.** [SEMCOG 2021 pavement condition dataset](https://hub.arcgis.com/maps/SEMCOG%3A%3Apavement-condition-2021)
+**Context source.** [City of Phoenix street pavement maintenance and cool pavement program](https://www.phoenix.gov/administration/departments/streets/initiatives/pavement-maintenance/cool-pavement-program.html)
 
 ---
 
@@ -2216,7 +2216,7 @@ max(0,0.5−NDVI) × max(0,0.2−RedEdgeContrast) × max(0,0.3−NDMI) × 20
 
 **Evidence and validation.** Reviewed event context; not performance evidence. Not independently evaluated (below V1).
 
-**Context source.** [Freshkills Park landfill gas collection and processing](https://freshkillspark.org/landfill-engineering/collection-and-processing)
+**Context source.** [NYSDEC notice: Seneca Meadows Valley Infill project](https://dec.ny.gov/news/environmental-notice-bulletin/2024-04-10/seqr/towns-of-seneca-falls-and-waterloo-seneca-meadows-inc-valley-infill-project)
 
 ---
 
@@ -2254,7 +2254,7 @@ max(0,0.4−NDVI) × max(0,NDWI+0.2) × 5
 
 **Evidence and validation.** Reviewed event context; not performance evidence. Not independently evaluated (below V1).
 
-**Context source.** [NOAA Newtown Creek hazardous-waste profile](https://darrp.noaa.gov/hazardous-waste/newtown-creek)
+**Context source.** [NYSDEC notice: Seneca Meadows Valley Infill project](https://dec.ny.gov/news/environmental-notice-bulletin/2024-04-10/seqr/towns-of-seneca-falls-and-waterloo-seneca-meadows-inc-valley-infill-project)
 
 ---
 
@@ -3744,7 +3744,7 @@ Regenerate this document from the governed supplement:
 
 ```bash
 python3 scripts/generate_gsia_v2_formula_catalog.py \
-  preprint/gsia_preprint_v4.3_status_supplement_2026-12-08.csv \
+  preprint/gsia_preprint_v4.4_status_supplement_2026-12-14.csv \
   formulas/gsia-v2-formula-catalog.md
 ```
 

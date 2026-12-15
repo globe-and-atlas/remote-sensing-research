@@ -1,5 +1,13 @@
 # Session Log
 
+## 2026-12-14 — GSIA v4.4 bookmark changes
+
+- Status: Local, not committed. Agent: Claude Code. Daniel approved the seven bookmark changes on 2026-12-14.
+- `preprint/gsia_preprint_v4.4_status_supplement_2026-12-14.csv` changes seven rows from v4.3 (MEPSI, TFIDI, CCTTI, LFGVI, LRD-VSI, PCADI, WDA-CSI): bookmark fields, two source pairs, and display values measured on the scene-pinned gallery render. The other 84 rows are byte-identical and the script sidecar is a copy of v4.3.
+- The strong display set is now 27 of 33; PCADI and LRD-VSI score moderate.
+- The formula catalog was regenerated from v4.4. Limn Atlas strict reconciliation reports zero drift.
+- Detail and evidence paths: `limn-atlas/knowledge/SESSION.md`, 2026-12-14 entry.
+
 ## 2026-12-08 — GSIA v4 viewer record correction
 
 - Status: Local correction synced to Limn Atlas commit `0dbbace753cc4e7a2e1a3c57283413bbd1f2123c`. The published v3 supplement and ESS Open Archive record remain the citation baseline.
@@ -71,3 +79,10 @@ Feynman gap: Context and arithmetic were checked. Independent target validation 
 - 2026-08-05 19:42 — commit: docs: append auto-generated post-commit session checkpoint | knowledge/SESSION.md
 - 2026-08-05 19:42 — commit: docs: append auto-generated post-commit session checkpoint | knowledge/SESSION.md
 - 2026-12-08 13:05 — commit: docs: list the seven GSIA v4 renames | README.md,preprint/README.md
+- 2026-12-08 14:04 — commit: docs: clarify v4 evalscript and display-QC wording | README.md,knowledge/SESSION.md,preprint/README.md
+- 2026-12-08 16:29 — commit: data: add GSIA v4.1 supplement with fresh display QC | preprint/README.md,preprint/gsia_preprint_v4.1_status_supplement_2026-12-08.csv,preprint/gsia_preprint_v4.1_status_supplement_2026-12-08.scripts.json
+- 2026-12-08 16:34 — commit: docs: record v4.1 bookmark and saturation review | preprint/README.md
+- 2026-12-08 16:36 — commit: data: revert KCDSI and OWSI re-dates in v4.1 after visual review | preprint/README.md,preprint/gsia_preprint_v4.1_status_supplement_2026-12-08.csv
+- 2026-12-08 16:52 — commit: docs: publish local GSIA v4.2 OWSI supplement | README.md,formulas/gsia-v2-formula-catalog.md,preprint/README.md,preprint/gsia_preprint_v4.2_status_supplement_2026-12-08.csv,preprint/gsia_preprint_v4.2_status_supplement_2026-12-08.scripts.json
+- 2026-12-08 19:46 — commit: docs: record GSIA v4.3 bookmark evidence | README.md,formulas/gsia-v2-formula-catalog.md,preprint/README.md,preprint/gsia_preprint_v4.3_status_supplement_2026-12-08.csv,preprint/gsia_preprint_v4.3_status_supplement_2026-12-08.scripts.json
+- 2026-12-08 23:09 — commit: docs: reconcile v4.3 with 33 live GSIA records | README.md,formulas/gsia-v2-formula-catalog.md,preprint/README.md,preprint/gsia_preprint_v4.3_status_supplement_2026-12-08.csv,scripts/generate_gsia_v2_formula_catalog.py

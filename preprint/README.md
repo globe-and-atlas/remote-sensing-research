@@ -1,5 +1,21 @@
 # GSIA preprint files
 
+## 2026-12-14 — v4.4 bookmark changes after visual review
+
+The [v4.4 supplement](gsia_preprint_v4.4_status_supplement_2026-12-14.csv) changes seven rows from v4.3. Every live Sentinel-2 record was rendered from one pinned scene and compared with True Color of the same scene. These seven bookmarks moved because the earlier frame was cloudy, hazy, or lit something other than the named surface.
+
+- **MEPSI.** Same West Siberian frame, window end moved to September 27, 2021. The overlay marks the pale shallow lakes.
+- **TFIDI.** Same Yellow River Delta frame, window end moved to September 8, 2021, a cloud-free scene.
+- **CCTTI.** Same Illinois frame, window end moved to March 15, 2022. The pinned scene is March 9, 2022.
+- **LFGVI.** Moved from Fresh Kills to the Seneca Meadows landfill, New York. The Fresh Kills frame lit tidal water and housing.
+- **LRD-VSI.** Moved from Newtown Creek to the ponds beside Seneca Meadows. The formula responds to any open water, and the earlier frame lit the whole East River.
+- **PCADI.** Moved from Detroit to Phoenix Sky Harbor. Dark water passes the same gate, so the Detroit frame lit the Detroit River.
+- **WDA-CSI.** Moved to the boundary between the Everglades Agricultural Area and the marsh. The earlier frame lit the urban strip.
+
+Display values for these seven rows were measured on the scene-pinned gallery render, not on a WMS window. PCADI and LRD-VSI score moderate, so the viewer has **27 strong of 33** and six moderate. Formulas, evalscripts and maturity are unchanged, and the [script sidecar](gsia_preprint_v4.4_status_supplement_2026-12-14.scripts.json) is identical to v4.3. The other 84 rows are byte-identical to v4.3 and all rows keep the inherited snapshot metadata.
+
+The visual match was judged by one reviewer. Fifteen other live Sentinel-2 records did not match their target at any tested date or site and keep their v4.3 bookmarks. ESS Open Archive continues to publish the v3 preprint.
+
 ## 2026-12-08 — v4.3 wider bookmark search
 
 The [v4.3 supplement](gsia_preprint_v4.3_status_supplement_2026-12-08.csv) includes the fixed TT-API bookmark at the FM2 thaw slump on the Peel Plateau. The August 5, 2021 window scored strong at 5.387% visible and 2.361% high. Matched True Color shows the signal along exposed slump terrain and part of its debris tongue. [Peel Plateau field study](https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2021.642675/full)
