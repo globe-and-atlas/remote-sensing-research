@@ -1,5 +1,12 @@
 # Session Log
 
+## 2026-12-14 — GSIA v4.6 restores KCDSI
+
+- Status: Local, not committed. Agent: Claude Code. v4.5 was committed and pushed earlier the same day (a078b4b).
+- `preprint/gsia_preprint_v4.6_status_supplement_2026-12-14.csv` changes one row from v4.5: KCDSI is live again at a zoom-13 bookmark on the Pebble Beach and Carmel Bay coast (window end 2021-10-20). Claude found this while rendering frames for the Limn Atlas "What failed" page; the v4.5 demotion had judged a bay-wide zoom-10 frame with almost no kelp in it.
+- The viewer has 22 live records, 20 strong and two moderate. The formula catalog was regenerated from v4.6. Strict reconciliation reports zero drift.
+- Daniel has not yet reviewed the KCDSI restoration.
+
 ## 2026-12-14 — GSIA v4.5 demotions and three bookmark moves
 
 - Agent: Claude Code. Daniel approved the first seven demotions and the wider search, then the further five demotions and the commit, on 2026-12-14.
@@ -94,3 +101,4 @@ Feynman gap: Context and arithmetic were checked. Independent target validation 
 - 2026-12-08 19:46 — commit: docs: record GSIA v4.3 bookmark evidence | README.md,formulas/gsia-v2-formula-catalog.md,preprint/README.md,preprint/gsia_preprint_v4.3_status_supplement_2026-12-08.csv,preprint/gsia_preprint_v4.3_status_supplement_2026-12-08.scripts.json
 - 2026-12-08 23:09 — commit: docs: reconcile v4.3 with 33 live GSIA records | README.md,formulas/gsia-v2-formula-catalog.md,preprint/README.md,preprint/gsia_preprint_v4.3_status_supplement_2026-12-08.csv,scripts/generate_gsia_v2_formula_catalog.py
 - 2026-12-14 19:29 — commit: docs: publish GSIA v4.4 supplement with seven reviewed bookmarks | README.md,formulas/gsia-v2-formula-catalog.md,knowledge/SESSION.md,preprint/README.md,preprint/gsia_preprint_v4.4_status_supplement_2026-12-14.csv
+- 2026-12-14 22:11 — commit: docs: publish GSIA v4.5 supplement with twelve demotions | README.md,formulas/gsia-v2-formula-catalog.md,knowledge/SESSION.md,preprint/README.md,preprint/gsia_preprint_v4.5_status_supplement_2026-12-14.csv

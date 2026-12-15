@@ -1,5 +1,13 @@
 # GSIA preprint files
 
+## 2026-12-14 — v4.6 restores KCDSI
+
+The [v4.6 supplement](gsia_preprint_v4.6_status_supplement_2026-12-14.csv) changes one row from v4.5. KCDSI returns to live (M3) with a new bookmark on the Pebble Beach and Carmel Bay coast of the Monterey Peninsula, zoom 13, window end October 20, 2021.
+
+The v4.5 demotion was a test-design error. KCDSI had been judged on a bay-wide frame at zoom 10 that held almost no kelp, where the response followed the sandy shoreline. In the closer frame the overlay marks patches just off the rocky headlands and coves where kelp canopy grows. The same patches appear in an October 2020 scene. A March 2021 scene with heavy swell lit open water across the frame, so rough water also responds. TPERI was re-run at zoom 13 at two sites as a check on the same error and stayed blank.
+
+The viewer now has **22 live records**, with **20 strong of 22** and two moderate. There are 69 non-live records (31 M2 and 38 M1). The other 90 rows are byte-identical to v4.5, and the [script sidecar](gsia_preprint_v4.6_status_supplement_2026-12-14.scripts.json) is identical. The eleven remaining v4.5 demotions each have one frame on the Limn Atlas "What failed" page showing what the retained script lit. The match was judged by one reviewer.
+
 ## 2026-12-14 — v4.5 demotions and a wider bookmark search
 
 The [v4.5 supplement](gsia_preprint_v4.5_status_supplement_2026-12-14.csv) changes fifteen rows from v4.4. Fifteen live Sentinel-2 records had not matched their target in the v4.4 review. Twelve are demoted here, and three moved to a bookmark where the overlay follows the named surface.
