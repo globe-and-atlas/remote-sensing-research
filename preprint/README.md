@@ -1,5 +1,15 @@
 # GSIA preprint files
 
+## 2026-12-17 — v4.9 withdraws TFIDI
+
+The [v4.9 supplement](gsia_preprint_v4.9_status_supplement_2026-12-17.csv) changes one row from v4.8. TFIDI moves to context-only (M2), and its evalscript is retained unchanged. Its required input now reads Sentinel-2, as for the other withdrawn Sentinel-2 records.
+
+A second round of the reference-map test scored the three records whose overlay differed most from a simpler rival. TFIDI and NDWI were scored against JRC Global Surface Water at three sites: the Yellow River Delta gallery scene, the Wadden Sea at Schiermonnikoog and the Bay of Mont-Saint-Michel. The target was ground that is sometimes under water. TFIDI showed nothing over 69% to 84% of it, and its separation from dry land (AUC 0.577 to 0.655) was far below NDWI's (0.820 to 0.997).
+
+The other two stay live. HSAI beat BSI at two of three sites, but plain low NDVI beat HSAI at all three. PCADI's scores were close to chance, and the reference map could not separate dark asphalt from bright concrete. Rules and results are in the [Limn Atlas evidence folder](https://github.com/globe-and-atlas/limn-atlas/tree/main/docs/evidence).
+
+The viewer now has **16 live records**, with **15 strong of 16** and one moderate. There are 75 non-live records (37 M2 and 38 M1). The other 90 rows are identical to v4.8, and so is the [script sidecar](gsia_preprint_v4.9_status_supplement_2026-12-17.scripts.json).
+
 ## 2026-12-17 — v4.8 withdraws MEPSI
 
 The [v4.8 supplement](gsia_preprint_v4.8_status_supplement_2026-12-17.csv) changes one row from v4.7. MEPSI moves to context-only (M2), and its evalscript is retained unchanged.

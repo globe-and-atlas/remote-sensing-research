@@ -1,5 +1,11 @@
 # Session Log
 
+## 2026-12-17 — GSIA v4.9 withdraws TFIDI
+
+- Agent: Claude Code. Daniel approved the withdrawal and the commit and push on 2026-12-17.
+- `preprint/gsia_preprint_v4.9_status_supplement_2026-12-17.csv` changes one row from v4.8: TFIDI moves to M2. Against JRC water occurrence 10–89% at three sites it missed 69–84% of that ground and lost to NDWI (AUC 0.58–0.66 against 0.82–1.00). required_inputs changes from "Sentinel-2 monthly" to "Sentinel-2", matching RRFI.
+- The viewer has 16 live records, 15 strong and one moderate. The catalog was regenerated from v4.9. Limn Atlas strict reconciliation reports zero drift.
+
 ## 2026-12-17 — GSIA v4.8 withdraws MEPSI
 
 - Status: Local, not committed. Agent: Claude Code. Daniel approved the demotion on 2026-12-17.
@@ -118,3 +124,4 @@ Feynman gap: Context and arithmetic were checked. Independent target validation 
 - 2026-12-14 22:11 — commit: docs: publish GSIA v4.5 supplement with twelve demotions | README.md,formulas/gsia-v2-formula-catalog.md,knowledge/SESSION.md,preprint/README.md,preprint/gsia_preprint_v4.5_status_supplement_2026-12-14.csv
 - 2026-12-14 22:58 — commit: docs: publish GSIA v4.6 supplement restoring KCDSI | README.md,formulas/gsia-v2-formula-catalog.md,knowledge/SESSION.md,preprint/README.md,preprint/gsia_preprint_v4.6_status_supplement_2026-12-14.csv
 - 2026-12-15 08:27 — commit: docs: publish GSIA v4.7 supplement withdrawing four records | README.md,formulas/gsia-v2-formula-catalog.md,knowledge/SESSION.md,preprint/README.md,preprint/gsia_preprint_v4.7_status_supplement_2026-12-15.csv
+- 2026-12-17 11:49 — commit: docs: publish GSIA v4.8 supplement withdrawing MEPSI | README.md,formulas/gsia-v2-formula-catalog.md,knowledge/SESSION.md,preprint/README.md,preprint/gsia_preprint_v4.8_status_supplement_2026-12-17.csv

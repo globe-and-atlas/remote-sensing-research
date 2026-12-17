@@ -16,7 +16,8 @@ The Global Spectral Index Atlas version 3 is a registry of **24 capability famil
 | **[Version 3 manuscript source](preprint/gsia_preprint_v3_submission_manuscript_2026-07-25.md)** | Current pre-submission manuscript, including implementation corrections and the structural band-algebra audit |
 | **[Version 3 submission manifest](preprint/gsia_preprint_v3_submission_manifest_2026-07-26.md)** | Package checksums, completed verification, claim limits, and final upload actions |
 | **[Version 3 machine-readable supplement](preprint/gsia_preprint_v3_status_supplement_2026-07-25.csv)** | Authoritative 91-record table with formula, role, maturity, inputs, operators, limits, and audit metadata |
-| **[Version 4.8 viewer supplement](preprint/gsia_preprint_v4.8_status_supplement_2026-12-17.csv)** | Current viewer snapshot. It withdraws MEPSI from the live set after a reference-map test. |
+| **[Version 4.9 viewer supplement](preprint/gsia_preprint_v4.9_status_supplement_2026-12-17.csv)** | Current viewer snapshot. It withdraws TFIDI from the live set after a reference-map test. |
+| **[Version 4.8 viewer supplement](preprint/gsia_preprint_v4.8_status_supplement_2026-12-17.csv)** | Prior viewer snapshot. It withdraws MEPSI from the live set after a reference-map test. |
 | **[Version 4.7 viewer supplement](preprint/gsia_preprint_v4.7_status_supplement_2026-12-15.csv)** | Prior viewer snapshot. It withdraws MHSSP, LRD-VSI, LFGVI and RRFI from the live set and corrects the SACI wording. |
 | **[Version 4.6 viewer supplement](preprint/gsia_preprint_v4.6_status_supplement_2026-12-14.csv)** | Prior viewer snapshot. It restores KCDSI to live at a closer bookmark, leaving eleven demotions. |
 | **[Version 4.5 viewer supplement](preprint/gsia_preprint_v4.5_status_supplement_2026-12-14.csv)** | Prior viewer snapshot. It demotes twelve records to context-only and moves three bookmarks after a wider site and date search. |
@@ -31,13 +32,13 @@ The Global Spectral Index Atlas version 3 is a registry of **24 capability famil
 
 The [2026-12-08 v4 correction note](preprint/README.md#2026-12-08--v4-viewer-correction) lists the seven renames and their v3 aliases. The 91 record IDs, maturity levels, and live status are unchanged. The v4 record correction leaves the immediately preceding viewer’s evalscripts intact. All 37 live evalscript hashes differ from the frozen v3 supplement, so v4 omits the historical display QC scores for those rows.
 
-The v4.8 viewer has 17 live records (M3) and 74 non-live records (36 M2 and 38 M1). Sixteen of the 17 live records have a strong display verdict and one is moderate. The published v3 preprint reports the earlier inventory.
+The v4.9 viewer has 16 live records (M3) and 75 non-live records (37 M2 and 38 M1). Fifteen of the 16 live records have a strong display verdict and one is moderate. The published v3 preprint reports the earlier inventory.
 
-The [v4.8 CSV](preprint/gsia_preprint_v4.8_status_supplement_2026-12-17.csv) is the governed source for the current readable formula catalog. Regenerate the catalog with:
+The [v4.9 CSV](preprint/gsia_preprint_v4.9_status_supplement_2026-12-17.csv) is the governed source for the current readable formula catalog. Regenerate the catalog with:
 
 ```bash
 python3 scripts/generate_gsia_v2_formula_catalog.py \
-  preprint/gsia_preprint_v4.8_status_supplement_2026-12-17.csv \
+  preprint/gsia_preprint_v4.9_status_supplement_2026-12-17.csv \
   formulas/gsia-v2-formula-catalog.md
 ```
 
@@ -132,7 +133,7 @@ The following files are preserved for provenance but use the superseded May 2026
 - [`preprint/gsia_preprint_v1.md`](preprint/gsia_preprint_v1.md)
 - [`preprint/gsia_preprint_v1.pdf`](preprint/gsia_preprint_v1.pdf)
 
-Use the current v4.8 viewer supplement and governed formula catalog for formulas, maturity, contribution, and validation statements. Use the frozen v3 status supplement when citing the published preprint.
+Use the current v4.9 viewer supplement and governed formula catalog for formulas, maturity, contribution, and validation statements. Use the frozen v3 status supplement when citing the published preprint.
 
 ## Citation and reuse
 

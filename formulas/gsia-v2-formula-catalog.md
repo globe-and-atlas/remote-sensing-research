@@ -5,7 +5,7 @@
 - **Formula schema:** 2.0
 **Audited Atlas source:** [`0dbbace753cc4e7a2e1a3c57283413bbd1f2123c`](https://github.com/globe-and-atlas/limn-atlas/commit/0dbbace753cc4e7a2e1a3c57283413bbd1f2123c)
 
-This is the human-readable companion to the machine-readable [`gsia_preprint_v4.8_status_supplement_2026-12-17.csv`](../preprint/gsia_preprint_v4.8_status_supplement_2026-12-17.csv). The CSV is authoritative. This file is generated from it so the formulas, maturity states, method roles, and limits remain synchronized.
+This is the human-readable companion to the machine-readable [`gsia_preprint_v4.9_status_supplement_2026-12-17.csv`](../preprint/gsia_preprint_v4.9_status_supplement_2026-12-17.csv). The CSV is authoritative. This file is generated from it so the formulas, maturity states, method roles, and limits remain synchronized.
 
 GSIA is a registry of governed environmental remote-sensing method specifications. The 91-record count is inventory, not a claim of 91 unique band combinations, scientifically unprecedented equations, or validated detectors. A formula can be useful as a screening feature or research hypothesis without establishing target specificity, causal attribution, concentration, risk, or regulatory status.
 
@@ -22,7 +22,7 @@ GSIA is a registry of governed environmental remote-sensing method specification
 
 | Dimension | Distribution |
 |---|---|
-| Maturity | 17 M3; 36 M2; 38 M1 |
+| Maturity | 16 M3; 37 M2; 38 M1 |
 | Method roles | 15 primary; 10 variant; 12 component; 1 reference; 51 research-model; 2 retired |
 | Contribution classes | 68 C1; 22 C2; 1 C3, all provisional |
 | Independent validation | 0 V1; 0 V2 |
@@ -103,7 +103,7 @@ GSIA is a registry of governed environmental remote-sensing method specification
 | 70 | [AIBEAI](#aibeai) - Arroyo Incision and Bank Erosion Activity Index | Dryland Surface Processes | research-model | M2 | Executable but non-live |
 | 71 | [PWTDI](#pwtdi) - Peatland Water-Table Calibration Model | Wetland Hydrology | research-model | M2 | Field calibration required |
 | 72 | [MHSSP](#mhssp) - Open Anoxic-Surface Context Proxy | Wetland Gas Surface Context | component | M2 | Executable but non-live |
-| 73 | [TFIDI](#tfidi) - Single-Date Tidal-Zone Wetness Context | Wetland Hydrology | component | M3 | Live screening proxy |
+| 73 | [TFIDI](#tfidi) - Single-Date Tidal-Zone Wetness Context | Wetland Hydrology | component | M2 | Executable but non-live |
 | 74 | [WDPTZI](#wdptzi) - Peat Moisture Transition Proxy | Wetland Hydrology | component | M2 | Executable but non-live |
 | 75 | [IPVSI](#ipvsi) - Dense-Canopy Red-Edge Ratio Context | Wetland Vegetation Structure | primary | M2 | Executable but non-live |
 | 76 | [WVTDI](#wvtdi) - Wetland Vegetation-Water Balance Context | Wetland Vegetation Structure | variant | M2 | Executable but non-live |
@@ -3110,9 +3110,9 @@ Not implemented in the current Atlas release.
 - **Domain:** Wetland & Peatland (`wetland`)
 - **Capability role:** component in Wetland Hydrology
 - **Contribution:** C1 - Provisional; entry-level prior-art review pending
-- **Maturity:** M3 - Live catalog visualization
-- **Formula status:** Live screening proxy
-- **Required inputs:** Sentinel-2 monthly
+- **Maturity:** M2 - Non-live executable formula
+- **Formula status:** Executable but non-live
+- **Required inputs:** Sentinel-2
 - **Formula version:** 2.0
 
 **Proposed formula or workflow**
@@ -3124,19 +3124,19 @@ Clear-observation NDWI percentile spread across a tidal time series
 **Implemented or retained legacy formula**
 
 ```text
-I[−0.1<NDWI<0.4] × I[B11<0.1] × max(0,NDWI+0.15) × 2
+Not implemented in the current Atlas release.
 ```
 
-- **Temporal operator:** Single-scene
-- **Spatial operator:** Per-pixel
+- **Temporal operator:** Declared workflow; not implemented in Atlas
+- **Spatial operator:** Declared workflow; not implemented in Atlas
 - **Units:** Uncalibrated dimensionless screening score
 - **Calibration:** Uncalibrated
 
-**Physical rationale.** The live layer contains no variability calculation. It displays a single-date intermediate wetness condition.
+**Physical rationale.** The retained script contains no variability calculation. It displays a single-date intermediate wetness condition, and its NDWI window and SWIR gate leave most intermittently flooded ground dark.
 
-**Intended use and inference limit.** Selects likely tidal-transition surfaces for a hydroperiod time-series analysis.
+**Intended use and inference limit.** Compare a hydroperiod time series with mapped intertidal extent before proposing a live proof target; single-date NDWI already separates wet margins from dry land.
 
-**Evidence and validation.** Reviewed event context; not performance evidence. Not independently evaluated (below V1).
+**Evidence and validation.** Context location only. Not independently evaluated (below V1).
 
 **Context source.** [Frontiers study of Yellow River Delta tidal-flat dynamics](https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2023.1259081/full)
 
@@ -3744,7 +3744,7 @@ Regenerate this document from the governed supplement:
 
 ```bash
 python3 scripts/generate_gsia_v2_formula_catalog.py \
-  preprint/gsia_preprint_v4.8_status_supplement_2026-12-17.csv \
+  preprint/gsia_preprint_v4.9_status_supplement_2026-12-17.csv \
   formulas/gsia-v2-formula-catalog.md
 ```
 
