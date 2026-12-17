@@ -1,5 +1,13 @@
 # GSIA preprint files
 
+## 2026-12-17 — v4.8 withdraws MEPSI
+
+The [v4.8 supplement](gsia_preprint_v4.8_status_supplement_2026-12-17.csv) changes one row from v4.7. MEPSI moves to context-only (M2), and its evalscript is retained unchanged.
+
+MEPSI and its simpler rival, NDWI, were scored against JRC Global Surface Water at three sites: the West Siberian gallery scene, the Yukon–Kuskokwim Delta and the North Dakota prairie potholes. MEPSI showed nothing over 62% to 98% of permanent water. Its separation of water from land (AUC 0.511 to 0.688) was far below NDWI's (0.978 to 1.000). Its chlorophyll gate rejects dark tundra lakes, where red and red-edge reflectance are both near 0.01, and its vegetation gate rejects green prairie lakes. The rules, written before scoring, and the results are in the [Limn Atlas evidence folder](https://github.com/globe-and-atlas/limn-atlas/tree/main/docs/evidence).
+
+The viewer now has **17 live records**, with **16 strong of 17** and one moderate. There are 74 non-live records (36 M2 and 38 M1). The other 90 rows are identical to v4.7, and so is the [script sidecar](gsia_preprint_v4.8_status_supplement_2026-12-17.scripts.json). CCTTI was tested the same way against the USDA Cropland Data Layer. It lost narrowly to NDVI at two sites and tied at the third, so it stays live as demonstrated.
+
 ## 2026-12-15 — v4.7 withdraws four records
 
 The [v4.7 supplement](gsia_preprint_v4.7_status_supplement_2026-12-15.csv) changes five rows from v4.6. A second AI-assisted review of the 22 live records found four whose overlay did not support the record's purpose. They are now context-only (M2), and their evalscripts are retained unchanged:

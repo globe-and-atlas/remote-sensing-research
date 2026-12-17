@@ -5,7 +5,7 @@
 - **Formula schema:** 2.0
 **Audited Atlas source:** [`0dbbace753cc4e7a2e1a3c57283413bbd1f2123c`](https://github.com/globe-and-atlas/limn-atlas/commit/0dbbace753cc4e7a2e1a3c57283413bbd1f2123c)
 
-This is the human-readable companion to the machine-readable [`gsia_preprint_v4.7_status_supplement_2026-12-15.csv`](../preprint/gsia_preprint_v4.7_status_supplement_2026-12-15.csv). The CSV is authoritative. This file is generated from it so the formulas, maturity states, method roles, and limits remain synchronized.
+This is the human-readable companion to the machine-readable [`gsia_preprint_v4.8_status_supplement_2026-12-17.csv`](../preprint/gsia_preprint_v4.8_status_supplement_2026-12-17.csv). The CSV is authoritative. This file is generated from it so the formulas, maturity states, method roles, and limits remain synchronized.
 
 GSIA is a registry of governed environmental remote-sensing method specifications. The 91-record count is inventory, not a claim of 91 unique band combinations, scientifically unprecedented equations, or validated detectors. A formula can be useful as a screening feature or research hypothesis without establishing target specificity, causal attribution, concentration, risk, or regulatory status.
 
@@ -22,7 +22,7 @@ GSIA is a registry of governed environmental remote-sensing method specification
 
 | Dimension | Distribution |
 |---|---|
-| Maturity | 18 M3; 35 M2; 38 M1 |
+| Maturity | 17 M3; 36 M2; 38 M1 |
 | Method roles | 15 primary; 10 variant; 12 component; 1 reference; 51 research-model; 2 retired |
 | Contribution classes | 68 C1; 22 C2; 1 C3, all provisional |
 | Independent validation | 0 V1; 0 V2 |
@@ -87,7 +87,7 @@ GSIA is a registry of governed environmental remote-sensing method specification
 | 54 | [PCEI](#pcei) - Low-Greenness Dry-Surface Contrast | Permafrost & Peat Change | primary | M3 | Live screening proxy |
 | 55 | [SABSI](#sabsi) - Bright-Snow Red-Green Context | Snow Pigment Context | primary | M2 | Executable but non-live |
 | 56 | [FGDCI](#fgdci) - Frozen Ground Dielectric Change Index | Permafrost & Peat Change | research-model | M2 | Executable but non-live |
-| 57 | [MEPSI](#mepsi) - Open Shallow-Water Pond Context | Wetland Gas Surface Context | component | M3 | Live screening proxy |
+| 57 | [MEPSI](#mepsi) - Open Shallow-Water Pond Context | Wetland Gas Surface Context | component | M2 | Executable but non-live |
 | 58 | [ALSI](#alsi) - Active Layer Depth Thermal-Spectral Composite | Permafrost & Peat Change | research-model | M1 | Formula specified; not implemented in Atlas |
 | 59 | [PDCSI](#pdcsi) - Canopy Red-Edge Ratio Contrast | Forest Canopy Condition | primary | M2 | Executable but non-live |
 | 60 | [LISI](#lisi) - Canopy NIR/SWIR Structural Contrast | Forest Canopy Condition | variant | M2 | Executable but non-live |
@@ -2512,8 +2512,8 @@ Not implemented in the current Atlas release.
 - **Domain:** Permafrost & Arctic (`permafrost`)
 - **Capability role:** component in Wetland Gas Surface Context
 - **Contribution:** C1 - Provisional; entry-level prior-art review pending
-- **Maturity:** M3 - Live catalog visualization
-- **Formula status:** Live screening proxy
+- **Maturity:** M2 - Non-live executable formula
+- **Formula status:** Executable but non-live
 - **Required inputs:** Sentinel-2 L2A
 - **Formula version:** 2.0
 
@@ -2526,19 +2526,19 @@ Ebullition-pond identification calibrated to measured methane flux, with higher-
 **Implemented or retained legacy formula**
 
 ```text
-I[NDWI>0.1 and NDVI<0.15 and NDCI<0.05] × max(0, NDWI) × 3
+Not implemented in the current Atlas release.
 ```
 
-- **Temporal operator:** Single-scene
-- **Spatial operator:** Per-pixel
+- **Temporal operator:** Declared workflow; not implemented in Atlas
+- **Spatial operator:** Declared workflow; not implemented in Atlas
 - **Units:** Uncalibrated dimensionless screening score
 - **Calibration:** Uncalibrated
 
-**Physical rationale.** The live layer gates on open water with low vegetation and low red-edge chlorophyll contrast. The third term is NDCI, a chlorophyll-a water index, used here as a bare-water proxy rather than a macrophyte measurement. Ebullition is not observed, and the live layer uses no Planet data.
+**Physical rationale.** The retained script gates on open water with low vegetation and low red-edge chlorophyll contrast. The third term is NDCI, a chlorophyll-a water index, used here as a bare-water proxy rather than a macrophyte measurement. On dark tundra lakes red and red-edge reflectance are both near 0.01, so NDCI sits at the 0.05 cutoff and most lakes are rejected. Ebullition is not observed, and the retained script uses no Planet data.
 
-**Intended use and inference limit.** Selects open, low-productivity ponds as candidate sites for flux measurement.
+**Intended use and inference limit.** Compare the retained pond gate with mapped surface water and measured pond methane flux before proposing a live proof target; plain NDWI already separates open water from land.
 
-**Evidence and validation.** Reviewed event context; not performance evidence. Not independently evaluated (below V1).
+**Evidence and validation.** Context location only. Not independently evaluated (below V1).
 
 **Context source.** [High carbon emissions from thermokarst lakes of Western Siberia](https://www.nature.com/articles/s41467-019-09592-1)
 
@@ -3744,7 +3744,7 @@ Regenerate this document from the governed supplement:
 
 ```bash
 python3 scripts/generate_gsia_v2_formula_catalog.py \
-  preprint/gsia_preprint_v4.7_status_supplement_2026-12-15.csv \
+  preprint/gsia_preprint_v4.8_status_supplement_2026-12-17.csv \
   formulas/gsia-v2-formula-catalog.md
 ```
 

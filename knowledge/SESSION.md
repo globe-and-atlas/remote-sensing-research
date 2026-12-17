@@ -1,5 +1,12 @@
 # Session Log
 
+## 2026-12-17 — GSIA v4.8 withdraws MEPSI
+
+- Status: Local, not committed. Agent: Claude Code. Daniel approved the demotion on 2026-12-17.
+- `preprint/gsia_preprint_v4.8_status_supplement_2026-12-17.csv` changes one row from v4.7: MEPSI moves to M2. Against JRC Global Surface Water at three sites, it missed 62–98% of permanent water and lost to NDWI (AUC 0.51–0.69 against 0.98–1.00). The other 90 rows and the script sidecar are identical to v4.7.
+- The viewer has 17 live records, 16 strong and one moderate. The formula catalog was regenerated from v4.8. Limn Atlas strict reconciliation reports zero drift.
+- Detail: `limn-atlas/knowledge/SESSION.md`, 2026-12-17 entries; evidence in `limn-atlas/docs/evidence/reference-maps*`.
+
 ## 2026-12-15 — GSIA v4.7 withdraws four records
 
 - Status: Daniel approved commit and push on 2026-12-15. Agent: Claude Code. v4.6 was committed and pushed on 2026-12-14 (29fc19d).
@@ -110,3 +117,4 @@ Feynman gap: Context and arithmetic were checked. Independent target validation 
 - 2026-12-14 19:29 — commit: docs: publish GSIA v4.4 supplement with seven reviewed bookmarks | README.md,formulas/gsia-v2-formula-catalog.md,knowledge/SESSION.md,preprint/README.md,preprint/gsia_preprint_v4.4_status_supplement_2026-12-14.csv
 - 2026-12-14 22:11 — commit: docs: publish GSIA v4.5 supplement with twelve demotions | README.md,formulas/gsia-v2-formula-catalog.md,knowledge/SESSION.md,preprint/README.md,preprint/gsia_preprint_v4.5_status_supplement_2026-12-14.csv
 - 2026-12-14 22:58 — commit: docs: publish GSIA v4.6 supplement restoring KCDSI | README.md,formulas/gsia-v2-formula-catalog.md,knowledge/SESSION.md,preprint/README.md,preprint/gsia_preprint_v4.6_status_supplement_2026-12-14.csv
+- 2026-12-15 08:27 — commit: docs: publish GSIA v4.7 supplement withdrawing four records | README.md,formulas/gsia-v2-formula-catalog.md,knowledge/SESSION.md,preprint/README.md,preprint/gsia_preprint_v4.7_status_supplement_2026-12-15.csv
